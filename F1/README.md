@@ -22,7 +22,7 @@ Put this folder at `~/ai-engineer/F1` (Ubuntu/WSL2, Mac or the lab server). F1.0
 | `rate_history_demo/` | Instructor demo: `RateHistory`, one step per unit (`step1_class/` … `step4_feature/`) | F1.11–F1.14 |
 | `git_exercises/` | The 6 Git/GitHub exercises | F1.13–F1.15 |
 | `templates/` | `PULL_REQUEST_TEMPLATE.md` and `CODE_REVIEW_CHECKLIST.md` | F1.14–F1.15 |
-| `practice-repos/expense-buddy-v3.git` | Class practice repo for pull requests (bugs fixed, tests, PR template, a branch with a planned merge conflict). `git clone practice-repos/expense-buddy-v3.git` | F1.14–F1.15 |
+| `practice-repos/expense-buddy-v3.git` | Offline copy of the class practice repo for pull requests, github.com/Techolas-Git/expense-buddy-class (bugs fixed, tests, PR template, a branch with a planned merge conflict) | F1.14–F1.15 |
 | `sql/` | First tables and queries, Python + PostgreSQL (`psycopg`), the SQL-injection demo, forgetting `commit()` | F1.16 |
 | `sample-data/` | `school.sql` (students, courses, enrolments) for the SQL exercises, and `bookshop.sql` | F1.16 |
 | `apis/` | First API call, the Kochi weather lab, a careful call (timeout, status codes, one retry), Telegram chat id and send | F1.17 |
