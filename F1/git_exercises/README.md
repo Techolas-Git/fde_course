@@ -13,7 +13,7 @@ Full instructions, examples and hints are in the **F1.13 Exercises** doc in Driv
 
 ## Exercise 4 in short (planned merge conflict)
 ```bash
-git clone git@github.com:<course-org>/expense-buddy.git     # or: git clone ../practice-repos/expense-buddy.git
+git clone git@github.com:<course-org>/expense-buddy.git     # or: git clone ../practice-repos/expense-buddy-v3.git expense-buddy
 cd expense-buddy
 git switch -c conflict-<yourname> origin/practice/add-health-category
 git merge main                        # CONFLICT in expenses.py

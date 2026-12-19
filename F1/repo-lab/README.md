@@ -10,11 +10,11 @@
 
 ```
 cd ~/ai-engineer
-git clone git@github.com:<course-org>/rate-tracker.git
-git clone git@github.com:<course-org>/expense-buddy.git
+git clone git@github.com:Techolas-Git/rate-tracker.git
+git clone git@github.com:Techolas-Git/expense-buddy.git
 ```
 
-Your trainer will give you the real address in place of `<course-org>`.
+Both repos are public. Cloning over SSH needs your SSH key on GitHub (F1.03).
 
 **Offline (if GitHub is not reachable):** `practice-repos/` in the F1 folder holds a copy of each repo. Clone from it exactly the same way:
 
