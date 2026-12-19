@@ -1,7 +1,9 @@
 # F2.09 · what does a call cost? Prices change: check the provider's pricing page before you use these.
-# Claude Haiku 5.5 list price (Oct 2026, prompts up to 100K tokens): $0.10 per million input tokens,
-# $0.50 per million output tokens. Exchange rate used: ₹94 per US dollar (mid-Nov 2026, rounded).
-IN_USD_PER_M, OUT_USD_PER_M, INR_PER_USD = 0.10, 0.50, 94
+# In class you use the FREE tier: ₹0, but with daily limits, and Google may use free-tier prompts to
+# improve its products (so: course-made data only). A real client app runs on the PAID tier:
+# Gemini 3.8 Flash list price from 1 Jan 2027: $1.50 per million input tokens, $7.50 per million output
+# tokens ("thinking" tokens are billed as output). Exchange rate used: ₹94 per US dollar (Nov 2026, rounded).
+IN_USD_PER_M, OUT_USD_PER_M, INR_PER_USD = 1.50, 7.50, 94
 
 
 def cost_inr(input_tokens: int, output_tokens: int) -> float:

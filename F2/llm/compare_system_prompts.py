@@ -1,11 +1,12 @@
 # F2.09 · same question, two system prompts. Notice how much the system prompt changes the reply.
 import os
 
-from anthropic import Anthropic
 from dotenv import load_dotenv
+from google import genai
+from google.genai import types
 
 load_dotenv()
-client = Anthropic()
+client = genai.Client()         # reads GEMINI_API_KEY from the environment
 QUESTION = "I have eggs, onion and bread. What should I make for dinner?"
 
 SYSTEMS = {
@@ -14,8 +15,11 @@ SYSTEMS = {
 }
 
 for label, system in SYSTEMS.items():
-    resp = client.messages.create(
-        model=os.getenv("LLM_MODEL", "claude-haiku-5-5"), max_tokens=200, temperature=0.2,
-        system=system, messages=[{"role": "user", "content": QUESTION}])
-    print(f"--- {label} ({resp.usage.output_tokens} output tokens)")
-    print(resp.content[0].text)
+    resp = client.models.generate_content(
+        model=os.getenv("LLM_MODEL", "gemini-flash-latest"),
+        contents=QUESTION,
+        config=types.GenerateContentConfig(
+            system_instruction=system, max_output_tokens=400, temperature=0.2,
+            thinking_config=types.ThinkingConfig(thinking_level="low")))
+    print(f"--- {label} ({resp.usage_metadata.candidates_token_count} output tokens)")
+    print(resp.text)

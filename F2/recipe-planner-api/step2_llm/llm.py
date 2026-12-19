@@ -7,7 +7,7 @@ from pydantic import ValidationError
 
 from models import MealPlan, MealPlanRequest
 
-MODEL = os.getenv("LLM_MODEL", "claude-haiku-5-5")
+MODEL = os.getenv("LLM_MODEL", "gemini-flash-latest")
 MAX_TOKENS = 1500          # hard cap on the reply length = a cap on cost
 
 SYSTEM_PROMPT = (
@@ -24,8 +24,8 @@ class PlanError(Exception):
 
 def make_client():
     # imported here so tests can run without the SDK or an API key
-    from anthropic import Anthropic
-    return Anthropic()      # reads ANTHROPIC_API_KEY from the environment
+    from google import genai
+    return genai.Client()   # reads GEMINI_API_KEY from the environment
 
 
 def build_user_message(req: MealPlanRequest) -> str:
@@ -35,15 +35,20 @@ def build_user_message(req: MealPlanRequest) -> str:
 
 
 def ask_model(client, user_text: str) -> str:
-    resp = client.messages.create(
+    resp = client.models.generate_content(
         model=MODEL,
-        max_tokens=MAX_TOKENS,
-        temperature=0.4,
-        system=SYSTEM_PROMPT,
-        messages=[{"role": "user", "content": user_text}],
+        contents=user_text,
+        config={                                   # a plain dict works, so this file needs no SDK import
+            "system_instruction": SYSTEM_PROMPT,
+            "max_output_tokens": MAX_TOKENS,
+            "temperature": 0.4,
+            "response_mime_type": "application/json",   # JSON mode: still validate, it can be wrong
+            "thinking_config": {"thinking_level": "low"},
+        },
     )
-    print(f"[usage] in={resp.usage.input_tokens} out={resp.usage.output_tokens}")
-    return resp.content[0].text
+    u = resp.usage_metadata
+    print(f"[usage] in={u.prompt_token_count} out={u.candidates_token_count}")
+    return resp.text or ""
 
 
 def parse_plan(text: str) -> MealPlan:

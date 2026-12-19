@@ -1,5 +1,5 @@
 # Recipe planner · DEMO STEP 2 (F2.09): /plan now calls the LLM
-# Run:  uvicorn main:app --reload    (needs ANTHROPIC_API_KEY in .env)
+# Run:  uvicorn main:app --reload    (needs GEMINI_API_KEY in .env)
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware

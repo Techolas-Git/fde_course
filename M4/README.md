@@ -7,7 +7,7 @@ Instructor demo: the **Nila Kart support assistant** (a made-up online store in 
 ```
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env                 # add at least ONE key, each with a spending cap
+cp .env.example .env                 # add your free Gemini key (AI Studio, billing off), or use ollama
 python3 -m pytest -q                 # 98 tests + 1 expected failure (Exercise I3), no key, no internet (3 booking tests skip until you set up the databases below)
 ```
 No key yet? `LLM_PROVIDER=fake` is an offline stand-in (free, not a real model). From M4.06, `LLM_PROVIDER=replay` plays back

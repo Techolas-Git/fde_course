@@ -13,18 +13,18 @@ class Dish(BaseModel):
 class FakeClient:
     """Stands in for the real SDK so this runs offline. Replies come from a list."""
     def __init__(self, replies):
-        self.replies, self.calls, self.messages = list(replies), 0, self
+        self.replies, self.calls, self.models = list(replies), 0, self
 
-    def create(self, **kw):
+    def generate_content(self, **kw):
         self.calls += 1
-        return SimpleNamespace(content=[SimpleNamespace(text=self.replies.pop(0))])
+        return SimpleNamespace(text=self.replies.pop(0))
 
 
 def get_dish(client, question: str) -> Dish:
     prompt = question
     for attempt in (1, 2):
-        text = client.messages.create(model="any", max_tokens=200, messages=[
-            {"role": "user", "content": prompt}]).content[0].text
+        text = client.models.generate_content(model="any", contents=prompt,
+                                              config={"max_output_tokens": 300}).text
         try:
             return Dish.model_validate(json.loads(text))
         except (json.JSONDecodeError, ValidationError):

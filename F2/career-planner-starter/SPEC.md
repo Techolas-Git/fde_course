@@ -25,7 +25,7 @@ Final-year students and recent graduates in Kerala (for example Arjun, a BCA gra
 ## Acceptance criteria
 - [ ] The backend validates the request (422 on bad input) and validates the model's JSON with Pydantic.
 - [ ] An invalid model reply is retried once; then the API returns 502 with a friendly message.
-- [ ] `max_tokens` is set. The API key is only in the backend `.env`.
+- [ ] `max_output_tokens` is set. The API key is only in the backend `.env`.
 - [ ] Backend tests pass with the LLM call mocked (no real calls in tests).
 - [ ] The React form shows a loading state, the plan, and a readable error.
 - [ ] The app never promises a job or a salary. Roles are suggestions.
