@@ -12,7 +12,7 @@ the "model" is a course stand-in that follows simple rules (search, read the bes
 | `agent_loop/` | M7.01 | `from_scratch.py` (an agent in about 40 lines of code), `guards.py` (3 failures and their guards, a rupee budget) |
 | `graphs/` | M7.01–M7.02 | `researcher_graph.py` (search → read loop → write, a conditional edge, a reducer), `react_vs_custom.py` |
 | `research_team/` | M7.01 preview, M7.05–M7.06 | the instructor demo team: `team.py`; `patterns.py` (one vs a team, sequential, supervisor, parallel, critic loop), `langgraph_team.py` (the team as one graph), `crewai_team.py`, `compare_frameworks.py` |
-| `mcp_servers/` | M7.07 | `search_server.py` (a real MCP server: 2 tools, a resource, a prompt), `try_search_server.py` (a client), `agent_with_mcp.py`; `sheets_server/` = the **graded mini** starter, `check_server.py`, `backends.py` (local copy or real Google Sheets) |
+| `mcp_servers/` | M7.07 | `search_server.py` (a real MCP server: 2 tools, a resource, a prompt), `try_search_server.py` (a client), `agent_with_mcp.py`, `mcp_config.example.json` + `USE_IN_ANTIGRAVITY.md` (connect them to Antigravity); `sheets_server/` = the **graded mini** starter, `check_server.py`, `backends.py` (local copy or real Google Sheets) |
 | `data/sheets/` | M7.07–M7.12 | the course spreadsheets (Kayal Spices sales; staff pay is out of scope). `python3 tools/make_sheet_data.py` resets them |
 | `approval/` | M7.08 | `interrupt_resume.py` (the brief waits for a person), `approval_queue.py` (policy, timeout = no action, the log), `web_page.py`, `slack_buttons.py` |
 | `permissions/` | M7.08 | `least_privilege.py` (tools per agent), `limits.py` (3 a day per client), `audit.py` (a log you can't quietly edit), `injection_tests.py` (a job ad with hidden instructions) |

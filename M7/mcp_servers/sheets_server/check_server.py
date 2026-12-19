@@ -65,7 +65,7 @@ async def run():
     tests = list((M7 / "mcp_servers" / "sheets_server").glob("tests/test_*.py")) + list((M7 / "tests").glob("test_sheets*.py"))
     results.append(("you wrote a tests file (mcp_servers/sheets_server/tests/test_*.py)", bool(tests)))
     readme = M7 / "mcp_servers" / "sheets_server" / "README.md"
-    results.append(("README.md shows Claude Code and an agent using it", readme.exists() and "claude mcp add" in readme.read_text()))
+    results.append(("README.md shows Antigravity and an agent using it", readme.exists() and "mcpServers" in readme.read_text()))
     for name, ok in results:
         print(f"{'PASS' if ok else 'TODO'}  {name}")
     print(f"\n{sum(ok for _, ok in results)} of {len(results)} done.")

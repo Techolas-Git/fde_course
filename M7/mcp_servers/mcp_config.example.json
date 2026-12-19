@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "course-search": {
+      "command": "/home/YOUR_NAME/ai-engineer/M7/.venv/bin/python",
+      "args": [
+        "mcp_servers/search_server.py"
+      ],
+      "cwd": "/home/YOUR_NAME/ai-engineer/M7"
+    },
+    "course-sheets": {
+      "command": "/home/YOUR_NAME/ai-engineer/M7/.venv/bin/python",
+      "args": [
+        "mcp_servers/sheets_server/server.py"
+      ],
+      "cwd": "/home/YOUR_NAME/ai-engineer/M7",
+      "env": {
+        "SHEETS_READ_ONLY": "1"
+      }
+    }
+  }
+}

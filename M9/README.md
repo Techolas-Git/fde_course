@@ -34,7 +34,7 @@ python3 -m cases.run retail tools                       # what the shop's system
 python3 -m cases.run retail call list_low_stock '{"days_of_cover": 10}'
 CASE=retail uvicorn cases.run:app --port 8200            # the shop's system as a web service
 python3 -m cases.run retail mcp                          # its MCP server (stdio)
-claude mcp add --transport stdio spice-mart -- python3 -m cases.run retail mcp
+# Antigravity: add {"command": "python3", "args": ["-m", "cases.run", "retail", "mcp"], "cwd": "<your M9 folder>"} under mcpServers in .agents/mcp_config.json
 python3 cases/check_cases.py                             # 78 checks across all six
 ```
 Read your case's `PUBLIC_BRIEF.md` and `docs/` before the discovery call. Your stakeholder knows things the brief doesn't say: **ask**. Some numbers are in the data, if you look.

@@ -1,10 +1,10 @@
 """M7.07 · The research team's search tools as an MCP server (real MCP, official Python SDK).
 
-    python3 mcp_servers/search_server.py                       # runs over stdio (what Claude Code starts)
+    python3 mcp_servers/search_server.py                       # runs over stdio (what Antigravity starts)
     python3 mcp_servers/search_server.py http                  # runs over Streamable HTTP on port 8765
     python3 mcp_servers/try_search_server.py                   # a small client that calls it
     npx @modelcontextprotocol/inspector python3 mcp_servers/search_server.py     # test it in MCP Inspector
-    claude mcp add --transport stdio course-search -- python3 "$PWD/mcp_servers/search_server.py"
+    # Antigravity: add it to .agents/mcp_config.json (template: mcp_servers/mcp_config.example.json)
 
 What it offers:
   tools      search(query, k), read_page(page_id)      the model CALLS these

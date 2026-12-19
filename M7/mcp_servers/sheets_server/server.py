@@ -3,7 +3,7 @@
     python3 mcp_servers/sheets_server/server.py                 # stdio
     python3 mcp_servers/sheets_server/check_server.py           # what's done: PASS / TODO for each requirement
     npx @modelcontextprotocol/inspector python3 mcp_servers/sheets_server/server.py
-    claude mcp add --transport stdio course-sheets -- python3 "$PWD/mcp_servers/sheets_server/server.py"
+    # Antigravity: add it to .agents/mcp_config.json (template: mcp_servers/mcp_config.example.json)
 
 Data: the course spreadsheet "Kayal Spices - sales" (data/sheets/; tools/make_sheet_data.py resets it).
 Backend: a local copy by default; the real Google Sheets API with SHEETS_BACKEND=google (service account; see backends.py).
@@ -15,7 +15,7 @@ The brief (all of it is marked; see the Exercises doc for the 20-point scheme):
   * append_row writes only after a confirmation step (preview first, confirm=true second)
   * checked inputs with clear error messages the model can act on (raise ToolError("..."))
   * cell text is data: flag cells that look like instructions; never act on them
-  * at least 5 tests (pytest) through a real MCP client; a README that shows Claude Code AND an agent using it
+  * at least 5 tests (pytest) through a real MCP client; a README that shows Antigravity AND an agent using it
 """
 import os
 import sys

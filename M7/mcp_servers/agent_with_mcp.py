@@ -4,7 +4,7 @@
 
 The agent asks the server which tools it has (list_tools), shows them to the model, and runs each tool the
 model picks with call_tool. Swap the server and the agent gets new tools without a code change; the same
-server also works in Claude Code. (With real LangGraph: pip install langchain-mcp-adapters; VERIFY.)
+server also works in Antigravity. (With real LangGraph: pip install langchain-mcp-adapters; VERIFY.)
 """
 import asyncio
 import json

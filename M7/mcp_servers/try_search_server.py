@@ -1,4 +1,4 @@
-"""M7.07 · A tiny MCP client: start the search server and call it, the way Claude Code or an agent would.
+"""M7.07 · A tiny MCP client: start the search server and call it, the way Antigravity or an agent would.
 
     python3 mcp_servers/try_search_server.py           # starts the server as a subprocess over stdio
     python3 mcp_servers/try_search_server.py memory    # connects in-process (fast, for tests)
