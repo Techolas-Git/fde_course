@@ -1,6 +1,6 @@
 # Spec: To-do app backend (FastAPI + PostgreSQL)
 
-Hand this file to Claude Code in F2.07, together with your `CLAUDE.md`. Ask for a **plan first**.
+Hand this file to Antigravity in F2.07, together with your `GEMINI.md`. Ask for a **plan first**.
 
 ## Goal
 Replace the ready-made F2.05 backend with your own FastAPI backend, so your React to-do app stores its tasks in PostgreSQL.
@@ -41,7 +41,7 @@ Keep the same paths your F2.05 frontend already calls. If the ready-made backend
 - Deployment (F2.13)
 - Due dates, tags, sorting options
 
-## Suggested small steps (one Claude Code request each)
+## Suggested small steps (one Antigravity request each)
 1. Pydantic models: `TodoCreate`, `TodoUpdate`, `Todo`.
 2. `schema.sql` + a repository class with `list/create/get/update/delete` using psycopg.
 3. The 5 routes, using the repository through `Depends`.

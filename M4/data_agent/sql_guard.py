@@ -31,7 +31,7 @@ def _outside_strings(sql: str) -> str:
 def check_sql(sql: str) -> str:
     """Return the cleaned query if it is ONE read-only SELECT; raise UnsafeSQL otherwise.
 
-    TODO (M4.11, Exercise D2). Build it in small steps with Claude Code, one test at a time:
+    TODO (M4.11, Exercise D2). Build it in small steps with Antigravity, one test at a time:
       1. strip comments (_strip), then a trailing ';'
       2. blank out string literals (_outside_strings) so 'Delete me chips' is fine
       3. any ';' left inside -> UnsafeSQL("only ONE statement")

@@ -1,4 +1,4 @@
-# Project context for Claude Code / Cursor
+# Project context for Antigravity / Gemini Code Assist
 
 ## What this project is
 <one paragraph: the app, who uses it, what it does>

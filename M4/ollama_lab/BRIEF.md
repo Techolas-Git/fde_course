@@ -21,7 +21,7 @@ Not graded; the trainer gives feedback. Builds the evidence for one line of your
 - [ ] the results table is filled from real runs, not guesses
 - [ ] the open model's **licence** is written down (from its model card) and allows commercial use
 - [ ] a 5-line recommendation in plain language for a non-technical owner
-- [ ] your AI use log has an entry if Claude Code or Cursor helped you
+- [ ] your AI use log has an entry if Antigravity or Gemini Code Assist helped you
 
 ## If your laptop can't run it
 Pair with someone whose laptop can, or use a lab PC. 8 GB RAM and 5 GB free disk is the minimum

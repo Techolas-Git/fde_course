@@ -40,4 +40,4 @@ python -m webhooks.replay_demo     # same webhook x3: naive 3/3/3, idempotent 1/
 ## Rules for M5
 - Secrets go in `.env` / n8n credentials only. Never in Git, chats or screenshots. If one leaks: rotate it.
 - Test data only: course-made leads. Never put a real enquiry into your sandbox.
-- AI tools (Claude Code / Cursor) are the default: keep your AI use log, and be ready to explain every line.
+- AI tools (Antigravity / Gemini Code Assist) are the default: keep your AI use log, and be ready to explain every line.

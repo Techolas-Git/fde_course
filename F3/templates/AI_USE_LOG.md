@@ -2,4 +2,4 @@
 
 | # | Date | Tool | What I asked | What it gave | What I checked / changed | Kept? |
 |---|---|---|---|---|---|---|
-| 1 | | Claude Code / Cursor | | | | Kept / Changed / Rejected |
+| 1 | | Antigravity / Gemini Code Assist | | | | Kept / Changed / Rejected |

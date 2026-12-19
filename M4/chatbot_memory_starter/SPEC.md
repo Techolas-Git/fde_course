@@ -1,6 +1,6 @@
 # Spec: chatbot with memory (M4.04–M4.05 practice mini-project)
 
-Give this spec to Claude Code or Cursor ONE STEP AT A TIME. Review every diff before you accept it.
+Give this spec to Antigravity or Gemini Code Assist ONE STEP AT A TIME. Review every diff before you accept it.
 Commit after each step that works. Log every prompt in AI_USE_LOG.md.
 
 ## Goal

@@ -1,6 +1,6 @@
 # Reviewing AI-generated code: the checklist (F1.14 checklist + React rules)
 
-Before you accept ANY change from Cursor or Claude Code:
+Before you accept ANY change from Gemini Code Assist or Antigravity:
 
 1. **Read the diff.** Every line. If you can't explain a line, ask the tool to explain it, or reject it.
 2. **Run it.** Click through every feature, including the boring ones. Watch the browser Console for red and yellow messages.

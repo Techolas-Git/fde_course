@@ -1,6 +1,6 @@
 # SPEC · Data analyst agent (graded mini-project, M4) · due M4.15
 
-Give this file to Claude Code or Cursor one section at a time. Review every diff before you accept it.
+Give this file to Antigravity or Gemini Code Assist one section at a time. Review every diff before you accept it.
 
 ## The client
 Kayal Mart's owner runs 6 shops in Kerala. She wants to ask business questions in plain English

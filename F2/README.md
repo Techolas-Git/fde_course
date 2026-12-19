@@ -19,13 +19,13 @@ Unzip into `~/ai-engineer/` so this folder is `~/ai-engineer/F2`. Set-up steps a
 | `frontend-backend/todo-lab` | `api.ts` and `.env.example` for the F2.05 lab (two problems planted) | F2.05 |
 | `fastapi` | Hand-written FastAPI app, Pydantic demo, CRUD with status codes, CORS + settings from `.env`, the notes-API lab starter | F2.06 |
 | `recipe-planner-api/step1_mock` | Demo step: `/plan` returns mock data for the F2.05 React planner | F2.06 |
-| `templates` | `SPEC_TEMPLATE.md`, `CLAUDE.md`, `AI_USE_LOG.md` for AI-coding projects | F2.07 onward |
-| `todo-app` | `TODO_SPEC.md` (hand it to Claude Code) and `schema.sql` for the graded to-do backend | F2.07–F2.08 |
+| `templates` | `SPEC_TEMPLATE.md`, `GEMINI.md`, `AI_USE_LOG.md` for AI-coding projects | F2.07 onward |
+| `todo-app` | `TODO_SPEC.md` (hand it to Antigravity) and `schema.sql` for the graded to-do backend | F2.07–F2.08 |
 | `ai-coding` | A vague request to turn into a spec, the planted-problem AI diff, the Git undo walkthrough | F2.07 |
 | `auth` | Password hashing, a sample JWT to decode, the OAuth flow to label | F2.08 |
 | `llm` | First LLM call, system prompts, JSON + Pydantic, retry once, cost in ₹ | F2.09 |
 | `recipe-planner-api/step2_llm` | Demo step: `/plan` calls a real LLM, validates the JSON, retries once | F2.09 |
-| `career-planner-starter` | Optional project: AI Career Planner spec, `CLAUDE.md`, backend models, React frontend shell | F2.09–F2.10 |
+| `career-planner-starter` | Optional project: AI Career Planner spec, `GEMINI.md`, backend models, React frontend shell | F2.09–F2.10 |
 | `node/hello-node` | First Node + TypeScript script and the type-error demo | F2.11 |
 | `node/express-recipes` | Saved-recipes API in Express + zod (lab reference, 3 tests) | F2.11 |
 | `node/compare` | The same route in FastAPI and Express, side by side | F2.11 |

@@ -10,7 +10,7 @@
 - [ ] 20-conversation eval set runs with one command; the score is in the README
 - [ ] Injection tests from the attack list pass (or the failures are listed honestly)
 - [ ] Unit tests pass (`pytest -q`)
-- [ ] The AI use log shows what you asked Claude Code/Cursor for, what you changed, and what you rejected
+- [ ] The AI use log shows what you asked Antigravity/Gemini Code Assist for, what you changed, and what you rejected
 
 **Deployed**
 - [ ] Live link works from a phone on mobile data

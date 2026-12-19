@@ -1,5 +1,5 @@
 """Load the saved model ONCE (at import), then predict from a plain dict.
-Ask Claude Code / Cursor to help, then explain every line in your AI_USE_LOG.md."""
+Ask Antigravity / Gemini Code Assist to help, then explain every line in your AI_USE_LOG.md."""
 import json, pathlib
 import joblib, pandas as pd
 HERE = pathlib.Path(__file__).resolve().parent

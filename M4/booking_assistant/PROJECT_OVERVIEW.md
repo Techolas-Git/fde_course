@@ -13,7 +13,7 @@ with **two tools** and **PostgreSQL** as its database. It is graded on the 100-p
 
 ## Every project needs
 - a live link · evals in the README · a 2-minute demo video
-- built with Claude Code or Cursor, with the AI use log and the review checklist
+- built with Antigravity or Gemini Code Assist, with the AI use log and the review checklist
 - you can explain and fix every line you ship
 
 ## Before the discovery call

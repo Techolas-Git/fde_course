@@ -6,7 +6,7 @@ cleans them, loads one PostgreSQL table, refreshes a daily summary, is safe to r
   B4 Kozhikode JSON  data/raw/sales/B4_kozhikode_YYYY-MM-DD.json  TODO
 
 Open each raw file and PROFILE it before you write code (F3.11 checklist). Write your issues list in README.md.
-If you use Claude Code or Cursor: you decide every rule; check each one against the real file.
+If you use Antigravity or Gemini Code Assist: you decide every rule; check each one against the real file.
 Run:  python -m etl_exercise.kayal_etl [--full]
 """
 import json

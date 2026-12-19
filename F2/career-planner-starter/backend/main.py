@@ -1,4 +1,4 @@
-# AI Career Planner backend · STARTER. Build the rest with Claude Code from SPEC.md.
+# AI Career Planner backend · STARTER. Build the rest with Antigravity from SPEC.md.
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 

@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { Todo } from "./types";
 
 // GRADED MINI-PROJECT (frontend part): the to-do app frontend.
-// Build it with Cursor, ONE small request at a time, and review every change with the checklist.
+// Build it with Gemini Code Assist, ONE small request at a time, and review every change with the checklist.
 //
 // Must have:
 //   1. Add a to-do (a form with a text box; empty titles are not allowed)

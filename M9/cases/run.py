@@ -6,7 +6,7 @@
     python3 -m cases.run <slug> call <tool> '{"arg": "value"}'
     python3 -m cases.run <slug> baseline           # the numbers behind its success-metric baselines
     uvicorn cases.run:app --port 8200   (with CASE=<slug>)   # its system as a web service
-    python3 -m cases.run <slug> mcp                # its MCP server on stdio (for Claude Code or your agents)
+    python3 -m cases.run <slug> mcp                # its MCP server on stdio (for Antigravity or your agents)
 """
 import importlib
 import json
