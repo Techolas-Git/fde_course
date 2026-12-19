@@ -1,0 +1,32 @@
+[
+ {
+  "supplier_id": "SUP1",
+  "name": "Wayanad Pepper Growers",
+  "lead_days": 3
+ },
+ {
+  "supplier_id": "SUP2",
+  "name": "Idukki Cardamom Co-op",
+  "lead_days": 4
+ },
+ {
+  "supplier_id": "SUP3",
+  "name": "Munnar Tea Traders",
+  "lead_days": 3
+ },
+ {
+  "supplier_id": "SUP4",
+  "name": "Kochi Dry Fruits Importers",
+  "lead_days": 10
+ },
+ {
+  "supplier_id": "SUP5",
+  "name": "Malabar Coconut Mills",
+  "lead_days": 3
+ },
+ {
+  "supplier_id": "SUP6",
+  "name": "Kerala Spice Blends",
+  "lead_days": 5
+ }
+]

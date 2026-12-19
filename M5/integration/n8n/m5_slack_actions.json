@@ -1,0 +1,349 @@
+{
+ "name": "M5 · Slack button clicks (reference)",
+ "nodes": [
+  {
+   "id": "7f658034-b162-57f1-88ec-5e07e87fa2d1",
+   "name": "Slack actions webhook",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    300
+   ],
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "slack-actions",
+    "responseMode": "responseNode",
+    "options": {
+     "rawBody": true
+    }
+   },
+   "webhookId": "m5-slack-actions"
+  },
+  {
+   "id": "b223c120-4c5a-5984-b51a-29c92d533121",
+   "name": "Verify Slack signature",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    220,
+    300
+   ],
+   "parameters": {
+    "jsCode": "// n8n Code node · \"Verify Slack signature\" (Run Once for All Items)\n// Slack signs: v0=HMAC_SHA256(signing_secret, \"v0:\" + timestamp + \":\" + raw_body)\nconst crypto = require('crypto');\nconst secret = $env.SLACK_SIGNING_SECRET;\nreturn $input.all().map((item) => {\n  const h = item.json.headers || {};\n  const ts = h['x-slack-request-timestamp'];\n  const sig = h['x-slack-signature'] || '';\n  if (!item.binary || !item.binary.data) return { json: { valid: false, reason: 'raw body missing' } };\n  const raw = Buffer.from(item.binary.data.data, 'base64');\n  const expected = 'v0=' + crypto.createHmac('sha256', secret).update(`v0:${ts}:`).update(raw).digest('hex');\n  const fresh = Math.abs(Date.now() / 1000 - Number(ts)) <= 300;\n  const same = sig.length === expected.length && crypto.timingSafeEqual(Buffer.from(sig), Buffer.from(expected));\n  if (!fresh || !same) return { json: { valid: false, reason: !fresh ? 'timestamp too old' : 'signature mismatch' } };\n  const payload = JSON.parse(new URLSearchParams(raw.toString('utf8')).get('payload'));\n  const a = payload.actions[0];\n  return { json: { valid: true, action: a.action_id, dealId: a.value, user: payload.user.name,\n                   channel: payload.channel.id, ts: payload.message.ts, blocks: payload.message.blocks } };\n});\n"
+   }
+  },
+  {
+   "id": "05c84452-c20e-5bcf-b7a7-54d35d80a076",
+   "name": "Valid?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    440,
+    300
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "97add66f-d0ad-5a15-bb0a-d3e6b89a2e1d",
+       "leftValue": "={{ $json.valid }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "9b6ed5f9-356f-5ae9-bb3d-64f50b34dda3",
+   "name": "Reply 200 (ack)",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    660,
+    200
+   ],
+   "parameters": {
+    "respondWith": "noData",
+    "options": {
+     "responseCode": 200
+    }
+   }
+  },
+  {
+   "id": "b639df4f-ace7-5bd7-9b57-a05dffa9f620",
+   "name": "Reply 401",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    660,
+    420
+   ],
+   "parameters": {
+    "respondWith": "json",
+    "options": {
+     "responseCode": 401
+    },
+    "responseBody": "={{ { \"error\": $json.reason } }}"
+   }
+  },
+  {
+   "id": "a4cf222b-0ae2-5d21-b82e-abff34cdf8e9",
+   "name": "Which button?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    880,
+    200
+   ],
+   "parameters": {
+    "rules": {
+     "values": [
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "typeValidation": "strict",
+         "version": 2
+        },
+        "conditions": [
+         {
+          "leftValue": "={{ $('Verify Slack signature').item.json.action }}",
+          "rightValue": "mark_contacted",
+          "operator": {
+           "type": "string",
+           "operation": "equals"
+          }
+         }
+        ],
+        "combinator": "and"
+       },
+       "renameOutput": true,
+       "outputKey": "mark_contacted"
+      },
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "typeValidation": "strict",
+         "version": 2
+        },
+        "conditions": [
+         {
+          "leftValue": "={{ $('Verify Slack signature').item.json.action }}",
+          "rightValue": "call_now",
+          "operator": {
+           "type": "string",
+           "operation": "equals"
+          }
+         }
+        ],
+        "combinator": "and"
+       },
+       "renameOutput": true,
+       "outputKey": "call_now"
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "c0cccace-1b8c-56e0-8964-90ebbe54f179",
+   "name": "Stage -> Contacted",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1100,
+    100
+   ],
+   "parameters": {
+    "method": "PATCH",
+    "url": "=https://api.hubapi.com/crm/v3/objects/deals/{{ $('Verify Slack signature').item.json.dealId }}",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ properties: { dealstage: \"qualifiedtobuy\" } }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "HubSpot service key"
+    }
+   }
+  },
+  {
+   "id": "b022da7c-fa1a-54e2-bc87-781c9487b512",
+   "name": "Assign counsellor",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1100,
+    300
+   ],
+   "parameters": {
+    "method": "PATCH",
+    "url": "=https://api.hubapi.com/crm/v3/objects/deals/{{ $('Verify Slack signature').item.json.dealId }}",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ properties: { assigned_counsellor: $(\"Verify Slack signature\").item.json.user } }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "HubSpot service key"
+    }
+   }
+  },
+  {
+   "id": "b99cd537-67bc-5fe9-88c7-aa5f58f7598c",
+   "name": "Edit Slack message",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1320,
+    200
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://slack.com/api/chat.update",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "slackOAuth2Api",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ (() => { const c = $('Verify Slack signature').item.json; const done = c.action === 'call_now' ? `:telephone_receiver: ${c.user} is calling` : `:white_check_mark: Marked contacted by ${c.user} at ${$now.setZone('Asia/Kolkata').toFormat('hh:mm a')}`; return JSON.stringify({ channel: c.channel, ts: c.ts, text: 'Lead updated', blocks: c.blocks.filter(b => b.type !== 'actions').concat([{ type: 'context', elements: [{ type: 'mrkdwn', text: done }] }]) }); })() }}"
+   },
+   "credentials": {
+    "slackOAuth2Api": {
+     "id": "REPLACE_ME",
+     "name": "Slack lead-alerts (OAuth2)"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Slack actions webhook": {
+   "main": [
+    [
+     {
+      "node": "Verify Slack signature",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Verify Slack signature": {
+   "main": [
+    [
+     {
+      "node": "Valid?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Valid?": {
+   "main": [
+    [
+     {
+      "node": "Reply 200 (ack)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Reply 401",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Reply 200 (ack)": {
+   "main": [
+    [
+     {
+      "node": "Which button?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Which button?": {
+   "main": [
+    [
+     {
+      "node": "Stage -> Contacted",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Assign counsellor",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Stage -> Contacted": {
+   "main": [
+    [
+     {
+      "node": "Edit Slack message",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Assign counsellor": {
+   "main": [
+    [
+     {
+      "node": "Edit Slack message",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "active": false,
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Asia/Kolkata"
+ },
+ "meta": {
+  "note": "M5 reference. Replace REPLACE_ME credentials after import. Built for n8n 2.x; verify on first run."
+ }
+}

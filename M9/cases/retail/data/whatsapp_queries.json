@@ -1,0 +1,2602 @@
+[
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "other",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "refund_or_damage",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "refund_or_damage",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "refund_or_damage",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "other",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "refund_or_damage",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "other",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "refund_or_damage",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "other",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "other",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "other",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "other",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "refund_or_damage",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "other",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "refund_or_damage",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "refund_or_damage",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "other",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "other",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "refund_or_damage",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "other",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "refund_or_damage",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "refund_or_damage",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "refund_or_damage",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "other",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "other",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "refund_or_damage",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "refund_or_damage",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "other",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "other",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "other",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "other",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "other",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "refund_or_damage",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "refund_or_damage",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "refund_or_damage",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "refund_or_damage",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "other",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "other",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "other",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "refund_or_damage",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "refund_or_damage",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "refund_or_damage",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "refund_or_damage",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "other",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "other",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "other",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "refund_or_damage",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-10",
+  "topic": "product_question",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "product_question",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "other",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "other",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-11",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "other",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-12",
+  "topic": "where_is_my_order",
+  "reply_minutes": 180
+ },
+ {
+  "date": "2027-02-07",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-14",
+  "topic": "refund_or_damage",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "refund_or_damage",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-06",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "product_question",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "product_question",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-13",
+  "topic": "bulk_or_discount",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-02",
+  "topic": "where_is_my_order",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "where_is_my_order",
+  "reply_minutes": 5
+ },
+ {
+  "date": "2027-02-08",
+  "topic": "where_is_my_order",
+  "reply_minutes": 90
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "where_is_my_order",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-04",
+  "topic": "other",
+  "reply_minutes": 360
+ },
+ {
+  "date": "2027-02-09",
+  "topic": "product_question",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-05",
+  "topic": "other",
+  "reply_minutes": 45
+ },
+ {
+  "date": "2027-02-03",
+  "topic": "product_question",
+  "reply_minutes": 20
+ },
+ {
+  "date": "2027-02-15",
+  "topic": "other",
+  "reply_minutes": 5
+ }
+]

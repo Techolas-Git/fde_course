@@ -1,0 +1,15 @@
+{
+  "location": {
+    "name": "Kochi",
+    "region": "Kerala",
+    "country": "India"
+  },
+  "current": {
+    "temp_c": 31.4,
+    "humidity": 74,
+    "condition": {
+      "text": "Partly cloudy",
+      "code": 1003
+    }
+  }
+}

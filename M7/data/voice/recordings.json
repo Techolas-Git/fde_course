@@ -1,0 +1,15 @@
+{
+ "_about": "Course-made voice set (M7.10, M7.21). The SCRIPTS below are read aloud by course staff to make the audio (wav files go in data/voice/audio/, recorded with consent; see voice/consent.py). 'reference' is what was said. 'stand_in_heard' is what the course STAND-IN speech-to-text returns: errors written by the course team to show typical problems (numbers, names, Manglish, noise). It is NOT measured output of any real service. Run voice/stt_compare.py with VOICE_SERVICE=sarvam and the audio files to measure a real service.",
+ "recordings": [
+  {"id": "V01", "language": "en", "noise": "quiet", "seconds": 4.1, "reference": "I want to book a table for four people on Saturday at eight pm", "stand_in_heard": "I want to book a table for four people on Saturday at eight pm"},
+  {"id": "V02", "language": "en", "noise": "traffic", "seconds": 4.6, "reference": "can you move my booking from seven thirty to eight fifteen", "stand_in_heard": "can you move my booking from seven thirty to eighty fifteen"},
+  {"id": "V03", "language": "en", "noise": "quiet", "seconds": 3.2, "reference": "my name is Anoop Varghese and my number ends in four two one", "stand_in_heard": "my name is a noop for geese and my number ends in for two one"},
+  {"id": "V04", "language": "en", "noise": "cafe", "seconds": 3.9, "reference": "is there parking near the Edappally branch", "stand_in_heard": "is there parking near the a doppler branch"},
+  {"id": "V05", "language": "ml", "noise": "quiet", "seconds": 3.4, "reference": "നാളെ രാത്രി എട്ടു മണിക്ക് നാല് പേർക്ക് ഒരു ടേബിൾ വേണം", "stand_in_heard": "നാളെ രാത്രി എട്ടു മണിക്ക് നാല് പേർക്ക് ഒരു ടേബിൾ വേണം"},
+  {"id": "V06", "language": "ml", "noise": "traffic", "seconds": 3.0, "reference": "ബുക്കിംഗ് ക്യാൻസൽ ചെയ്യണം", "stand_in_heard": "ബുക്കിംഗ് ക്യാൻസൽ ചെയ്യണോ"},
+  {"id": "V07", "language": "manglish", "noise": "quiet", "seconds": 4.4, "reference": "saturday evening oru table venam four people undu", "stand_in_heard": "saturday evening or a table when am four people under"},
+  {"id": "V08", "language": "manglish", "noise": "cafe", "seconds": 4.0, "reference": "booking eight manikku aakkamo pls", "stand_in_heard": "booking eight money cool aakamo please"},
+  {"id": "V09", "language": "manglish", "noise": "traffic", "seconds": 3.6, "reference": "ente booking confirm aayo", "stand_in_heard": "and a booking confirm I owe"},
+  {"id": "V10", "language": "en", "noise": "quiet", "seconds": 2.8, "reference": "no that is wrong it is six people not five", "stand_in_heard": "no that is wrong it is six people not five"}
+ ]
+}

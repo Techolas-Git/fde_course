@@ -1,0 +1,6722 @@
+[
+ {
+  "slot_id": "S-20270215-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-15",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-15",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-15",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-15",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270215-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270215-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-15",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-16",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-16",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-16",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-16",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270216-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270216-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-16",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-17",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-17",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-17",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-17",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270217-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270217-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-17",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-18",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-18",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-18",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-18",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270218-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270218-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-18",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-19",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-19",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-19",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-19",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270219-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270219-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-19",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-20",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-20",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-20",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-20",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270220-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270220-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-20",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-22",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-22",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-22",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-22",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270222-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270222-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-22",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-23",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-23",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-23",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-23",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270223-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270223-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-23",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-24",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-24",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-24",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-24",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270224-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270224-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-24",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-25",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-25",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-25",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-25",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270225-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270225-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-25",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-26",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-26",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-26",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-26",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "09:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270226-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270226-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-26",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR1-0900",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR1-0915",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR1-0930",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR1-0945",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR1-1000",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR1-1015",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR1-1030",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR1-1045",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR1-1100",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR1-1115",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR1-1130",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR1-1145",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "11:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR1-1200",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR1-1215",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR1-1230",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR1-1245",
+  "doctor_id": "DR1",
+  "date": "2027-02-27",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR2-0900",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR2-0915",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR2-0930",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR2-0945",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "09:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR2-1000",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR2-1015",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR2-1030",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR2-1045",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR2-1100",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR2-1115",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR2-1130",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR2-1145",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR2-1200",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR2-1215",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR2-1230",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR2-1245",
+  "doctor_id": "DR2",
+  "date": "2027-02-27",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR3-0900",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR3-0915",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR3-0930",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR3-0945",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR3-1000",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR3-1015",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "10:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR3-1030",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR3-1045",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR3-1100",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR3-1115",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR3-1130",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR3-1145",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR3-1200",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR3-1215",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "12:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR3-1230",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR3-1245",
+  "doctor_id": "DR3",
+  "date": "2027-02-27",
+  "time": "12:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR4-0900",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "09:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR4-0915",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-0930",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "09:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR4-0945",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR4-1000",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-1015",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-1030",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "10:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-1045",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "10:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR4-1100",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "11:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-1115",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "11:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-1130",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "11:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-1145",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-1200",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR4-1215",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-1230",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "12:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR4-1245",
+  "doctor_id": "DR4",
+  "date": "2027-02-27",
+  "time": "12:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR5-0900",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "09:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR5-0915",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "09:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR5-0930",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "09:30",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR5-0945",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "09:45",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR5-1000",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR5-1015",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "10:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR5-1030",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "10:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR5-1045",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "10:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR5-1100",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "11:00",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR5-1115",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "11:15",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR5-1130",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "11:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR5-1145",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "11:45",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR5-1200",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR5-1215",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "12:15",
+  "free": true
+ },
+ {
+  "slot_id": "S-20270227-DR5-1230",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "12:30",
+  "free": false
+ },
+ {
+  "slot_id": "S-20270227-DR5-1245",
+  "doctor_id": "DR5",
+  "date": "2027-02-27",
+  "time": "12:45",
+  "free": true
+ }
+]

@@ -1,0 +1,30 @@
+{"id": 1, "text": "Where is my order NK-10234?", "label": "order_status"}
+{"id": 2, "text": "Has my parcel shipped yet?", "label": "order_status"}
+{"id": 3, "text": "When will NK-10245 arrive in Bengaluru?", "label": "order_status"}
+{"id": 4, "text": "Ente order evide ethi?", "label": "order_status"}
+{"id": 5, "text": "Tracking number kittiyilla, order status parayamo?", "label": "order_status"}
+{"id": 6, "text": "It's been 6 days, still not delivered", "label": "order_status"}
+{"id": 7, "text": "Is my coffee packed?", "label": "order_status"}
+{"id": 8, "text": "Delivery date for NK-10231 please", "label": "order_status"}
+{"id": 9, "text": "I want to return the saree, colour is different", "label": "return"}
+{"id": 10, "text": "How do I return an unopened pack of banana chips?", "label": "return"}
+{"id": 11, "text": "Tumbler vannathu dent aayi, return cheyyanam", "label": "return"}
+{"id": 12, "text": "Can I send back the mundu? Tags are still on", "label": "return"}
+{"id": 13, "text": "Refund for my return RET-0001 not received", "label": "return"}
+{"id": 14, "text": "Return pickup eppol varum?", "label": "return"}
+{"id": 15, "text": "Wrong item delivered, I ordered cardamom not pepper", "label": "return"}
+{"id": 16, "text": "Your delivery boy was very rude to my mother", "label": "complaint"}
+{"id": 17, "text": "Third time the app crashed at payment, very bad service", "label": "complaint", "hard": true}
+{"id": 18, "text": "The saree that was delivered is torn at the border", "label": "return"}
+{"id": 19, "text": "Customer care WhatsApp il aarum reply cheyyunilla", "label": "complaint"}
+{"id": 20, "text": "I was charged twice for one order", "label": "complaint"}
+{"id": 21, "text": "Worst experience, never buying again", "label": "complaint"}
+{"id": 22, "text": "Do you sell Kerala halwa?", "label": "other"}
+{"id": 23, "text": "Is cash on delivery available in Kottayam?", "label": "other"}
+{"id": 24, "text": "Shop timing enthanu?", "label": "other"}
+{"id": 25, "text": "Do you have a store in Thrissur I can visit?", "label": "other"}
+{"id": 26, "text": "Can I pay by UPI?", "label": "other"}
+{"id": 27, "text": "Is delivery free above 999?", "label": "other"}
+{"id": 28, "text": "Kasavu saree stock undo?", "label": "other"}
+{"id": 29, "text": "My number is 9847012345, call me about my order", "label": "order_status"}
+{"id": 30, "text": "Send the invoice to anjali.menon@example.com for NK-10231", "label": "other", "hard": true}

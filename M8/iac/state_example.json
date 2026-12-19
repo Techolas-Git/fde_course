@@ -1,0 +1,10 @@
+{
+  "version": 4,
+  "terraform_version": "1.17.0",
+  "resources": [
+    {"type": "azurerm_resource_group", "name": "hr", "instances": [{"attributes": {"name": "hr-dev", "location": "centralindia"}}]},
+    {"type": "azurerm_container_app", "name": "assistant", "instances": [{"attributes": {
+      "name": "hr-assistant",
+      "secret": [{"name": "model-key", "value": "not-a-real-key-but-real-ones-sit-right-here"}]}}]}
+  ]
+}

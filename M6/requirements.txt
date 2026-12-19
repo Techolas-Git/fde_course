@@ -1,0 +1,19 @@
+# M6 (M6.01–M6.10) - install with: pip install -r requirements.txt
+numpy
+scipy
+scikit-learn
+pypdf
+pdfplumber
+reportlab          # only for tools/make_course_docs.py
+beautifulsoup4
+lxml
+requests
+pytesseract        # also needs the Tesseract program: see the Setup Guide
+opencv-python-headless
+pytest
+pydantic           # M6.06: checking LLM-extracted filters
+# for real projects (installed on the lab machines; not needed for the offline demos):
+psycopg[binary]
+pgvector
+qdrant-client
+sentence-transformers   # for BAAI/bge-m3 (about 2.3 GB download on first use)

@@ -1,0 +1,144 @@
+[
+  {
+    "file": "form_01_leave.jpg",
+    "kind": "leave",
+    "malayalam_labels": false,
+    "angle_deg": -2.13,
+    "values": {
+      "name": "Anjali Menon",
+      "id": "NS-1043",
+      "type": "Casual leave",
+      "from": "03/12/2026",
+      "to": "03/12/2026",
+      "days": "1",
+      "reason": "Family function in Thrissur"
+    }
+  },
+  {
+    "file": "form_02_leave.jpg",
+    "kind": "leave",
+    "malayalam_labels": false,
+    "angle_deg": 0.49,
+    "values": {
+      "name": "Rahul Nair",
+      "id": "NS-1107",
+      "type": "Sick leave",
+      "from": "05/12/2026",
+      "to": "06/12/2026",
+      "days": "2",
+      "reason": "Fever"
+    }
+  },
+  {
+    "file": "form_03_leave.jpg",
+    "kind": "leave",
+    "malayalam_labels": true,
+    "angle_deg": -2.11,
+    "values": {
+      "name": "Fathima Beevi",
+      "id": "NS-0982",
+      "type": "Earned leave",
+      "from": "07/12/2026",
+      "to": "09/12/2026",
+      "days": "3",
+      "reason": "Trip to Munnar"
+    }
+  },
+  {
+    "file": "form_04_leave.jpg",
+    "kind": "leave",
+    "malayalam_labels": false,
+    "angle_deg": 2.87,
+    "values": {
+      "name": "Joseph Thomas",
+      "id": "NS-1215",
+      "type": "Casual leave",
+      "from": "09/12/2026",
+      "to": "09/12/2026",
+      "days": "1",
+      "reason": "Bank work"
+    }
+  },
+  {
+    "file": "form_05_leave.jpg",
+    "kind": "leave",
+    "malayalam_labels": false,
+    "angle_deg": 2.76,
+    "values": {
+      "name": "Sreelakshmi K",
+      "id": "NS-1301",
+      "type": "Sick leave",
+      "from": "11/12/2026",
+      "to": "15/12/2026",
+      "days": "5",
+      "reason": "Sister's wedding"
+    }
+  },
+  {
+    "file": "form_06_leave.jpg",
+    "kind": "leave",
+    "malayalam_labels": true,
+    "angle_deg": 2.27,
+    "values": {
+      "name": "Arjun Pillai",
+      "id": "NS-0877",
+      "type": "Earned leave",
+      "from": "13/12/2026",
+      "to": "14/12/2026",
+      "days": "2",
+      "reason": "Dental surgery"
+    }
+  },
+  {
+    "file": "form_07_claim.jpg",
+    "kind": "claim",
+    "malayalam_labels": false,
+    "angle_deg": 1.26,
+    "values": {
+      "name": "Neethu George",
+      "id": "NS-1188",
+      "date": "16/11/2026",
+      "purpose": "Client visit to Infopark",
+      "amount": "1,240"
+    }
+  },
+  {
+    "file": "form_08_claim.jpg",
+    "kind": "claim",
+    "malayalam_labels": false,
+    "angle_deg": -1.52,
+    "values": {
+      "name": "Mohammed Shafi",
+      "id": "NS-1254",
+      "date": "17/11/2026",
+      "purpose": "Taxi to Kochi airport",
+      "amount": "1,850"
+    }
+  },
+  {
+    "file": "form_09_claim.jpg",
+    "kind": "claim",
+    "malayalam_labels": true,
+    "angle_deg": -2.22,
+    "values": {
+      "name": "Divya Varghese",
+      "id": "NS-1022",
+      "date": "18/11/2026",
+      "purpose": "Team lunch with client",
+      "amount": "4,500"
+    }
+  },
+  {
+    "file": "form_10_claim.jpg",
+    "kind": "claim",
+    "malayalam_labels": false,
+    "angle_deg": -1.32,
+    "values": {
+      "name": "Vishnu Prasad",
+      "id": "NS-1330",
+      "date": "19/11/2026",
+      "purpose": "Train to Coimbatore",
+      "amount": "985"
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "results": [
+    {
+      "id": 1273874,
+      "name": "Kochi",
+      "latitude": 9.93988,
+      "longitude": 76.26022,
+      "elevation": 3.0,
+      "feature_code": "PPL",
+      "country_code": "IN",
+      "timezone": "Asia/Kolkata",
+      "country": "India",
+      "admin1": "Kerala",
+      "admin2": "Ernakulam"
+    }
+  ],
+  "generationtime_ms": 0.6
+}

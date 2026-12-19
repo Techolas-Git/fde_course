@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+__pycache__/
+.pytest_cache/
+gateway/spend.jsonl
+traces/
+evals/candidates*.jsonl
+practice/leave_bot/audit.log

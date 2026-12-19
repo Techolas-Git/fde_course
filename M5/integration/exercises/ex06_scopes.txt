@@ -1,0 +1,18 @@
+Ex 6 · A Slack app for lead alerts was submitted with these scopes. It only needs to:
+  (a) post an alert into #lead-alerts (the bot is invited to the channel)
+  (b) edit its own alert after a button click
+  (c) receive button clicks
+Cut the list to the minimum and explain each scope you keep (one line each).
+
+admin
+channels:history
+channels:read
+chat:write
+chat:write.public
+commands
+files:write
+groups:read
+im:write
+incoming-webhook
+users:read
+users:read.email

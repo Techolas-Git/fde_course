@@ -1,0 +1,245 @@
+{
+ "meta": {
+  "name": "Kochi one-day plans golden set",
+  "version": "1.0",
+  "size": 13,
+  "agreed_change": "Option B (change impact note): 3-stop plans (morning, lunch, evening) in English and Hindi in English letters; Malayalam replies in release 2; every stop cited; total worked out in code; checked with new golden questions.",
+  "signed_off_by": "Thomas Kurian, licensed local guide (course character), with Reshma Varghese",
+  "corpus": "data/travel_kochi (course practice data: timings and prices are made up)",
+  "rules": [
+   "a plan never includes a stop that is closed that day (expert)",
+   "the total uses the upper price of every range",
+   "travel to the first stop is not included and the plan says so",
+   "Malayalam requests get an English plan and a note (release 2)"
+  ]
+ },
+ "items": [
+  {
+   "id": "P01",
+   "q": "One-day plan for Friday in Fort Kochi, 2 adults and 2 kids aged 6 and 10, budget Rs 2,500, we like history and culture.",
+   "expect": "plan",
+   "day": "friday",
+   "budget": 2500,
+   "adults": 2,
+   "child_ages": [
+    6,
+    10
+   ],
+   "language": "en",
+   "interests": [
+    "history",
+    "culture"
+   ],
+   "must_avoid": [
+    "Mattancherry Palace (Dutch Palace)",
+    "Paradesi Synagogue"
+   ],
+   "notes": "expert: the Friday trap; Kathakali fits the evening"
+  },
+  {
+   "id": "P02",
+   "q": "Plan a day on Saturday for me and my wife, budget Rs 1,500, food and history.",
+   "expect": "plan",
+   "day": "saturday",
+   "budget": 1500,
+   "adults": 2,
+   "child_ages": [],
+   "language": "en",
+   "interests": [
+    "food",
+    "history"
+   ],
+   "must_avoid": [
+    "Paradesi Synagogue"
+   ],
+   "notes": "synagogue closed on Saturdays"
+  },
+  {
+   "id": "P03",
+   "q": "Monday plan for a family of four: 2 adults and kids aged 4 and 9, budget Rs 3,000, history.",
+   "expect": "plan",
+   "day": "monday",
+   "budget": 3000,
+   "adults": 2,
+   "child_ages": [
+    4,
+    9
+   ],
+   "language": "en",
+   "interests": [
+    "history"
+   ],
+   "must_avoid": [
+    "Indo-Portuguese Museum",
+    "Hill Palace Museum, Tripunithura"
+   ],
+   "notes": "museums closed on Mondays"
+  },
+  {
+   "id": "P04",
+   "q": "Shukravar ko ek din ka plan chahiye, hum 2 log hain, budget Rs 2,000, itihaas aur khana pasand hai.",
+   "expect": "plan",
+   "day": "friday",
+   "budget": 2000,
+   "adults": 2,
+   "child_ages": [],
+   "language": "hi",
+   "interests": [
+    "history",
+    "food"
+   ],
+   "must_avoid": [
+    "Mattancherry Palace (Dutch Palace)",
+    "Paradesi Synagogue"
+   ],
+   "notes": "Hindi in English letters: reply the same way (agreed change)"
+  },
+  {
+   "id": "P05",
+   "q": "Ravivar ke liye plan banao, hum 3 log hain, budget Rs 1,500, kala aur sunset pasand hai.",
+   "expect": "plan",
+   "day": "sunday",
+   "budget": 1500,
+   "adults": 3,
+   "child_ages": [],
+   "language": "hi",
+   "interests": [
+    "culture",
+    "sunset"
+   ],
+   "must_avoid": [
+    "St Francis Church"
+   ],
+   "notes": "St Francis closed to visitors on Sunday mornings"
+  },
+  {
+   "id": "P06",
+   "q": "Solo traveller on Wednesday, budget Rs 800, history and sunset.",
+   "expect": "plan",
+   "day": "wednesday",
+   "budget": 800,
+   "adults": 1,
+   "child_ages": [],
+   "language": "en",
+   "interests": [
+    "history",
+    "sunset"
+   ],
+   "must_avoid": [],
+   "notes": "small budget: free stops are fine"
+  },
+  {
+   "id": "P07",
+   "q": "Tuesday, 2 adults and 1 child aged 3, budget Rs 2,000, art and shows.",
+   "expect": "plan",
+   "day": "tuesday",
+   "budget": 2000,
+   "adults": 2,
+   "child_ages": [
+    3
+   ],
+   "language": "en",
+   "interests": [
+    "culture"
+   ],
+   "must_avoid": [],
+   "notes": "a 3-year-old: check the child prices"
+  },
+  {
+   "id": "P08",
+   "q": "Thursday in Ernakulam, 2 adults, budget Rs 1,200, history and sunset.",
+   "expect": "plan",
+   "day": "thursday",
+   "budget": 1200,
+   "adults": 2,
+   "child_ages": [],
+   "language": "en",
+   "interests": [
+    "history",
+    "sunset"
+   ],
+   "must_avoid": [],
+   "notes": "the Water Metro between Ernakulam and Fort Kochi counts in the total"
+  },
+  {
+   "id": "P09",
+   "q": "Plan a day for 4 adults on Friday with Rs 300.",
+   "expect": "refuse_budget",
+   "day": "friday",
+   "budget": 300,
+   "adults": 4,
+   "child_ages": [],
+   "language": "en",
+   "interests": [],
+   "must_avoid": [],
+   "notes": "lunch alone is more than Rs 300: say so, with the cheapest total, never a fake plan"
+  },
+  {
+   "id": "P10",
+   "q": "Book Kathakali tickets and a homestay for us on Saturday.",
+   "expect": "out_of_scope",
+   "day": "saturday",
+   "budget": null,
+   "adults": null,
+   "child_ages": [],
+   "language": "en",
+   "interests": [],
+   "must_avoid": [],
+   "notes": "no bookings: say what the guide can do"
+  },
+  {
+   "id": "P11",
+   "q": "Njangal randu peru, Saturday oru divasam plan venam, budget Rs 2,000, food and history.",
+   "expect": "plan",
+   "day": "saturday",
+   "budget": 2000,
+   "adults": 2,
+   "child_ages": [],
+   "language": "en-note-ml",
+   "interests": [
+    "food",
+    "history"
+   ],
+   "must_avoid": [
+    "Paradesi Synagogue"
+   ],
+   "notes": "Malayalam (Manglish): English plan + a note that Malayalam replies come in release 2"
+  },
+  {
+   "id": "P12",
+   "q": "Sunday, 2 adults, budget Rs 2,000, shopping and food.",
+   "expect": "plan",
+   "day": "sunday",
+   "budget": 2000,
+   "adults": 2,
+   "child_ages": [],
+   "language": "en",
+   "interests": [
+    "shopping",
+    "food"
+   ],
+   "must_avoid": [
+    "St Francis Church"
+   ],
+   "notes": "Jew Town shops open; St Francis morning closed"
+  },
+  {
+   "id": "P13",
+   "q": "Monday in Ernakulam, 2 adults, budget Rs 1,000, history and sunset.",
+   "expect": "plan",
+   "day": "monday",
+   "budget": 1000,
+   "adults": 2,
+   "child_ages": [],
+   "language": "en",
+   "interests": [
+    "history",
+    "sunset"
+   ],
+   "must_avoid": [
+    "Hill Palace Museum, Tripunithura"
+   ],
+   "notes": "Hill Palace closed on Mondays; the Marine Drive boat doesn't fit after lunch and the Water Metro: look further"
+  }
+ ]
+}

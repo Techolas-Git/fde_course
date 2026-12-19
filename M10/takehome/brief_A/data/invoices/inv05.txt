@@ -1,0 +1,14 @@
+TAX INVOICE
+Supplier: Ambalakara Cement Depot
+Invoice No: ACD-2214
+Invoice Date: 2027-02-01
+Due Date: 2027-03-03
+Bill to: Pachakili Supplies, Kochi
+
+Description | Qty | Rate | Amount
+PPC cement 50 kg bag | 19 | 385 | 7315
+OPC cement 50 kg bag | 9 | 410 | 3690
+
+Subtotal: 11005
+GST 18%: 1981
+Total: 12986

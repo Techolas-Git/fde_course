@@ -1,0 +1,12 @@
+{
+  "P1": {"target_roles": ["Junior data analyst", "MIS executive"], "skill_gaps": ["SQL", "Power BI", "statistics basics"],
+         "roadmap": [{"days": "1-30", "focus": "SQL with a sales dataset"}, {"days": "31-60", "focus": "Power BI dashboards"}, {"days": "61-90", "focus": "2 portfolio projects + applications"}]},
+  "P2": {"target_roles": ["Junior Python developer", "Automation engineer (trainee)"], "skill_gaps": ["Git", "web APIs", "SQL"],
+         "roadmap": [{"days": "1-30", "focus": "Python + Git daily"}, {"days": "31-60", "focus": "FastAPI project"}, {"days": "61-90", "focus": "Automate a CAD report; portfolio"}]},
+  "P3": {"target_roles": ["Junior frontend developer"], "skill_gaps": ["modern JavaScript", "React"],
+         "roadmap": [{"days": "1-30", "focus": "JavaScript refresh"}, {"days": "31-60", "focus": "React to-do app"}]},
+  "P4": {"target_roles": ["Digital marketing executive", "Social media coordinator"], "skill_gaps": ["Meta Ads basics", "Google Analytics", "copywriting"],
+         "roadmap": [{"days": "1-30", "focus": "Free Google and Meta courses"}, {"days": "31-60", "focus": "Run a page for a local shop"}, {"days": "61-90", "focus": "Case study + apply"}]},
+  "P5": {"target_roles": ["Technical writer (junior)", "Content designer"], "skill_gaps": ["Markdown + Git", "API basics", "docs tools"],
+         "roadmap": [{"days": "1-30", "focus": "Markdown, Git, read API docs"}, {"days": "31-60", "focus": "Rewrite 3 open-source READMEs"}, {"days": "61-90", "focus": "Docs portfolio + bilingual sample"}]}
+}

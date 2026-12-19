@@ -1,0 +1,127 @@
+{
+  "name": "M5 Demo v1 · Feedback form → sheet",
+  "nodes": [
+    {
+      "id": "00000001-0005-4000-8000-000000000000",
+      "position": [
+        0,
+        0
+      ],
+      "name": "New form response",
+      "type": "n8n-nodes-base.googleSheetsTrigger",
+      "typeVersion": 1,
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PASTE_YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Form responses 1"
+        },
+        "event": "rowAdded",
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsTriggerOAuth2Api": {
+          "id": "REPLACE_ME",
+          "name": "Google Sheets Trigger account"
+        }
+      }
+    },
+    {
+      "id": "00000002-0005-4000-8000-000000000000",
+      "position": [
+        220,
+        0
+      ],
+      "name": "Normalise feedback",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "// n8n Code node · \"Normalise feedback\" · Mode: Run Once for All Items\n// Turns Google Form column names into short, clean field names.\nconst out = [];\nfor (const item of $input.all()) {\n  const r = item.json;\n  out.push({\n    json: {\n      received_at: r[\"Timestamp\"] ?? r.timestamp,\n      name: String(r[\"Name\"] ?? r.name ?? \"\").trim(),\n      email: String(r[\"Email\"] ?? r.email ?? \"\")\n        .trim().toLowerCase(),\n      order_id: String(r[\"Order ID\"] ?? r.order_id ?? \"\").trim(),\n      rating: Number(r[\"Rating\"] ?? r.rating),\n      message: String(r[\"Your feedback\"] ?? r.message ?? \"\")\n        .trim(),\n    },\n  });\n}\nreturn out;\n"
+      }
+    },
+    {
+      "id": "00000003-0005-4000-8000-000000000000",
+      "position": [
+        440,
+        0
+      ],
+      "name": "Add to All feedback",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PASTE_YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "All feedback"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "REPLACE_ME",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "New form response": {
+      "main": [
+        [
+          {
+            "node": "Normalise feedback",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalise feedback": {
+      "main": [
+        [
+          {
+            "node": "Add to All feedback",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata",
+    "saveManualExecutions": true
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": [
+    {
+      "name": "M5"
+    }
+  ]
+}

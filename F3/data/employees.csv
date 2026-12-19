@@ -1,0 +1,21 @@
+emp_id,name,department,monthly_salary
+1,Anjali Joseph,Sales,37200
+2,Arjun Rahman,Sales,31200
+3,Fathima Das,Sales,41400
+4,Nikhil Thomas,Sales,41400
+5,Meera Mathew,Sales,36900
+6,Rahul Kurian,Accounts,44800
+7,Sneha Nair,Accounts,36600
+8,Joseph Krishnan,Accounts,40300
+9,Aswathy Pillai,Accounts,40800
+10,Vishnu George,Accounts,45500
+11,Nimisha Varghese,Store Ops,32600
+12,Basil Menon,Store Ops,29800
+13,Anjali Krishnan,Store Ops,29400
+14,Arjun Pillai,Store Ops,32800
+15,Fathima George,Store Ops,33800
+16,Nikhil Varghese,IT,50200
+17,Meera Menon,IT,56500
+18,Rahul Joseph,IT,67100
+19,Sneha Rahman,IT,49400
+20,Joseph Das,IT,45300

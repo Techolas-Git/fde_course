@@ -1,0 +1,27 @@
+[
+ {
+  "agent_id": "AG1",
+  "name": "Anil Haneef",
+  "weekend": true
+ },
+ {
+  "agent_id": "AG2",
+  "name": "Neethu Mathew",
+  "weekend": true
+ },
+ {
+  "agent_id": "AG3",
+  "name": "Deepa Haneef",
+  "weekend": false
+ },
+ {
+  "agent_id": "AG4",
+  "name": "Shilpa George",
+  "weekend": false
+ },
+ {
+  "agent_id": "AG5",
+  "name": "Teena Kumar",
+  "weekend": false
+ }
+]

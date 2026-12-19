@@ -1,0 +1,84 @@
+{
+  "name": "Lead intake (before the move)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "enquiry",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "name": "Webhook /enquiry",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "lead-enquiry"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://hooks.example.in/forward?target=http://localhost:5678/webhook-test/enquiry",
+        "options": {}
+      },
+      "name": "Forward copy to backup flow",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "#counsellors",
+          "mode": "name"
+        },
+        "text": "New lead",
+        "otherOptions": {},
+        "authentication": "accessToken",
+        "accessToken": "xoxb-1234-5678-abcdefghijkl"
+      },
+      "name": "Slack alert",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [
+        440,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook /enquiry": {
+      "main": [
+        [
+          {
+            "node": "Forward copy to backup flow",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Forward copy to backup flow": {
+      "main": [
+        [
+          {
+            "node": "Slack alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

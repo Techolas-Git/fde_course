@@ -1,0 +1,14 @@
+{
+ "8a0436606c7d": {
+  "damage": true,
+  "note": "steel tumbler dented on one side",
+  "file": "damaged_tumbler.jpg",
+  "product": "steel tumbler"
+ },
+ "ae7c9d606658": {
+  "damage": null,
+  "note": "too blurry to see the product",
+  "file": "blurry_tumbler.jpg",
+  "product": null
+ }
+}

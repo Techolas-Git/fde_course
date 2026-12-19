@@ -1,0 +1,14 @@
+TAX INVOICE
+Supplier: Kolady Steel Traders
+Invoice No: KST/8841
+Invoice Date: 2027-01-20
+Due Date: 2027-02-04
+Bill to: Pachakili Supplies, Kochi
+
+Description | Qty | Rate | Amount
+Binding wire (per kg) | 56 | 92 | 5152
+TMT bar 12 mm (per kg) | 40 | 68 | 2720
+
+Subtotal: 7872
+GST 18%: 1417
+Total: 9289

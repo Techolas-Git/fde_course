@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- F2.01 lesson: the bones of a page. Open this file in your browser, then open DevTools (F12) → Elements. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kochi Bites – a tiny food blog</title>
+</head>
+<body>
+  <header>
+    <h1>Kochi Bites</h1>
+    <nav>
+      <a href="#recipes">Recipes</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="recipes">
+      <h2>This week's recipes</h2>
+      <article>
+        <h3>Kadala curry</h3>
+        <img src="https://picsum.photos/seed/kadala/320/180" alt="A bowl of black chickpea curry" width="320" height="180">
+        <p>Black chickpeas in a roasted coconut gravy. Best with puttu.</p>
+        <ul>
+          <li>Black chickpeas – 1 cup</li>
+          <li>Grated coconut – ½ cup</li>
+          <li>Onion, ginger, garlic</li>
+        </ul>
+        <ol>
+          <li>Soak the chickpeas overnight.</li>
+          <li>Pressure-cook for 5 whistles.</li>
+          <li>Roast the coconut until brown, grind and add.</li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Send us your recipe</h2>
+      <form>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="diet">Diet</label>
+        <select id="diet" name="diet">
+          <option value="veg">Vegetarian</option>
+          <option value="vegan">Vegan</option>
+          <option value="non-veg">Non-vegetarian</option>
+        </select>
+
+        <label for="recipe">Recipe</label>
+        <textarea id="recipe" name="recipe" rows="4"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made in Kochi · <a href="https://github.com/">GitHub</a></p>
+  </footer>
+</body>
+</html>

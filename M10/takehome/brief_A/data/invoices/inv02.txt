@@ -1,0 +1,11 @@
+KOLADY STEEL TRADERS
+Invoice #KST/8841    Dated 20/01/2027
+Payment due by 04/02/2027
+To: Pachakili Supplies
+
+- TMT bar 12 mm (per kg): 56 x Rs 68 = Rs 3,808
+- Binding wire (per kg): 38 x Rs 92 = Rs 3,496
+
+Sub-total Rs 7,304
+CGST 9% Rs 657  SGST 9% Rs 658
+Grand total Rs 8,619

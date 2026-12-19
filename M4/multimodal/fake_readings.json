@@ -1,0 +1,297 @@
+{
+ "R01.jpg": [
+  {
+   "merchant": "Kayal Mart, MG Road, Kochi",
+   "date": "2026-11-03",
+   "receipt_no": "KM-55821",
+   "items": [
+    {
+     "name": "Matta rice 5 kg",
+     "qty": 1,
+     "amount": 340
+    },
+    {
+     "name": "Coconut oil 1 L",
+     "qty": 2,
+     "amount": 520
+    },
+    {
+     "name": "Banana chips 250 g",
+     "qty": 1,
+     "amount": 120
+    }
+   ],
+   "gst": 49,
+   "total": 1029,
+   "payment_mode": "UPI"
+  }
+ ],
+ "R02.jpg": [
+  {
+   "merchant": "Thrissur Bakery & Sweets",
+   "date": "2026-11-05",
+   "receipt_no": "TB/2231",
+   "items": [
+    {
+     "name": "Plum cake 500 g",
+     "qty": 1,
+     "amount": 280
+    },
+    {
+     "name": "Unniyappam box",
+     "qty": 2,
+     "amount": 160
+    },
+    {
+     "name": "Tea",
+     "qty": 2,
+     "amount": 30
+    }
+   ],
+   "gst": 24,
+   "total": 494,
+   "payment_mode": "Cash"
+  }
+ ],
+ "R03.jpg": [
+  {
+   "merchant": "Malabar Medicals, Kozhikode",
+   "date": "2026-11-08",
+   "receipt_no": "MM-90417",
+   "items": [
+    {
+     "name": "Paracetamol 650 strip",
+     "qty": 2,
+     "amount": 64
+    },
+    {
+     "name": "ORS sachet",
+     "qty": 5,
+     "amount": 105
+    },
+    {
+     "name": "Bandage roll",
+     "qty": 1,
+     "amount": 45
+    }
+   ],
+   "gst": 11,
+   "total": 225,
+   "payment_mode": "Card"
+  }
+ ],
+ "R04.jpg": [
+  {
+   "merchant": "Hotel Nilavu, Kottayam",
+   "date": "2026-11-09",
+   "receipt_no": "HN-0712",
+   "items": [
+    {
+     "name": "Meals",
+     "qty": 2,
+     "amount": 240
+    },
+    {
+     "name": "Fish fry",
+     "qty": 1,
+     "amount": 180
+    },
+    {
+     "name": "Lime juice",
+     "qty": 2,
+     "amount": 80
+    }
+   ],
+   "gst": 25,
+   "total": 525,
+   "payment_mode": "UPI"
+  }
+ ],
+ "R05.jpg": [
+  {
+   "merchant": "Coffee Corner, Thrissur",
+   "date": "2026-11-12",
+   "receipt_no": "CC-3381",
+   "items": [
+    {
+     "name": "Masala dosa",
+     "qty": 2,
+     "amount": 140
+    },
+    {
+     "name": "Cutlet",
+     "qty": 2,
+     "amount": 80
+    },
+    {
+     "name": "Coffee",
+     "qty": 3,
+     "amount": 75
+    }
+   ],
+   "gst": 15,
+   "total": 310,
+   "payment_mode": "Cash"
+  }
+ ],
+ "R06.jpg": [
+  {
+   "merchant": "Kerala Textiles, Kochi",
+   "date": "2026-11-14",
+   "receipt_no": "KT-1240",
+   "items": [
+    {
+     "name": "Kasavu mundu",
+     "qty": 1,
+     "amount": 850
+    },
+    {
+     "name": "Cotton towel",
+     "qty": 2,
+     "amount": 390
+    }
+   ],
+   "gst": 62,
+   "total": 1362.0,
+   "payment_mode": "Card"
+  },
+  {
+   "merchant": "Kerala Textiles, Kochi",
+   "date": "2026-11-14",
+   "receipt_no": "KT-1240",
+   "items": [
+    {
+     "name": "Kasavu mundu",
+     "qty": 1,
+     "amount": 850
+    },
+    {
+     "name": "Cotton towel",
+     "qty": 2,
+     "amount": 390
+    }
+   ],
+   "gst": 62,
+   "total": 1302,
+   "payment_mode": "Card"
+  }
+ ],
+ "R07.jpg": [
+  {
+   "merchant": "Nalla Stationery, Ernakulam",
+   "date": "2026-11-16",
+   "receipt_no": "NS-77",
+   "items": [
+    {
+     "name": "Notebook 200 pg",
+     "qty": 4,
+     "amount": 240
+    },
+    {
+     "name": "Pen pack",
+     "qty": 1,
+     "amount": 60
+    }
+   ],
+   "gst": null,
+   "total": 300,
+   "payment_mode": "Cash"
+  }
+ ],
+ "R08.jpg": [
+  {
+   "merchant": "Green Valley Supermarket, Kakkanad",
+   "date": "2026-11-21",
+   "receipt_no": "GV-60442",
+   "items": [
+    {
+     "name": "Milk 1 L",
+     "qty": 2,
+     "amount": 112
+    },
+    {
+     "name": "Eggs 12",
+     "qty": 1,
+     "amount": 96
+    },
+    {
+     "name": "Bread",
+     "qty": 1,
+     "amount": 45
+    }
+   ],
+   "gst": null,
+   "total": 313,
+   "payment_mode": "UPI"
+  },
+  {
+   "merchant": "Green Valley Supermarket, Kakkanad",
+   "date": "2026-11-21",
+   "receipt_no": "GV-60442",
+   "items": [
+    {
+     "name": "Milk 1 L",
+     "qty": 2,
+     "amount": 112
+    },
+    {
+     "name": "Eggs 12",
+     "qty": 1,
+     "amount": 96
+    },
+    {
+     "name": "Bread",
+     "qty": 1,
+     "amount": 45
+    }
+   ],
+   "gst": null,
+   "total": 313,
+   "payment_mode": "UPI"
+  }
+ ],
+ "R09.pdf": [
+  {
+   "merchant": "Nila Kart (online)",
+   "date": "2026-11-22",
+   "receipt_no": "NK-10231",
+   "items": [
+    {
+     "name": "Kasavu saree",
+     "qty": 1,
+     "amount": 2333
+    }
+   ],
+   "gst": 117,
+   "total": 2450,
+   "payment_mode": "UPI"
+  }
+ ],
+ "R10.pdf": [
+  {
+   "merchant": "Kochi Mobile Care, Palarivattom",
+   "date": "2026-11-26",
+   "receipt_no": "KMC-2026-118",
+   "items": [
+    {
+     "name": "Screen guard",
+     "qty": 1,
+     "amount": 299
+    },
+    {
+     "name": "Phone cover",
+     "qty": 1,
+     "amount": 349
+    },
+    {
+     "name": "Fitting charge",
+     "qty": 1,
+     "amount": 50
+    }
+   ],
+   "gst": 126,
+   "total": 824,
+   "payment_mode": "Card"
+  }
+ ]
+}

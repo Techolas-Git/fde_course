@@ -1,0 +1,194 @@
+{
+ "name": "M5 · 9 AM queue flush (reference)",
+ "nodes": [
+  {
+   "id": "16ba17ef-6071-5173-8d87-b5881ff9979e",
+   "name": "9 AM Mon–Sat",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    300
+   ],
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "0 9 * * 1-6"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "87aa578e-9be9-541c-8bc0-5373130e5326",
+   "name": "Due alerts",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.5,
+   "position": [
+    220,
+    300
+   ],
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT alert_key, payload FROM alert_queue WHERE sent_at IS NULL AND due_at <= now() ORDER BY due_at;",
+    "options": {}
+   },
+   "credentials": {
+    "postgres": {
+     "id": "REPLACE_ME",
+     "name": "Course PostgreSQL"
+    }
+   }
+  },
+  {
+   "id": "4d1170d5-6c0b-54ce-b8ce-522a7e399698",
+   "name": "Claim alert",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.5,
+   "position": [
+    440,
+    300
+   ],
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "INSERT INTO lead_alerts (alert_key) VALUES ('{{ $json.alert_key }}') ON CONFLICT (alert_key) DO NOTHING RETURNING alert_key;",
+    "options": {}
+   },
+   "credentials": {
+    "postgres": {
+     "id": "REPLACE_ME",
+     "name": "Course PostgreSQL"
+    }
+   }
+  },
+  {
+   "id": "3ef15d5f-759f-5bb8-9071-004c487caa3d",
+   "name": "Back to lead",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    660,
+    300
+   ],
+   "parameters": {
+    "jsCode": "return $input.all().map(r => ({ json: { ...$('Due alerts').all().find(d => d.json.alert_key === r.json.alert_key).json.payload, alert_key: r.json.alert_key } }));"
+   }
+  },
+  {
+   "id": "debd8616-7c5f-553d-90ec-29e3f0cf254f",
+   "name": "Post alert",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    880,
+    300
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://slack.com/api/chat.postMessage",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "slackOAuth2Api",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ channel: $env.SLACK_CHANNEL, text: `:sunrise: (received out of hours) New lead: ${$json.firstname} – ${$json.course} (${$json.lead_score})` }) }}"
+   },
+   "credentials": {
+    "slackOAuth2Api": {
+     "id": "REPLACE_ME",
+     "name": "Slack lead-alerts (OAuth2)"
+    }
+   }
+  },
+  {
+   "id": "679f4897-1a07-5004-91c3-d90487e5be8c",
+   "name": "Mark sent",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.5,
+   "position": [
+    1100,
+    300
+   ],
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "UPDATE alert_queue SET sent_at = now() WHERE alert_key = '{{ $('Back to lead').item.json.alert_key }}';",
+    "options": {}
+   },
+   "credentials": {
+    "postgres": {
+     "id": "REPLACE_ME",
+     "name": "Course PostgreSQL"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "9 AM Mon–Sat": {
+   "main": [
+    [
+     {
+      "node": "Due alerts",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Due alerts": {
+   "main": [
+    [
+     {
+      "node": "Claim alert",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claim alert": {
+   "main": [
+    [
+     {
+      "node": "Back to lead",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Back to lead": {
+   "main": [
+    [
+     {
+      "node": "Post alert",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Post alert": {
+   "main": [
+    [
+     {
+      "node": "Mark sent",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "active": false,
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Asia/Kolkata"
+ },
+ "meta": {
+  "note": "M5 reference. Replace REPLACE_ME credentials after import. Built for n8n 2.x; verify on first run."
+ }
+}

@@ -1,0 +1,127 @@
+{
+  "name": "Error alerts (one per incident)",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Error workflow: turn one failure into ONE useful alert, and group repeats of the same incident.\n// The Error Trigger gives us $json.workflow {id, name} and $json.execution {id, url, error, lastNodeExecuted, mode}.\nconst e = $input.first().json;\nconst wf = e.workflow?.name ?? 'unknown workflow';\nconst node = e.execution?.lastNodeExecuted ?? e.execution?.error?.node?.name ?? 'unknown node';\nconst msg = String(e.execution?.error?.message ?? 'no error message').slice(0, 200);\n// same workflow + same node + same message (numbers removed) = the same incident\nconst key = `${wf}|${node}|${msg.replace(/\\d+/g, '#').slice(0, 60)}`;\nconst store = $getWorkflowStaticData('global');   // survives between production executions\nstore.incidents = store.incidents || {};\nconst now = Date.now();\nconst WINDOW_MS = 30 * 60 * 1000;                  // repeats within 30 minutes are grouped\nconst inc = store.incidents[key];\nif (inc && now - inc.last < WINDOW_MS) {\n  inc.count += 1;\n  inc.last = now;\n  return [{ json: { send: false, key, count: inc.count } }];\n}\nstore.incidents[key] = { first: now, last: now, count: 1 };\nconst link = e.execution?.url ?? '(no link: manual test run)';\nconst text = `ALERT · ${wf} failed at \"${node}\"\\n${msg}\\nExecution: ${link}\\nCheck first: runbook, section \"${wf}\"`;\nreturn [{ json: { send: true, key, text } }];"
+      },
+      "name": "Build alert + group repeats",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "leftValue": "={{ $json.send }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "New incident?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "#automation-alerts",
+          "mode": "name"
+        },
+        "text": "={{ $json.text }}",
+        "otherOptions": {}
+      },
+      "name": "Slack #automation-alerts",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        -80
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "credentials": {
+        "slackApi": {
+          "id": "REPLACE_ON_IMPORT",
+          "name": "Slack course bot"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Build alert + group repeats",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build alert + group repeats": {
+      "main": [
+        [
+          {
+            "node": "New incident?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "New incident?": {
+      "main": [
+        [
+          {
+            "node": "Slack #automation-alerts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "meta": {
+    "note": "M5.11 reference. Hand-built for n8n 2.x: import, re-select credentials, VERIFY."
+  }
+}

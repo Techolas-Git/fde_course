@@ -1,0 +1,4 @@
+What the browser console shows on https://todo-anu.onrender.com (Chrome DevTools > Console):
+
+Access to fetch at 'https://todo-backend-anu.onrender.com/todos' from origin 'https://todo-anu.onrender.com'
+has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.

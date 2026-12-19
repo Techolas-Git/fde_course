@@ -1,0 +1,6 @@
+platform,plan,billing unit,"units for 3,000 enquiries",price (as published),"₹ per month (₹93/US$, ₹101/€)",hosting,notes
+n8n,Community (self-hosted),none,"3,000 executions",free licence,0 + server,your server,Sustainable Use License: free for internal business use; you run updates and backups
+n8n,Cloud Starter,executions,"3,000","€24/mo (€20 yearly), 2,500 executions",too small,n8n cloud (EU),"3,000 > 2,500"
+n8n,Cloud Pro,executions,"3,000","€60/mo (€50 yearly), 10,000 executions","6,060",n8n cloud (EU),"one execution per run, however many steps"
+Make,Core,credits,"15,000 (5 modules x 3,000)","$10.59/mo per 10,000 credits (monthly)","~1,477 (estimate)",Make cloud,trigger counts; routers and error handlers don't; confirm in calculator
+Zapier,Professional,tasks,"12,000 (4 actions x 3,000)","$283.50/mo at 20,000 tasks (monthly); $189 yearly","26,366",Zapier cloud (US),"triggers, filters, paths free; webhooks need a paid plan"

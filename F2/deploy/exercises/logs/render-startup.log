@@ -1,0 +1,22 @@
+2026-11-26T05:12:03Z ==> Cloning from https://github.com/anu-techolas/todo-app
+2026-11-26T05:12:06Z ==> Checking out commit 4f2a9c1 in branch main
+2026-11-26T05:12:09Z ==> Installing Python version 3.12
+2026-11-26T05:12:31Z ==> Running build command 'pip install -r requirements.txt'...
+2026-11-26T05:13:02Z Successfully installed fastapi uvicorn psycopg pydantic
+2026-11-26T05:13:10Z ==> Build successful 🎉
+2026-11-26T05:13:12Z ==> Deploying...
+2026-11-26T05:13:20Z ==> Running 'uvicorn app.main:app --host 0.0.0.0 --port $PORT'
+2026-11-26T05:13:22Z Traceback (most recent call last):
+2026-11-26T05:13:22Z   File "<string>", line 1, in <module>
+2026-11-26T05:13:22Z     import app.main
+2026-11-26T05:13:22Z   File "/opt/render/project/src/app/main.py", line 5, in <module>
+2026-11-26T05:13:22Z     settings = load_settings()
+2026-11-26T05:13:22Z   File "/opt/render/project/src/app/settings.py", line 15, in load_settings
+2026-11-26T05:13:22Z     return Settings()
+2026-11-26T05:13:22Z   File "/opt/render/project/src/app/settings.py", line 8, in __init__
+2026-11-26T05:13:22Z     self.database_url = os.environ["DATABASE_URL"]  # required: crash early if missing
+2026-11-26T05:13:22Z                         ~~~~~~~~~~^^^^^^^^^^^^^^^^
+2026-11-26T05:13:22Z   File "<frozen os>", line 717, in __getitem__
+2026-11-26T05:13:22Z KeyError: 'DATABASE_URL'
+2026-11-26T05:13:23Z ==> Exited with status 1
+2026-11-26T05:13:23Z ==> Common ways to troubleshoot your deploy: https://render.com/docs/troubleshooting-deploys

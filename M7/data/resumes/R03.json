@@ -1,0 +1,22 @@
+{
+ "_about": "COURSE-MADE resume: an invented person.",
+ "id": "R03",
+ "name": "Fathima Nasrin",
+ "city": "Kozhikode",
+ "phone": "+91 90000 00003 (fake)",
+ "email": "r03@example.com",
+ "years_experience": 2,
+ "skills": [
+  "testing",
+  "pytest",
+  "sql",
+  "playwright"
+ ],
+ "education": "BCA, 2023",
+ "experience": [
+  "Two years of manual testing at a small software firm",
+  "Automated 40 regression checks with pytest"
+ ],
+ "looking_for": "QA roles near Kozhikode",
+ "current_employer": null
+}

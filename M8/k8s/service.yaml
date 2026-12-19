@@ -1,0 +1,9 @@
+# A stable address in front of the pods. ClusterIP = reachable only inside the cluster (an Ingress adds HTTPS).
+apiVersion: v1
+kind: Service
+metadata:
+  name: hr-assistant
+spec:
+  type: ClusterIP
+  selector: {app: hr-assistant}
+  ports: [{port: 80, targetPort: 8000}]

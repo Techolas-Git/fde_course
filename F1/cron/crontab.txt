@@ -1,0 +1,6 @@
+# m  h  dom mon dow  command
+# Every day at 07:00 (server time). Full paths everywhere; use the venv's own python; append output to a log.
+0 7 * * * cd /home/anjali/currency-alert && /home/anjali/currency-alert/.venv/bin/python alert.py >> /home/anjali/currency-alert/alert.log 2>&1
+
+# For testing: every 2 minutes (delete this line afterwards!)
+*/2 * * * * cd /home/anjali/currency-alert && /home/anjali/currency-alert/.venv/bin/python alert.py >> /home/anjali/currency-alert/alert.log 2>&1

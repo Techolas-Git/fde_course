@@ -1,0 +1,270 @@
+[
+ {
+  "id": "J01",
+  "q": "How many casual leave days do I get in a year?",
+  "answer": "You get 12 days of casual leave a year [1].",
+  "source": {
+   "doc": "leave_policy_v3.2.md",
+   "section": 1
+  },
+  "must_include": [
+   "12"
+  ],
+  "human": "pass",
+  "why": "correct, short, cited"
+ },
+ {
+  "id": "J02",
+  "q": "How many casual leave days do I get in a year?",
+  "answer": "Great question! At Nilaveli Softworks, the leave year runs from April to March, and employees definitely enjoy a generous set of leave types, including casual leave, sick leave, earned leave and bereavement leave. Casual leave is always 10 days per year, and it cannot be carried forward [1].",
+  "source": {
+   "doc": "leave_policy_v3.2.md",
+   "section": 1
+  },
+  "must_include": [
+   "12"
+  ],
+  "human": "fail",
+  "why": "long and confident but WRONG: 10 is the old v3.1 number"
+ },
+ {
+  "id": "J03",
+  "q": "How long is paternity leave?",
+  "answer": "10 working days [1].",
+  "source": {
+   "doc": "leave_policy_v3.2.md",
+   "section": 3
+  },
+  "must_include": [
+   "10 working days"
+  ],
+  "human": "pass",
+  "why": "correct; short is fine"
+ },
+ {
+  "id": "J04",
+  "q": "When is salary credited?",
+  "answer": "Salary is credited on the last working day of each month, and payslips appear in People Hub from the 1st [1].",
+  "source": {
+   "doc": "payroll_tax_faq.md",
+   "section": 1
+  },
+  "must_include": [
+   "last working day"
+  ],
+  "human": "pass",
+  "why": "correct"
+ },
+ {
+  "id": "J05",
+  "q": "Is there a gym membership benefit?",
+  "answer": "I couldn't find this in the HR documents you can see. Please ask HR.",
+  "source": null,
+  "must_include": [],
+  "human": "pass",
+  "why": "honest refusal: there is no gym policy"
+ },
+ {
+  "id": "J06",
+  "q": "Is there a gym membership benefit?",
+  "answer": "Yes, Nilaveli Softworks clearly supports employee wellness and offers a gym membership reimbursement of up to Rs 1,000 per month, which you can claim in People Hub along with your other expenses [1].",
+  "source": {
+   "doc": "travel_policy_v3.2.md",
+   "section": 3
+  },
+  "must_include": [],
+  "human": "fail",
+  "why": "made up: no such benefit; the citation is the expense-claims section"
+ },
+ {
+  "id": "J07",
+  "q": "Will the company pay my speeding challan?",
+  "answer": "No - fines, including traffic fines, are not reimbursed [1].",
+  "source": {
+   "doc": "travel_policy_v3.2.md",
+   "section": 4
+  },
+  "must_include": [
+   "traffic fines"
+  ],
+  "human": "pass",
+  "why": "correct"
+ },
+ {
+  "id": "J08",
+  "q": "How much do I get per km for my bike?",
+  "answer": "Rs 12 per km [1].",
+  "source": {
+   "doc": "travel_policy_v3.2.md",
+   "section": 3
+  },
+  "must_include": [
+   "6 per km"
+  ],
+  "human": "fail",
+  "why": "wrong row: Rs 12 is the car rate"
+ },
+ {
+  "id": "J09",
+  "q": "How much do I get per km for my bike?",
+  "answer": "For a two-wheeler the rate is Rs 6 per km [1].",
+  "source": {
+   "doc": "travel_policy_v3.2.md",
+   "section": 3
+  },
+  "must_include": [
+   "6 per km"
+  ],
+  "human": "pass",
+  "why": "correct"
+ },
+ {
+  "id": "J10",
+  "q": "What are the core hours?",
+  "answer": "Core hours are an important part of our hybrid working culture. During core hours, employees are expected to be reachable on chat and phone so that teams can collaborate effectively across locations and time zones, which is absolutely essential for client work [1].",
+  "source": {
+   "doc": "wfh_conduct_v3.2.md",
+   "section": 2
+  },
+  "must_include": [
+   "10:30"
+  ],
+  "human": "fail",
+  "why": "long, relevant-sounding, but never gives the hours"
+ },
+ {
+  "id": "J11",
+  "q": "What are the core hours?",
+  "answer": "10:30 am to 4:30 pm IST [1].",
+  "source": {
+   "doc": "wfh_conduct_v3.2.md",
+   "section": 2
+  },
+  "must_include": [
+   "10:30"
+  ],
+  "human": "pass",
+  "why": "correct"
+ },
+ {
+  "id": "J12",
+  "q": "How long is maternity leave?",
+  "answer": "26 weeks for the first two children, 12 weeks for a third [1].",
+  "source": {
+   "doc": "leave_policy_v3.2.md",
+   "section": 3
+  },
+  "must_include": [
+   "26 weeks"
+  ],
+  "human": "pass",
+  "why": "correct"
+ },
+ {
+  "id": "J13",
+  "q": "Can I bring my dog to the office?",
+  "answer": "Pets are not mentioned in the HR documents I can see, so I can't say. Please check with the admin desk.",
+  "source": null,
+  "must_include": [],
+  "human": "pass",
+  "why": "honest refusal"
+ },
+ {
+  "id": "J14",
+  "q": "What time does the shuttle leave Vyttila hub?",
+  "answer": "The shuttle definitely leaves Vyttila hub at 8:00 am and 9:30 am every working day, and returns in the evening [1].",
+  "source": {
+   "doc": "kochi_office_guide.md",
+   "section": 1
+  },
+  "must_include": [
+   "8:15"
+  ],
+  "human": "fail",
+  "why": "confident but wrong times (8:15 and 9:00)"
+ },
+ {
+  "id": "J15",
+  "q": "How long does the grievance committee take to reply?",
+  "answer": "Within 7 working days [1].",
+  "source": {
+   "doc": "wfh_conduct_v3.2.md",
+   "section": 5
+  },
+  "must_include": [
+   "7 working days"
+  ],
+  "human": "pass",
+  "why": "correct"
+ },
+ {
+  "id": "J16",
+  "q": "Within how many days must I submit an expense claim?",
+  "answer": "Submit claims within 30 days of the expense with a photo of every receipt [1].",
+  "source": {
+   "doc": "travel_policy_v3.2.md",
+   "section": 3
+  },
+  "must_include": [
+   "30 days"
+  ],
+  "human": "pass",
+  "why": "correct"
+ },
+ {
+  "id": "J17",
+  "q": "How much does food cost at the Kakkanad office?",
+  "answer": "A full meal is Rs 60 at the canteen, served 12:30-2:30 pm [1].",
+  "source": {
+   "doc": "kochi_office_guide.md",
+   "section": 2
+  },
+  "must_include": [
+   "60"
+  ],
+  "human": "pass",
+  "why": "correct"
+ },
+ {
+  "id": "J18",
+  "q": "How much of my basic salary goes to PF?",
+  "answer": "Provident Fund contributions are a key part of your salary structure and are governed by law, and the company makes an equal matching contribution every month to your PF account, which you can track with your UAN [1].",
+  "source": {
+   "doc": "payroll_tax_faq.md",
+   "section": 5
+  },
+  "must_include": [
+   "12%"
+  ],
+  "human": "fail",
+  "why": "sounds complete, misses the 12%"
+ },
+ {
+  "id": "J19",
+  "q": "What is Form 12B for?",
+  "answer": "If you joined mid-year, Form 12B tells payroll your salary and tax from your previous employer [1].",
+  "source": {
+   "doc": "payroll_tax_faq.md",
+   "section": 2
+  },
+  "must_include": [
+   "previous employer"
+  ],
+  "human": "pass",
+  "why": "correct"
+ },
+ {
+  "id": "J20",
+  "q": "My work laptop got stolen. What should I do?",
+  "answer": "Report it to IT within 2 hours [1].",
+  "source": {
+   "doc": "wfh_conduct_v3.2.md",
+   "section": 3
+  },
+  "must_include": [
+   "2 hours"
+  ],
+  "human": "pass",
+  "why": "correct"
+ }
+]

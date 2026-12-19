@@ -1,0 +1,24 @@
+# Optional "blueprint" for Render. You can also click through the dashboard (see the Deployment Guide).
+services:
+  - type: web
+    name: todo-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false        # paste the Neon connection string in the dashboard
+      - key: FRONTEND_ORIGIN
+        sync: false        # e.g. https://todo-anu.onrender.com
+      - key: ENVIRONMENT
+        value: production
+  - type: web
+    name: todo-frontend
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        sync: false        # e.g. https://todo-backend-anu.onrender.com

@@ -1,0 +1,174 @@
+{
+ "name": "M5 · Ex 13 duplicate bug (find and fix)",
+ "nodes": [
+  {
+   "id": "42e2e829-6fad-5778-b3fb-bee49d2a216a",
+   "name": "Lead webhook",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    300
+   ],
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "ex13-lead",
+    "responseMode": "lastNode",
+    "options": {}
+   },
+   "webhookId": "m5-ex13"
+  },
+  {
+   "id": "c3786568-f720-5630-8890-47fd1928eb4d",
+   "name": "Create contact",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    300
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.hubapi.com/crm/v3/objects/contacts",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ properties: { firstname: $json.body.name, phone: $json.body.phone } }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "HubSpot service key"
+    }
+   }
+  },
+  {
+   "id": "d2013417-9356-5f0d-b73c-41c4d03439bb",
+   "name": "Create deal",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    480,
+    300
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.hubapi.com/crm/v3/objects/deals",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ properties: { dealname: $(\"Lead webhook\").item.json.body.name + \" – \" + $(\"Lead webhook\").item.json.body.course, pipeline: \"default\", dealstage: \"appointmentscheduled\" } }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "HubSpot service key"
+    }
+   }
+  },
+  {
+   "id": "ecfec3da-c32c-52dd-b22c-6109fd6938eb",
+   "name": "Wait for LLM (slow)",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    720,
+    300
+   ],
+   "parameters": {
+    "amount": 4,
+    "unit": "seconds"
+   }
+  },
+  {
+   "id": "debd8616-7c5f-553d-90ec-29e3f0cf254f",
+   "name": "Post alert",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    960,
+    300
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://slack.com/api/chat.postMessage",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "slackOAuth2Api",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ channel: $env.SLACK_CHANNEL, text: \"New lead: \" + $(\"Lead webhook\").item.json.body.name }) }}"
+   },
+   "credentials": {
+    "slackOAuth2Api": {
+     "id": "REPLACE_ME",
+     "name": "Slack lead-alerts (OAuth2)"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Lead webhook": {
+   "main": [
+    [
+     {
+      "node": "Create contact",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Create contact": {
+   "main": [
+    [
+     {
+      "node": "Create deal",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Create deal": {
+   "main": [
+    [
+     {
+      "node": "Wait for LLM (slow)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Wait for LLM (slow)": {
+   "main": [
+    [
+     {
+      "node": "Post alert",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "active": false,
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Asia/Kolkata"
+ },
+ "meta": {
+  "note": "M5 reference. Replace REPLACE_ME credentials after import. Built for n8n 2.x; verify on first run."
+ }
+}

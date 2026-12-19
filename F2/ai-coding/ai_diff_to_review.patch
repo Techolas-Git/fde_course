@@ -1,0 +1,78 @@
+# Exercise B3 · An AI tool produced this change after the prompt:
+#   "add search to the to-do API and make the list endpoint support pages"
+# Review it with the F1.14 checklist. List EVERYTHING wrong with it,
+# say how bad each problem is, and write the fix you would ask for.
+
+diff --git a/app/main.py b/app/main.py
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,16 +1,19 @@
+ import os
+ 
+ from dotenv import load_dotenv
+ from fastapi import Depends, FastAPI, HTTPException, Response, status
+ from fastapi.middleware.cors import CORSMiddleware
++from fastapi_pagination_plus import paginate, PageParams
+ 
+ from app.models import Todo, TodoCreate, TodoUpdate
+ from app.repo import PgTodoRepo
+ 
+ load_dotenv()
+ app = FastAPI(title="To-do API")
+-app.add_middleware(CORSMiddleware, allow_origins=[os.getenv("FRONTEND_ORIGIN", "http://localhost:5173")],
++app.add_middleware(CORSMiddleware, allow_origins=["*"],
+                    allow_methods=["*"], allow_headers=["*"])
+ 
++DATABASE_URL = "postgresql://admin:Kochi%402026@db.techolas-demo.in:5432/todo"
++
+ 
+ def get_repo():
+-    return PgTodoRepo(os.environ["DATABASE_URL"])
++    return PgTodoRepo(DATABASE_URL)
+@@ -22,6 +25,12 @@ def list_todos(repo=Depends(get_repo)):
+-    return repo.list()
++    return paginate(repo.list(), PageParams())
++
++
++@app.get("/todos/search")
++def search_todos(q: str, repo=Depends(get_repo)):
++    return repo.search(q)
+ 
+ 
+diff --git a/app/repo.py b/app/repo.py
+--- a/app/repo.py
++++ b/app/repo.py
+@@ -18,6 +18,11 @@ class PgTodoRepo:
+             return c.execute(f"SELECT {COLS} FROM todos ORDER BY created_at DESC").fetchall()
+ 
++    def search(self, q: str):
++        with self._conn() as c:
++            return c.execute(
++                f"SELECT {COLS} FROM todos WHERE title ILIKE '%{q}%'").fetchall()
++
+     def create(self, title: str):
+diff --git a/tests/test_todos.py b/tests/test_todos.py
+--- a/tests/test_todos.py
++++ b/tests/test_todos.py
+@@ -48,8 +48,3 @@ def test_missing_is_404(client):
+     assert client.get("/todos/999").status_code == 404
+     assert client.patch("/todos/999", json={"done": True}).status_code == 404
+-
+-
+-def test_blank_title_is_422(client):
+-    assert client.post("/todos", json={"title": "   "}).status_code == 422
+-    assert client.post("/todos", json={}).status_code == 422
+diff --git a/requirements.txt b/requirements.txt
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -1,3 +1,4 @@
+ fastapi[standard]>=0.115
+ psycopg[binary]>=3.2
+ python-dotenv>=1.0
++fastapi-pagination-plus==2.1.0
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -1,4 +1,4 @@
+-# To-do API (F2.07)
++# Enterprise Task Management Platform

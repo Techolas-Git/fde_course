@@ -1,0 +1,12 @@
+# Scale between 2 and 6 pods on CPU. (Container Apps does this for you with min/max replicas.)
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: hr-assistant
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: hr-assistant}
+  minReplicas: 2
+  maxReplicas: 6
+  metrics:
+    - type: Resource
+      resource: {name: cpu, target: {type: Utilization, averageUtilization: 70}}

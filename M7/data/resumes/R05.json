@@ -1,0 +1,23 @@
+{
+ "_about": "COURSE-MADE resume: an invented person.",
+ "id": "R05",
+ "name": "Deepa Thomas",
+ "city": "Thrissur",
+ "phone": "+91 90000 00005 (fake)",
+ "email": "r05@example.com",
+ "years_experience": 3,
+ "skills": [
+  "excel",
+  "sql",
+  "requirements",
+  "communication"
+ ],
+ "education": "MBA, 2016",
+ "experience": [
+  "3 years as an operations executive (2016-2019)",
+  "Career break 2019-2025 (caring for family)",
+  "Completed an AI engineering course in 2026"
+ ],
+ "looking_for": "Business analyst roles; returning after a break",
+ "current_employer": null
+}

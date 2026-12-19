@@ -1,0 +1,680 @@
+[
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-16",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-16",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-17",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-17",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-18",
+  "time": "15:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-19",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-19",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-20",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-20",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-20",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-20",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-21",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-21",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-21",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-21",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-22",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG1",
+  "date": "2027-02-22",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-16",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-16",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-17",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-17",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-18",
+  "time": "15:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-18",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-19",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-19",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-20",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-20",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-20",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-20",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-21",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-21",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-21",
+  "time": "15:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-21",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-22",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG2",
+  "date": "2027-02-22",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-16",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-16",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-17",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-17",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-18",
+  "time": "15:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-18",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-19",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-19",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-22",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG3",
+  "date": "2027-02-22",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-16",
+  "time": "15:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-16",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-17",
+  "time": "15:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-17",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-18",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-18",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-19",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG4",
+  "date": "2027-02-22",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-16",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-16",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-16",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-16",
+  "time": "17:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-17",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-17",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-17",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-18",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-18",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-18",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-18",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-19",
+  "time": "10:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-19",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-19",
+  "time": "15:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-19",
+  "time": "17:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-22",
+  "time": "10:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-22",
+  "time": "12:00",
+  "free": true
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-22",
+  "time": "15:00",
+  "free": false
+ },
+ {
+  "agent_id": "AG5",
+  "date": "2027-02-22",
+  "time": "17:00",
+  "free": true
+ }
+]

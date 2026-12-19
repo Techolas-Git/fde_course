@@ -1,0 +1,19 @@
+# M4: pip install -r requirements.txt
+anthropic
+openai
+google-genai
+pydantic>=2
+fastapi
+uvicorn
+psycopg[binary]
+tiktoken
+pytest
+requests
+jsonschema       # M4.11: tool input schemas
+pillow           # M4.12: shrink and blur photos
+pdfplumber       # M4.12: read text from PDF receipts
+numpy            # M4.17: LoRA in NumPy (runs on CPU)
+pypdf            # M4.16: read the menu PDF in the injection demo
+reportlab        # M4.16: make the course menu PDFs
+# M4.17 LoRA lab: runs in Google Colab (it installs transformers, peft and accelerate itself).
+# Ollama (M4.08) is a separate app (ollama.com/download), not a pip package. We call its HTTP API with urllib.

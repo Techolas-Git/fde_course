@@ -1,0 +1,452 @@
+[
+ {
+  "sku": "SKU-101",
+  "name": "black pepper 250g",
+  "supplier_id": "SUP1",
+  "price_rs": 130,
+  "stock": 86,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-102",
+  "name": "black pepper 500g",
+  "supplier_id": "SUP1",
+  "price_rs": 360,
+  "stock": 37,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-103",
+  "name": "white pepper 250g",
+  "supplier_id": "SUP1",
+  "price_rs": 310,
+  "stock": 71,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-104",
+  "name": "white pepper 500g",
+  "supplier_id": "SUP1",
+  "price_rs": 640,
+  "stock": 0,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-105",
+  "name": "long pepper 250g",
+  "supplier_id": "SUP1",
+  "price_rs": 180,
+  "stock": 74,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-106",
+  "name": "long pepper 500g",
+  "supplier_id": "SUP1",
+  "price_rs": 800,
+  "stock": 38,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-107",
+  "name": "cardamom 8mm 250g",
+  "supplier_id": "SUP2",
+  "price_rs": 540,
+  "stock": 14,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-108",
+  "name": "cardamom 8mm 500g",
+  "supplier_id": "SUP2",
+  "price_rs": 1100,
+  "stock": 0,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-109",
+  "name": "cardamom 7mm 250g",
+  "supplier_id": "SUP2",
+  "price_rs": 450,
+  "stock": 7,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-110",
+  "name": "cardamom 7mm 500g",
+  "supplier_id": "SUP2",
+  "price_rs": 340,
+  "stock": 80,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-111",
+  "name": "cardamom seeds 250g",
+  "supplier_id": "SUP2",
+  "price_rs": 680,
+  "stock": 23,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-112",
+  "name": "cardamom seeds 500g",
+  "supplier_id": "SUP2",
+  "price_rs": 1520,
+  "stock": 66,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-113",
+  "name": "CTC tea 250g",
+  "supplier_id": "SUP3",
+  "price_rs": 580,
+  "stock": 27,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-114",
+  "name": "CTC tea 500g",
+  "supplier_id": "SUP3",
+  "price_rs": 1040,
+  "stock": 90,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-115",
+  "name": "green tea 250g",
+  "supplier_id": "SUP3",
+  "price_rs": 620,
+  "stock": 70,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-116",
+  "name": "green tea 500g",
+  "supplier_id": "SUP3",
+  "price_rs": 1260,
+  "stock": 42,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-117",
+  "name": "masala tea 250g",
+  "supplier_id": "SUP3",
+  "price_rs": 270,
+  "stock": 4,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-118",
+  "name": "masala tea 500g",
+  "supplier_id": "SUP3",
+  "price_rs": 860,
+  "stock": 32,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-119",
+  "name": "cashew W240 250g",
+  "supplier_id": "SUP4",
+  "price_rs": 630,
+  "stock": 84,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-120",
+  "name": "cashew W240 500g",
+  "supplier_id": "SUP4",
+  "price_rs": 360,
+  "stock": 43,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-121",
+  "name": "cashew W320 250g",
+  "supplier_id": "SUP4",
+  "price_rs": 90,
+  "stock": 5,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-122",
+  "name": "cashew W320 500g",
+  "supplier_id": "SUP4",
+  "price_rs": 700,
+  "stock": 37,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-123",
+  "name": "almonds 250g",
+  "supplier_id": "SUP4",
+  "price_rs": 110,
+  "stock": 1,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-124",
+  "name": "almonds 500g",
+  "supplier_id": "SUP4",
+  "price_rs": 1740,
+  "stock": 8,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-125",
+  "name": "raisins 250g",
+  "supplier_id": "SUP4",
+  "price_rs": 330,
+  "stock": 90,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-126",
+  "name": "raisins 500g",
+  "supplier_id": "SUP4",
+  "price_rs": 1760,
+  "stock": 46,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-127",
+  "name": "dates 250g",
+  "supplier_id": "SUP4",
+  "price_rs": 140,
+  "stock": 53,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-128",
+  "name": "dates 500g",
+  "supplier_id": "SUP4",
+  "price_rs": 1360,
+  "stock": 34,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-129",
+  "name": "pistachio 250g",
+  "supplier_id": "SUP4",
+  "price_rs": 670,
+  "stock": 35,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-130",
+  "name": "pistachio 500g",
+  "supplier_id": "SUP4",
+  "price_rs": 1420,
+  "stock": 31,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-131",
+  "name": "coconut oil 250g",
+  "supplier_id": "SUP5",
+  "price_rs": 330,
+  "stock": 5,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-132",
+  "name": "coconut oil 500g",
+  "supplier_id": "SUP5",
+  "price_rs": 620,
+  "stock": 73,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-133",
+  "name": "virgin coconut oil 250g",
+  "supplier_id": "SUP5",
+  "price_rs": 870,
+  "stock": 32,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-134",
+  "name": "virgin coconut oil 500g",
+  "supplier_id": "SUP5",
+  "price_rs": 380,
+  "stock": 35,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-135",
+  "name": "desiccated coconut 250g",
+  "supplier_id": "SUP5",
+  "price_rs": 230,
+  "stock": 22,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-136",
+  "name": "desiccated coconut 500g",
+  "supplier_id": "SUP5",
+  "price_rs": 340,
+  "stock": 20,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-137",
+  "name": "garam masala 250g",
+  "supplier_id": "SUP6",
+  "price_rs": 160,
+  "stock": 52,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-138",
+  "name": "garam masala 500g",
+  "supplier_id": "SUP6",
+  "price_rs": 1660,
+  "stock": 83,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-139",
+  "name": "sambar powder 250g",
+  "supplier_id": "SUP6",
+  "price_rs": 120,
+  "stock": 80,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-140",
+  "name": "sambar powder 500g",
+  "supplier_id": "SUP6",
+  "price_rs": 880,
+  "stock": 20,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-141",
+  "name": "fish masala 250g",
+  "supplier_id": "SUP6",
+  "price_rs": 420,
+  "stock": 26,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-142",
+  "name": "fish masala 500g",
+  "supplier_id": "SUP6",
+  "price_rs": 980,
+  "stock": 3,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-143",
+  "name": "chicken masala 250g",
+  "supplier_id": "SUP6",
+  "price_rs": 550,
+  "stock": 26,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-144",
+  "name": "chicken masala 500g",
+  "supplier_id": "SUP6",
+  "price_rs": 960,
+  "stock": 5,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-145",
+  "name": "rasam powder 250g",
+  "supplier_id": "SUP6",
+  "price_rs": 810,
+  "stock": 71,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-146",
+  "name": "rasam powder 500g",
+  "supplier_id": "SUP6",
+  "price_rs": 1440,
+  "stock": 50,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-147",
+  "name": "turmeric powder 250g",
+  "supplier_id": "SUP6",
+  "price_rs": 720,
+  "stock": 0,
+  "reorder_point": 20,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-148",
+  "name": "turmeric powder 500g",
+  "supplier_id": "SUP6",
+  "price_rs": 560,
+  "stock": 38,
+  "reorder_point": 10,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-149",
+  "name": "chilli powder 250g",
+  "supplier_id": "SUP6",
+  "price_rs": 770,
+  "stock": 43,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ },
+ {
+  "sku": "SKU-150",
+  "name": "chilli powder 500g",
+  "supplier_id": "SUP6",
+  "price_rs": 800,
+  "stock": 26,
+  "reorder_point": 15,
+  "reorder_point_set": "2025-01-10"
+ }
+]

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- F2.02 lesson: the DOM. Open in the browser; click the button and submit the form. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM practice</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; }
+    .highlight { background: #fef3c7; }
+  </style>
+</head>
+<body>
+  <h1 id="title">Chai counter</h1>
+  <p>Cups today: <strong id="count">0</strong></p>
+  <button id="add">+1 chai</button>
+
+  <form id="greet-form">
+    <input id="name" placeholder="Your name">
+    <button type="submit">Greet me</button>
+  </form>
+  <p id="greeting"></p>
+
+  <script>
+    // 1. Find elements
+    const countEl = document.querySelector("#count");
+    const addBtn = document.querySelector("#add");
+
+    // 2. React to a click
+    let cups = 0;
+    addBtn.addEventListener("click", () => {
+      cups = cups + 1;
+      countEl.textContent = cups;                      // change text
+      if (cups >= 3) {
+        document.querySelector("#title").classList.add("highlight");   // change style
+      }
+    });
+
+    // 3. React to a form submit
+    const form = document.querySelector("#greet-form");
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();                          // stop the page reloading
+      const name = document.querySelector("#name").value.trim();
+      document.querySelector("#greeting").textContent = name ? `Namaskaram, ${name}!` : "Please type a name.";
+    });
+  </script>
+</body>
+</html>

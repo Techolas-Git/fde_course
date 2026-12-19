@@ -1,0 +1,20 @@
+{"id": 1, "text": "Where is my order NK-1042? It's been 5 days.", "intent": "order_status", "order_id": "NK-1042"}
+{"id": 2, "text": "My order nk 2231 hasn't come yet", "intent": "order_status", "order_id": "NK-2231"}
+{"id": 3, "text": "I want to return the kasavu saree, order NK-3310", "intent": "return", "order_id": "NK-3310"}
+{"id": 4, "text": "The banana chips packet came torn open. Very disappointed.", "intent": "complaint", "order_id": null}
+{"id": 5, "text": "How much is delivery to Thrissur?", "intent": "other", "order_id": null}
+{"id": 6, "text": "Can I pay cash on delivery?", "intent": "other", "order_id": null}
+{"id": 7, "text": "ente order NK-4120 evide ethi?", "intent": "order_status", "order_id": "NK-4120"}
+{"id": 8, "text": "saree return cheyyanam, tag ippozhum undu", "intent": "return", "order_id": null}
+{"id": 9, "text": "Delivery boy was very rude to my mother.", "intent": "complaint", "order_id": null}
+{"id": 10, "text": "എന്റെ ഓർഡർ NK-5007 എപ്പോൾ വരും?", "intent": "order_status", "order_id": "NK-5007"}
+{"id": 11, "text": "തേയില പാക്കറ്റ് പൊട്ടിയാണ് കിട്ടിയത്. തിരികെ നൽകണം.", "intent": "return", "order_id": null}
+{"id": 12, "text": "Refund for NK-1188 still not received after 10 days!!", "intent": "complaint", "order_id": "NK-1188"}
+{"id": 13, "text": "Wrong item delivered. I ordered coffee, got tea. NK-2090", "intent": "complaint", "order_id": "NK-2090"}
+{"id": 14, "text": "Do you have a Diwali offer?", "intent": "other", "order_id": null}
+{"id": 15, "text": "Is my order shipped? Order number NK-7781", "intent": "order_status", "order_id": "NK-7781"}
+{"id": 16, "text": "Can I exchange the mundu for a bigger size?", "intent": "return", "order_id": null}
+{"id": 17, "text": "Coffee powder smell is bad, not fresh at all", "intent": "complaint", "order_id": null}
+{"id": 18, "text": "Ningal Bengaluru-lekku deliver cheyyumo?", "intent": "other", "order_id": null}
+{"id": 19, "text": "NK-6604 – please cancel and refund", "intent": "return", "order_id": "NK-6604"}
+{"id": 20, "text": "What's the weather tomorrow?", "intent": "other", "order_id": null}

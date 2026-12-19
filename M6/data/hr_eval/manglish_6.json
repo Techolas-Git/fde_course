@@ -1,0 +1,32 @@
+[
+ {
+  "q": "casual leave ethra divasam kittum?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 1
+ },
+ {
+  "q": "veettil ninnu pani cheyyamo, aazhchayil ethra divasam?",
+  "doc": "wfh_conduct_v3.2.md",
+  "section": 1
+ },
+ {
+  "q": "bike km ethra panam kittum?",
+  "doc": "travel_policy_v3.2.md",
+  "section": 3
+ },
+ {
+  "q": "അസുഖം അവധി ഡോക്ടർ സർട്ടിഫിക്കറ്റ് വേണോ?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 1
+ },
+ {
+  "q": "LTA eppol claim cheyyanam?",
+  "doc": "payroll_tax_faq.md",
+  "section": 3
+ },
+ {
+  "q": "Kakkanad canteenil oonu ethrayanu?",
+  "doc": "kochi_office_guide.md",
+  "section": 2
+ }
+]

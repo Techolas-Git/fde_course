@@ -1,0 +1,14 @@
+# M8 course files. Pinned versions (the ones tested 17 Dec 2026). pip install -r requirements.txt
+fastapi==0.168.1
+uvicorn==0.54.0
+httpx==0.29.0
+pydantic==2.13.5
+PyJWT==2.15.0
+cryptography==50.0.1
+python-multipart==0.0.32
+PyYAML==6.0.3            # gateway config, Kubernetes reader (M8.07-M8.08)
+# tests (not needed inside the container image)
+# pytest==9.1.1
+# openpyxl==3.1.5         # only to rebuild templates/COST_MODEL.xlsx
+# the real tools the course stand-ins imitate (VERIFY versions before pinning):
+# litellm[proxy]  redis  rq  langfuse  deepeval  ragas

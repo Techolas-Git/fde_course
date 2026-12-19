@@ -1,0 +1,11672 @@
+[
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 17,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-14",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 8,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 8,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-13",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-12",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 8,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-11",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 8,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 8,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 8,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-10",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 8,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-09",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 8,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 18,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-08",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 18,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-07",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 8,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 8,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-06",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 8,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 18,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 13,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 8,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-05",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 18,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 8,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-04",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 16,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 16,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-03",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 17,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 13,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 18,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 18,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 13,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 16,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 8,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-02",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 8,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 17,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 18,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 17,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 8,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 8,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 18,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 17,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 16,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 16,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 17,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 17,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "other",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 8,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 9,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 18,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "bill_or_insurance",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 15,
+  "reason": "timings_or_doctor",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "lab_report",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 13,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "other",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "bill_or_insurance",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 10,
+  "reason": "medical_question",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 16,
+  "reason": "timings_or_doctor",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 18,
+  "reason": "medical_question",
+  "missed": true
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 14,
+  "reason": "book_or_change",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 11,
+  "reason": "lab_report",
+  "missed": false
+ },
+ {
+  "date": "2027-02-01",
+  "hour": 12,
+  "reason": "book_or_change",
+  "missed": false
+ }
+]

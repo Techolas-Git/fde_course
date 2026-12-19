@@ -1,0 +1,15 @@
+# M7 - install with: pip install -r requirements.txt
+fastapi
+httpx              # for FastAPI's TestClient
+pydantic
+psycopg[binary]    # long-term memory and checkpoints in PostgreSQL
+pytest
+mcp>=2.3          # MCP servers and clients (M7.07)
+uvicorn           # the approval page and the MCP server over HTTP
+# real frameworks (the course code runs without them; see the Trainer Prep VERIFY lists):
+#   pip install langgraph langgraph-checkpoint-postgres langchain   # then USE_LANGGRAPH=1
+#   pip install claude-agent-sdk                                     # needs ANTHROPIC_API_KEY
+#   pip install openai-agents                                        # needs OPENAI_API_KEY
+#   pip install crewai                                               # then USE_CREWAI=1 (M7.06)
+#   pip install google-api-python-client google-auth                 # SHEETS_BACKEND=google (M7.07)
+#   pip install playwright && playwright install chromium            # M7.13 (optional): about 150-200 MB

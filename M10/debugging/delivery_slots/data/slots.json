@@ -1,0 +1,6 @@
+[
+ {"id": "MON-10", "capacity": 3, "bookings": ["O1", "O2"]},
+ {"id": "MON-12", "capacity": 2, "bookings": ["O3", "O4"]},
+ {"id": "MON-14", "capacity": 2, "bookings": []},
+ {"id": "MON-16", "capacity": 1, "bookings": ["O5"]}
+]

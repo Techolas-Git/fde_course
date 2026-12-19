@@ -1,0 +1,70 @@
+# M8.11: tests and evals on every pull request; the full golden set every night.
+# A red check blocks the merge once "evals / gate" is a required check (Settings > Branches > branch protection).
+# Action versions checked 17 Dec 2026 (actions/checkout v6, actions/setup-python v6). Pinning each action to a
+# commit SHA is safer still (a ★ for professionals).
+name: evals
+
+on:
+  pull_request:
+    paths: ["hr_assistant/**", "prompts/**", "gateway/**", "data/**", "evals/**", "requirements.txt",
+            ".github/workflows/evals.yml"]
+  schedule:
+    - cron: "30 20 * * *"          # 20:30 UTC = 02:00 IST: the full 44-question set, nightly
+  workflow_dispatch: {}
+
+permissions:
+  contents: read                   # least privilege: this workflow only reads the repo
+
+concurrency:                       # a new push to the same PR cancels the old run (saves minutes and rupees)
+  group: evals-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt pytest==9.1.1
+      - name: Unit tests
+        run: HR_APP_NO_AUTOLOAD=1 python -m pytest -q tests
+
+  gate:
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HR_APP_NO_AUTOLOAD: "1"
+      EVAL_JUDGE: course                               # course | deepeval | ragas
+      JUDGE_API_KEY: ${{ secrets.JUDGE_API_KEY }}      # only for a real judge: a CAPPED key, never in the code
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0                               # we also need main, for the baseline
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Judge check (agreement with people, swap test)
+        run: python evals/judge_check.py
+      - name: Evals on this pull request
+        if: github.event_name != 'schedule'
+        run: python evals/run_ci.py --label "this PR" --save "$RUNNER_TEMP/pr.json"
+      - name: Evals on main (the same cases, main's code)
+        if: github.event_name == 'pull_request'
+        run: |
+          git worktree add "$RUNNER_TEMP/main" "origin/${{ github.base_ref }}"
+          python evals/run_ci.py --label main --code-root "$RUNNER_TEMP/main" --save "$RUNNER_TEMP/main.json"
+      - name: Gate (minimums + no regression vs main)
+        if: github.event_name != 'schedule'
+        run: python evals/compare.py "$RUNNER_TEMP/main.json" "$RUNNER_TEMP/pr.json"
+      - name: Nightly full set (reports; doesn't block anyone)
+        if: github.event_name == 'schedule'
+        run: python evals/run_ci.py --full --label nightly

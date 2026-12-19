@@ -1,0 +1,817 @@
+{
+ "name": "M5 · Lead to enrolment v0 (reference)",
+ "nodes": [
+  {
+   "id": "42e2e829-6fad-5778-b3fb-bee49d2a216a",
+   "name": "Lead webhook",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    300
+   ],
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "lead",
+    "responseMode": "responseNode",
+    "options": {
+     "rawBody": true
+    }
+   },
+   "webhookId": "m5-lead"
+  },
+  {
+   "id": "b4724479-e22c-5ed4-b878-0649e73d5a30",
+   "name": "Verify signature",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    220,
+    300
+   ],
+   "parameters": {
+    "jsCode": "// n8n Code node · \"Verify signature\" (Run Once for All Items)\n// Needs: Webhook node > Options > Raw Body = on; n8n started with NODE_FUNCTION_ALLOW_BUILTIN=crypto\n// and the secret in an environment variable (see Setup Guide §5). Never paste the secret into the workflow.\nconst crypto = require('crypto');\nconst secret = $env.LEAD_WEBHOOK_SECRET;\nconst out = [];\nfor (const item of $input.all()) {\n  const h = item.json.headers || {};\n  const ts = h['x-lead-timestamp'];\n  const sig = h['x-lead-signature'] || '';\n  if (!item.binary || !item.binary.data) {\n    out.push({ json: { valid: false, reason: 'raw body missing: turn on Webhook > Options > Raw Body' } });\n    continue;\n  }\n  // HMAC must be computed over the EXACT bytes received, not JSON.stringify(body)\n  const raw = Buffer.from(item.binary.data.data, 'base64');\n  const age = Math.abs(Date.now() / 1000 - Number(ts));\n  const expected = 'sha256=' + crypto.createHmac('sha256', secret).update(ts + '.').update(raw).digest('hex');\n  const same = sig.length === expected.length && crypto.timingSafeEqual(Buffer.from(sig), Buffer.from(expected));\n  const reason = !ts ? 'missing timestamp' : age > 300 ? 'timestamp too old' : !same ? 'signature mismatch' : 'ok';\n  out.push({ json: { valid: reason === 'ok', reason, event: reason === 'ok' ? JSON.parse(raw.toString('utf8')) : null } });\n}\nreturn out;\n"
+   }
+  },
+  {
+   "id": "5a0a4fb2-ec60-5384-ac14-c350ac907a42",
+   "name": "Signature ok?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    440,
+    300
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "eb4f7cfe-50c9-5a2a-aac3-b7713febaffb",
+       "leftValue": "={{ $json.valid }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "b639df4f-ace7-5bd7-9b57-a05dffa9f620",
+   "name": "Reply 401",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    660,
+    460
+   ],
+   "parameters": {
+    "respondWith": "json",
+    "options": {
+     "responseCode": 401
+    },
+    "responseBody": "={{ { \"error\": $json.reason } }}"
+   }
+  },
+  {
+   "id": "d09ea4dd-52b4-54de-81bf-404a7e31e18f",
+   "name": "Reply 202",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    660,
+    200
+   ],
+   "parameters": {
+    "respondWith": "json",
+    "options": {
+     "responseCode": 202
+    },
+    "responseBody": "={{ { \"accepted\": $json.event.event_id } }}"
+   }
+  },
+  {
+   "id": "f3f1aa83-eccd-5f35-9d14-ee49c19228d3",
+   "name": "Unwrap event",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    880,
+    200
+   ],
+   "parameters": {
+    "jsCode": "return $input.all().map(i => ({ json: i.json.event }));"
+   }
+  },
+  {
+   "id": "1118cb26-c10e-5eb2-a929-205dc240ecd8",
+   "name": "Claim event",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.5,
+   "position": [
+    1100,
+    200
+   ],
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "INSERT INTO processed_events (event_id, source) VALUES ('{{ $json.event_id }}', '{{ $json.source }}') ON CONFLICT (event_id) DO NOTHING RETURNING event_id;",
+    "options": {}
+   },
+   "credentials": {
+    "postgres": {
+     "id": "REPLACE_ME",
+     "name": "Course PostgreSQL"
+    }
+   }
+  },
+  {
+   "id": "34c2eb6f-28d4-5a6c-9c10-48dc3fcc8d0d",
+   "name": "Normalise",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1320,
+    200
+   ],
+   "parameters": {
+    "jsCode": "// rows come back only for NEW events: a replay stops at 'Claim event'\nconst events = $('Unwrap event').all().filter(e => $input.all().some(r => r.json.event_id === e.json.event_id));\n// n8n Code node · \"Normalise\" (Run Once for All Items): form or Telegram event -> one lead shape\nfunction toE164(raw) {\n  let d = String(raw || '').replace(/\\D/g, '');\n  if (d.startsWith('0091')) d = d.slice(4);\n  else if (d.length === 12 && d.startsWith('91')) d = d.slice(2);\n  else if (d.length === 11 && d.startsWith('0')) d = d.slice(1);\n  return d.length === 10 && '6789'.includes(d[0]) ? '+91' + d : null;\n}\nreturn events.map(({ json: ev }) => {\n  const [first, ...rest] = String(ev.name || '').trim().split(' ');\n  const lang = ['en', 'ml'].includes(ev.preferred_language) ? ev.preferred_language\n             : /[ഀ-ൿ]/.test(ev.message || '') ? 'ml' : 'en';\n  const lead = { event_id: ev.event_id, source: ev.source || 'web_form', firstname: first, lastname: rest.join(' '),\n                 email: (ev.email || '').trim().toLowerCase() || null, phone_e164: toE164(ev.phone),\n                 course: (ev.course || '').trim(), message: (ev.message || '').trim(), language: lang,\n                 consent: Boolean(ev.consent), received_at: ev.received_at };\n  lead.problems = [!lead.phone_e164 && 'phone not a valid Indian mobile', !first && 'name missing'].filter(Boolean);\n  lead.enquiry_key = lead.phone_e164 ? `${lead.phone_e164}|${lead.course.toLowerCase()}` : null;\n  return { json: lead };\n});\n"
+   }
+  },
+  {
+   "id": "23947a01-33d1-5853-bb31-742111855068",
+   "name": "Qualify (LLM)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1540,
+    200
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.anthropic.com/v1/messages",
+    "options": {
+     "timeout": 10000
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: $env.LLM_MODEL, max_tokens: 200, system: \"Return ONLY JSON with course, score, language, urgency, reason (see lead_flow/qualify.py SYSTEM).\", messages: [{ role: \"user\", content: `Course picked on form: ${$json.course}\\nMessage: ${$json.message}` }] }) }}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "anthropic-version",
+       "value": "2023-06-01"
+      }
+     ]
+    }
+   },
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "Anthropic API key (x-api-key)"
+    }
+   }
+  },
+  {
+   "id": "9e006c7a-59b4-5fbf-8cdb-ef6a1897ae90",
+   "name": "Check LLM output",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1760,
+    200
+   ],
+   "parameters": {
+    "jsCode": "// n8n Code node · \"Check LLM output\" (Run Once for Each Item). Never trust the model's JSON unchecked.\nconst COURSES = ['Data Analytics', 'Full-Stack Web', 'Digital Marketing', 'AI Engineering', 'Python Basics'];\nconst lead = $('Normalise').item.json;\nconst fallback = (why) => ({ ...lead, course: COURSES.includes(lead.course) ? lead.course : 'unknown', lead_score: 'warm',\n  urgency: 'this_week', reason: 'Auto-qualification unavailable; treat as warm and call.', fallback: true, fallback_why: why });\ntry {\n  const text = $json.content?.[0]?.text ?? $json.error?.message ?? '';\n  const m = text.match(/\\{[\\s\\S]*\\}/);\n  if (!m) return { json: fallback('no JSON in reply') };\n  const q = JSON.parse(m[0]);\n  const ok = (COURSES.includes(q.course) || q.course === 'unknown') && ['hot', 'warm', 'cold'].includes(q.score)\n    && ['en', 'ml'].includes(q.language) && ['today', 'this_week', 'later'].includes(q.urgency)\n    && typeof q.reason === 'string' && q.reason.length > 0 && q.reason.length <= 140;\n  if (!ok) return { json: fallback('failed checks') };\n  const course = q.course === 'unknown' && COURSES.includes(lead.course) ? lead.course : q.course;\n  return { json: { ...lead, course, lead_score: q.score, urgency: q.urgency, reason: q.reason, fallback: false } };\n} catch (e) {\n  return { json: fallback('invalid JSON: ' + e.message) };\n}\n",
+    "mode": "runOnceForEachItem"
+   }
+  },
+  {
+   "id": "d982b7b2-5c97-5bee-b456-a0ae6994935c",
+   "name": "Upsert contact",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1980,
+    200
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.hubapi.com/crm/v3/objects/contacts/batch/upsert",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ inputs: [{ idProperty: \"phone_e164\", id: $json.phone_e164, properties: { firstname: $json.firstname, lastname: $json.lastname, phone: $json.phone_e164, phone_e164: $json.phone_e164, course_interest: $json.course, lead_score: $json.lead_score, language: $json.language, lead_source: $json.source, consent_given: String($json.consent) } }] }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "HubSpot service key"
+    }
+   }
+  },
+  {
+   "id": "d16fa02f-eaf5-5c28-ab3d-f110ee71c633",
+   "name": "Find deal",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2200,
+    200
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.hubapi.com/crm/v3/objects/deals/search",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ filterGroups: [{ filters: [{ propertyName: \"enquiry_key\", operator: \"EQ\", value: $(\"Check LLM output\").item.json.enquiry_key }] }], properties: [\"dealstage\"], limit: 1 }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "HubSpot service key"
+    }
+   }
+  },
+  {
+   "id": "53a1c809-37fc-57c0-87da-206316b4d30a",
+   "name": "Deal exists?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    2420,
+    200
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "deal-exists",
+       "leftValue": "={{ $json.total }}",
+       "rightValue": 0,
+       "operator": {
+        "type": "number",
+        "operation": "gt"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "3e89f851-7ee4-5ada-9194-ce22641372ab",
+   "name": "Touch deal",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2640,
+    100
+   ],
+   "parameters": {
+    "method": "PATCH",
+    "url": "=https://api.hubapi.com/crm/v3/objects/deals/{{ $json.results[0].id }}",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ properties: { last_enquiry_at: $now.toISO() } }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "HubSpot service key"
+    }
+   }
+  },
+  {
+   "id": "d2013417-9356-5f0d-b73c-41c4d03439bb",
+   "name": "Create deal",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2640,
+    300
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.hubapi.com/crm/v3/objects/deals",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ properties: { dealname: `${$(\"Check LLM output\").item.json.firstname} – ${$(\"Check LLM output\").item.json.course}`, pipeline: \"default\", dealstage: \"appointmentscheduled\", enquiry_key: $(\"Check LLM output\").item.json.enquiry_key, last_enquiry_at: $now.toISO() } }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "HubSpot service key"
+    }
+   }
+  },
+  {
+   "id": "c2e5a669-85ab-5179-89fa-cd9613cdd3da",
+   "name": "Deal id",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    2860,
+    200
+   ],
+   "parameters": {
+    "jsCode": "// whichever branch ran, carry the lead + its deal id forward\nreturn $input.all().map((i, k) => ({ json: { ...$('Check LLM output').all()[k].json, deal_id: i.json.id, contact_id: $('Upsert contact').all()[k].json.results[0].id } }));"
+   }
+  },
+  {
+   "id": "627ff0f6-03be-54d0-bde8-e2604be34460",
+   "name": "Associate",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    3080,
+    200
+   ],
+   "parameters": {
+    "method": "PUT",
+    "url": "=https://api.hubapi.com/crm/v4/objects/deals/{{ $json.deal_id }}/associations/default/contacts/{{ $json.contact_id }}",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_ME",
+     "name": "HubSpot service key"
+    }
+   }
+  },
+  {
+   "id": "9ed0c47a-449e-5e0c-b589-060ae8c0b4aa",
+   "name": "Working hours?",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    3300,
+    200
+   ],
+   "parameters": {
+    "jsCode": "const lead = $('Deal id').item.json;\n// n8n Code node · \"Working hours?\" (Run Once for Each Item). Counsellors: 9 AM–6 PM IST, Mon–Sat.\nconst IST_MS = 5.5 * 3600 * 1000;\nconst now = new Date(lead.now_override || Date.now());\nconst ist = new Date(now.getTime() + IST_MS);            // shift, then read UTC fields as IST fields\nconst day = ist.getUTCDay(), mins = ist.getUTCHours() * 60 + ist.getUTCMinutes();\nconst open = day !== 0 && mins >= 540 && mins < 1080;\nlet next = null;\nif (!open) {\n  const d = new Date(Date.UTC(ist.getUTCFullYear(), ist.getUTCMonth(), ist.getUTCDate()));\n  if (mins >= 540) d.setUTCDate(d.getUTCDate() + 1);\n  while (d.getUTCDay() === 0) d.setUTCDate(d.getUTCDate() + 1);\n  next = new Date(d.getTime() + 9 * 3600 * 1000 - IST_MS).toISOString();   // 09:00 IST as UTC\n}\nreturn { json: { ...lead, is_open: open, due_at: next,\n  alert_key: `${lead.enquiry_key}|${ist.toISOString().slice(0, 10)}` } };\n",
+    "mode": "runOnceForEachItem"
+   }
+  },
+  {
+   "id": "73139196-cd83-5522-b300-b0bcd7bb3207",
+   "name": "Open now?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    3520,
+    200
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c05fd44a-48da-5380-9e16-7a02e3da112f",
+       "leftValue": "={{ $json.is_open }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "4d1170d5-6c0b-54ce-b8ce-522a7e399698",
+   "name": "Claim alert",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.5,
+   "position": [
+    3740,
+    100
+   ],
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "INSERT INTO lead_alerts (alert_key) VALUES ('{{ $json.alert_key }}') ON CONFLICT (alert_key) DO NOTHING RETURNING alert_key;",
+    "options": {}
+   },
+   "credentials": {
+    "postgres": {
+     "id": "REPLACE_ME",
+     "name": "Course PostgreSQL"
+    }
+   }
+  },
+  {
+   "id": "debd8616-7c5f-553d-90ec-29e3f0cf254f",
+   "name": "Post alert",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    3960,
+    100
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://slack.com/api/chat.postMessage",
+    "options": {
+     "timeout": 10000
+    },
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "slackOAuth2Api",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ channel: $env.SLACK_CHANNEL, text: `New lead: ${$('Working hours?').item.json.firstname} – ${$('Working hours?').item.json.course} (${$('Working hours?').item.json.lead_score})`,\n  blocks: [\n    { type: 'header', text: { type: 'plain_text', text: `New enquiry: ${$('Working hours?').item.json.firstname} ${$('Working hours?').item.json.lastname}`.trim() } },\n    { type: 'section', fields: [\n      { type: 'mrkdwn', text: `*Course*\\n${$('Working hours?').item.json.course}` }, { type: 'mrkdwn', text: `*Score*\\n${$('Working hours?').item.json.lead_score.toUpperCase()}` },\n      { type: 'mrkdwn', text: `*Language*\\n${$('Working hours?').item.json.language === 'ml' ? 'Malayalam' : 'English'}` }, { type: 'mrkdwn', text: `*Phone*\\n${$('Working hours?').item.json.phone_e164}` } ] },\n    { type: 'section', text: { type: 'mrkdwn', text: `*Why:* ${$('Working hours?').item.json.reason}` } },\n    { type: 'actions', block_id: 'lead_actions', elements: [\n      { type: 'button', action_id: 'call_now', style: 'primary', text: { type: 'plain_text', text: 'Call now' }, value: String($('Deal id').item.json.deal_id) },\n      { type: 'button', action_id: 'mark_contacted', text: { type: 'plain_text', text: 'Mark contacted' }, value: String($('Deal id').item.json.deal_id) } ] } ] }) }}"
+   },
+   "credentials": {
+    "slackOAuth2Api": {
+     "id": "REPLACE_ME",
+     "name": "Slack lead-alerts (OAuth2)"
+    }
+   }
+  },
+  {
+   "id": "0ba70e12-8e0d-562b-83c8-572dcfffce0a",
+   "name": "Save alert ts",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.5,
+   "position": [
+    4180,
+    100
+   ],
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "UPDATE lead_alerts SET slack_ts = '{{ $json.ts }}' WHERE alert_key = '{{ $('Working hours?').item.json.alert_key }}';",
+    "options": {}
+   },
+   "credentials": {
+    "postgres": {
+     "id": "REPLACE_ME",
+     "name": "Course PostgreSQL"
+    }
+   }
+  },
+  {
+   "id": "be5b85b3-7ff1-51f6-b2a6-e204b44228b8",
+   "name": "Queue for 9 AM",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.5,
+   "position": [
+    3740,
+    320
+   ],
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "INSERT INTO alert_queue (alert_key, payload, due_at) VALUES ('{{ $json.alert_key }}', '{{ JSON.stringify($json).replace(/'/g, \"''\") }}'::jsonb, '{{ $json.due_at }}') ON CONFLICT (alert_key) DO NOTHING;",
+    "options": {}
+   },
+   "credentials": {
+    "postgres": {
+     "id": "REPLACE_ME",
+     "name": "Course PostgreSQL"
+    }
+   }
+  },
+  {
+   "id": "efa1f30f-442e-5627-87b5-68c0d8cc9fd2",
+   "name": "Mark done",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.5,
+   "position": [
+    4400,
+    200
+   ],
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "UPDATE processed_events SET status = 'done' WHERE event_id = '{{ $('Working hours?').item.json.event_id }}';",
+    "options": {}
+   },
+   "credentials": {
+    "postgres": {
+     "id": "REPLACE_ME",
+     "name": "Course PostgreSQL"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Lead webhook": {
+   "main": [
+    [
+     {
+      "node": "Verify signature",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Verify signature": {
+   "main": [
+    [
+     {
+      "node": "Signature ok?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Signature ok?": {
+   "main": [
+    [
+     {
+      "node": "Reply 202",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Reply 401",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Reply 202": {
+   "main": [
+    [
+     {
+      "node": "Unwrap event",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Unwrap event": {
+   "main": [
+    [
+     {
+      "node": "Claim event",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claim event": {
+   "main": [
+    [
+     {
+      "node": "Normalise",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Normalise": {
+   "main": [
+    [
+     {
+      "node": "Qualify (LLM)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Qualify (LLM)": {
+   "main": [
+    [
+     {
+      "node": "Check LLM output",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Check LLM output": {
+   "main": [
+    [
+     {
+      "node": "Upsert contact",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Upsert contact": {
+   "main": [
+    [
+     {
+      "node": "Find deal",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Find deal": {
+   "main": [
+    [
+     {
+      "node": "Deal exists?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Deal exists?": {
+   "main": [
+    [
+     {
+      "node": "Touch deal",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Create deal",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Touch deal": {
+   "main": [
+    [
+     {
+      "node": "Deal id",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Create deal": {
+   "main": [
+    [
+     {
+      "node": "Deal id",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Deal id": {
+   "main": [
+    [
+     {
+      "node": "Associate",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Associate": {
+   "main": [
+    [
+     {
+      "node": "Working hours?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Working hours?": {
+   "main": [
+    [
+     {
+      "node": "Open now?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Open now?": {
+   "main": [
+    [
+     {
+      "node": "Claim alert",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Queue for 9 AM",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claim alert": {
+   "main": [
+    [
+     {
+      "node": "Post alert",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Post alert": {
+   "main": [
+    [
+     {
+      "node": "Save alert ts",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Save alert ts": {
+   "main": [
+    [
+     {
+      "node": "Mark done",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Queue for 9 AM": {
+   "main": [
+    [
+     {
+      "node": "Mark done",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "active": false,
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Asia/Kolkata"
+ },
+ "meta": {
+  "note": "M5 reference. Replace REPLACE_ME credentials after import. Built for n8n 2.x; verify on first run."
+ }
+}

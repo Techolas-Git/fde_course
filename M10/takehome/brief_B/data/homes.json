@@ -1,0 +1,20 @@
+[
+ {
+  "id": "H1",
+  "name": "Puzhayoram Cottage",
+  "capacity": 4,
+  "rate": 3500
+ },
+ {
+  "id": "H2",
+  "name": "Thengin Thoppu Villa",
+  "capacity": 8,
+  "rate": 7200
+ },
+ {
+  "id": "H3",
+  "name": "Kuttanad Kettu Home",
+  "capacity": 2,
+  "rate": 2400
+ }
+]

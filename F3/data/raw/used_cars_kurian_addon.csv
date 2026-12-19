@@ -1,0 +1,227 @@
+Stock No,Make,Model,Year,Odometer,Fuel,Gearbox,Owners,Location,Import,Price,Entered On
+KM0001,Maruti,Swift,2017,88.7k km,D,MT,First,Trichur,N,"Rs 182,000",2025-05-25
+KM0002,Mahindra,XUV500,2020,76213 km,D,Automatic,2nd,Trichur,N,547000,08/07/2025
+KM0003,Maruti,Baleno,2015,88.0k km,Diesel,Manual,2nd,TCR,N,"Rs 137,000",23-08-2025
+KM0004,Maruti,Baleno,2024,"3,000 km",P,Automatic,1,Trichur,N,"Rs 450,000",2025-03-01
+KM0005,Hyundai,i20,2019,"69,465 km",CNG,Manual,2nd,Thrissur,N,"₹354,000",23/06/2025
+KM0006,Hyundai,Venue,2020,"53,149",Diesel,Automatic,1,Thrissur,N,371000,14/11/2025
+KM0007,Hyundai,i20,2015,"107,433 km",petrol,AT,2nd,KKM,N,2.07,12-06-2025
+KM0008,Kia,Sonet,2024,"18,311 km",P,MT,Second,Thrissur,N,"₹906,000",17-04-2025
+KM0009,Kia,Sonet,2022,56.6k km,CNG,AT,3rd,Kunnamkulam,N,5.79,2025-11-06
+KM0010,Maruti,Baleno,2012,134.2k km,D,Manual,First,Trichur,N,"Rs 93,000",2025-01-13
+KM0011,Toyota,Innova,2015,"132,302 km",CNG,AT,2nd,thrissur,N,2.8 L,2025-06-11
+KM0012,Kia,Sonet,2015,"80,688",Petrol,MT,First,thrissur,N,NA,25/01/2025
+KM0013,HONDA,City,2019,"73,463 km",D,Automatic,1,KKM,N,3.52,2025-06-05
+KM0014,Honda,Amaze,2020,65.8k km,Petrol,Manual,First,KKM,N,3.55,2025-03-02
+KM0015,Mahindra,XUV500,2019,"69,795 km",Petrol,AT,Second,KKM,N,4.28,15/01/2025
+KM0016,Honda,Amaze,2014,115301 km,petrol,Automatic,2nd,TCR,N,1.8 L,14/03/2025
+KM0017,BMW,320d,2020,"32,390",petrol,MT,1st,Thrissur,Y,14.3 L,15-05-2025
+KM0018,Hyundai,Venue,2020,"32,658 km",CNG,Manual,Second,TCR,N,"Rs 331,000",25-04-2025
+KM0019,Hyundai,Grand i10,2014,"111,953",D,Automatic,2nd,thrissur,N,"₹175,000",31-08-2025
+KM0020,Tata,Nexon,2016,111540 km,CNG,Manual,1,KKM,N,1.68,2025-11-08
+KM0021,Maruti,Dzire,2024,"31,682",Petrol,MT,3rd,KKM,N,4.56,18-02-2025
+KM0022,Honda,Amaze,2019,66.9k km,P,MT,2,Kunnamkulam,N,3.35,2025-01-26
+KM0023,KIA,Seltos,2015,97.0k km,D,Automatic,3rd,TCR,N,274000,2025-02-14
+KM0024,Mahindra,XUV500,2017,108.6k km,Diesel,Manual,1,thrissur,N,346000,09-08-2025
+KM0025,Maruti,Ertiga,2013,,D,MT,1st,TCR,N,"Rs 105,000",2025-10-30
+KM0026,Honda,Amaze,2016,"78,051",Petrol,Manual,2,Kunnamkulam,N,2.50,02-03-2025
+KM0027,Toyota,Fortuner,2024,3.0k km,D,Manual,1st,Trichur,N,"₹1,058,000",12/09/2025
+KM0028,Tata,Nexon,2023,3.0k km,Petrol,AT,1st,thrissur,N,"₹512,000",10-02-2025
+KM0029,Maruti,Swift,2017,"85,415 km",petrol,MT,1,Thrissur,N,"Rs 168,000",11/08/2025
+KM0030,TOYOTA,Innova,2013,129302 km,petrol,Manual,2nd,KKM,N,2.50,14-08-2025
+KM0031,Maruti,Ertiga,2019,68.6k km,Diesel,AT,1,Thrissur,N,"Rs 232,000",2025-01-08
+KM0032,Toyota,Glanza,2020,"37,604 km",Petrol,Automatic,First,thrissur,N,6.9 L,06-07-2025
+KM0033,Maruti,Swift,2023,"7,225",petrol,Automatic,1st,Kunnamkulam ,N,4.56,2025-05-05
+KM0034,Hyundai,Grand i10,2022,64.8k km,Petrol,AT,3rd,thrissur,N,5.3 L,2025-04-14
+KM0035,Maruti,Ertiga,2018,92962 km,petrol,AT,2nd,Kunnamkulam ,N,2.11,2025-08-31
+KM0036,Hyundai,i20,2022,19740 km,Diesel,Manual,3rd,Kunnamkulam ,N,4.80,2025-10-17
+KM0037,Maruti,Baleno,2013,131663 km,CNG,Automatic,1,TCR,N,101000,2025-01-20
+KM0038,Hyundai,Creta,2024,"15,558 km",P,Manual,First,KKM,N,6.58,2025-01-16
+KM0039,KIA,Seltos,2021,"53,802",D,AT,1,Thrissur,N,"₹644,000",30/05/2025
+KM0040,Honda,Amaze,2013,"125,876 km",D,Manual,3rd,Kunnamkulam ,N,1.46,18-10-2025
+KM0041,Maruti,Ertiga,2013,"134,172",D,Manual,1,Trichur,N,110000,2025-10-15
+KM0042,Toyota,Glanza,2021,"33,924 km",CNG,Manual,Second,Kunnamkulam ,N,7.27,2025-09-01
+KM0043,Maruti,Baleno,2013,"135,646",P,Manual,First,Trichur,N,"₹88,000",2025-06-16
+KM0044,TOYOTA,Fortuner,2021,52.0k km,D,Manual,3rd,Trichur,N,816000,28-09-2025
+KM0045,Mahindra,Scorpio,2020,49845 km,petrol,Automatic,1,thrissur,N,5.9 L,22-06-2025
+KM0046,Toyota,Fortuner,2016,105634 km,petrol,MT,Second,Trichur,N,"₹370,000",19/07/2025
+KM0047,Toyota,Fortuner,2022,"46,375 km",P,Manual,1,Kunnamkulam ,N,6.68,02-06-2025
+KM0048,Hyundai,Grand i10,2015,"110,972",D,AT,Second,Trichur,N,"Rs 188,000",2025-03-18
+KM0049,Toyota,Innova,2021,"36,699 km",Petrol,MT,2,Kunnamkulam,N,7.02,27-08-2025
+KM0050,Mahindra,XUV500,2023,39.5k km,petrol,MT,2,thrissur,N,"₹719,000",18/02/2025
+KM0051,Kia,Sonet,2015,111.9k km,CNG,AT,Second,thrissur,N,"Rs 289,000",2025-08-26
+KM0052,Maruti,Alto,2021,"20,809 km",Diesel,Manual,1,Kunnamkulam ,N,2.77,04/11/2025
+KM0053,Mahindra,Scorpio,2017,104.3k km,Diesel,Automatic,First,Kunnamkulam ,N,3.98,2025-04-06
+KM0054,MARUTI,Alto,2019,66.1k km,P,AT,3rd,Kunnamkulam ,N,2.10,21-09-2025
+KM0055,Hyundai,Creta,2022,"42,411 km",D,MT,1,Thrissur,N,"Rs 528,000",16-07-2025
+KM0056,Maruti,Ertiga,2023,"27,187 km",Petrol,Manual,First,KKM,N,3.86,29/04/2025
+KM0057,Tata,Nexon,2016,94.3k km,P,MT,2nd,Kunnamkulam,N,2.26,10/02/2025
+KM0058,Mini,Cooper,2022,"15,494",CNG,AT,Second,Kunnamkulam ,Y,16.36,2025-01-03
+KM0059,Tata,Nexon,2019,"88,167",Diesel,AT,2nd,thrissur,N,"Rs 286,000",2025-09-02
+KM0060,Maruti,Ertiga,2020,51.7k km,D,MT,2,Thrissur,N,2.5 L,13-06-2025
+KM0061,Tata,Tiago,2014,"108,012",D,AT,Second,Kunnamkulam,N,1.40,30-08-2025
+KM0062,Toyota,Glanza,2022,6957 km,Petrol,MT,2nd,thrissur,N,"₹814,000",08-11-2025
+KM0063,Maruti,Dzire,2018,"101,208 km",D,AT,3rd,Thrissur,N,226000,2025-06-01
+KM0064,Maruti,Swift,2052,"3,000 km",petrol,Automatic,1st,thrissur,N,5.2 L,28/10/2025
+KM0065,Mahindra,Scorpio,2013,117210 km,Diesel,Manual,Second,thrissur,N,196000,25/02/2025
+KM0066,Hyundai,Creta,2014,"142,045",petrol,Automatic,First,TCR,N,"₹143,000",08/01/2025
+KM0067,Tata,Nexon,2020,47988 km,P,Automatic,2,Trichur,N,3.5 L,2025-04-18
+KM0068,Maruti,Dzire,2019,"80,943 km",Diesel,Manual,2,Thrissur,N,2.4 L,2025-11-14
+KM0069,HYUNDAI,Creta,2012,174.9k km,D,Automatic,3rd,Thrissur,N,"₹116,000",2025-07-18
+KM0070,Hyundai,Creta,2015,"135,973 km",petrol,MT,First,Kunnamkulam ,N,1.99,2025-09-20
+KM0071,Hyundai,Grand i10,2023,3000 km,CNG,Manual,Second,Kunnamkulam ,N,5.62,2025-06-19
+KM0072,Toyota,Glanza,2012,147271 km,P,Automatic,1,Kunnamkulam ,N,2.10,11/04/2025
+KM0073,Kia,Sonet,2020,62056 km,D,Automatic,3rd,Trichur,N,"Rs 522,000",2025-07-05
+KM0074,KIA,Sonet,2022,"38,666 km",Diesel,Manual,1,Kunnamkulam,N,6.52,2025-10-14
+KM0075,Maruti,Ertiga,2013,128711 km,CNG,MT,1,Thrissur,N,"₹97,000",05/04/2025
+KM0076,Mahindra,Scorpio,2022,37198 km,CNG,Automatic,2nd,Kunnamkulam,N,8.17,2025-05-19
+KM0077,Mahindra,Scorpio,2012,128299 km,P,AT,3rd,thrissur,N,191000,2025-06-04
+KM0078,Mahindra,Scorpio,2018,92.3k km,Petrol,Manual,2,thrissur,N,,2025-02-08
+KM0079,Kia,Seltos,2018,90576 km,Diesel,Manual,2nd,KKM,N,3.58,2025-07-17
+KM0080,Maruti,Ertiga,2015,136.6k km,petrol,Manual,2nd,thrissur,N,"Rs 135,000",03/03/2025
+KM0081,Maruti,Baleno,2022,"28,287 km",D,MT,First,thrissur,N,"Rs 421,000",19-08-2025
+KM0082,Honda,City,2016,131.3k km,D,Manual,First,Kunnamkulam,N,2.05,09-10-2025
+KM0083,Maruti,Ertiga,2017,"85,946 km",petrol,Automatic,2,thrissur,N,201000,08/03/2025
+KM0084,Maruti,Baleno,2013,151.8k km,CNG,AT,Second,Thrissur,N,"Rs 96,000",24/03/2025
+KM0085,Mahindra,XUV500,2021,52180 km,CNG,AT,First,Trichur,N,6.8 L,13-05-2025
+KM0086,Hyundai,i20,2014,"111,099",CNG,AT,3rd,Thrissur,N,"₹192,000",09-10-2025
+KM0087,Honda,Amaze,2019,"79,833",P,Manual,Second,Thrissur,N,"₹313,000",22-04-2025
+KM0088,Maruti,Baleno,2021,"52,604",D,AT,3rd,thrissur,N,313000,12-07-2025
+KM0089,Maruti,Swift,2023,19.3k km,P,AT,3rd,thrissur,N,4.1 L,17-02-2025
+KM0090,Mahindra,Scorpio,2019,55907 km,CNG,Manual,2,TCR,N,"Rs 531,000",30/09/2025
+KM0091,Mahindra,Scorpio,2022,"37,826 km",Petrol,MT,2nd,TCR,N,7.9 L,17-03-2025
+KM0092,Maruti,Swift,2014,"116,511",P,Automatic,1,Kunnamkulam,N,1.17,2025-07-29
+KM0093,Ford,Mustang,2018,"46,297",Petrol,AT,2nd,Trichur,Y,1790000,28-05-2025
+KM0094,Kia,Seltos,2016,140848 km,Diesel,AT,1,Trichur,N,"₹325,000",19/08/2025
+KM0095,Mahindra,Scorpio,2014,"104,100 km",Diesel,AT,2,TCR,N,"₹233,000",01-06-2025
+KM0096,Kia,Sonet,2018,93.8k km,Diesel,AT,1st,Kunnamkulam ,N,3.93,2025-06-09
+KM0097,Maruti,Ertiga,2023,"40,830",D,Automatic,First,Kunnamkulam ,N,3.88,03/11/2025
+KM0098,Maruti,Alto,2016,96764 km,CNG,Manual,2nd,TCR,N,"Rs 142,000",28-04-2025
+KM0099,Mahindra,XUV500,2021,52570 km,petrol,AT,First,TCR,N,"₹648,000",2025-09-25
+KM0100,Hyundai,Grand i10,2015,"110,652 km",CNG,AT,3rd,Trichur,N,195000,2025-10-31
+KM0101,Hyundai,Creta,2012,120.0k km,petrol,Manual,2nd,thrissur,N,"Rs 128,000",2025-06-14
+KM0102,Hyundai,Creta,2021,,P,Automatic,2,Kunnamkulam ,N,3.67,2025-05-13
+KM0103,HONDA,City,2017,109.9k km,P,Automatic,2nd,Thrissur,N,"Rs 240,000",27-05-2025
+KM0104,Toyota,Innova,2024,"31,793 km",D,MT,1,TCR,N,1095000,2025-08-18
+KM0105,Kia,Seltos,2020,71.5k km,petrol,Automatic,2nd,thrissur,N,"Rs 518,000",15/01/2025
+KM0106,Hyundai,Creta,2017,103306 km,Petrol,Manual,First,thrissur,N,208000,2025-02-16
+KM0107,KIA,Sonet,2013,"128,142",D,AT,First,Trichur,N,208000,28-01-2025
+KM0108,Honda,City,2016,"88,998 km",D,Manual,1st,Thrissur,N,"₹213,000",06-11-2025
+KM0109,Toyota,Fortuner,2016,92776 km,Diesel,Automatic,1,Trichur,N,317000,21/03/2025
+KM0110,Hyundai,Grand i10,2013,143250 km,D,Manual,3rd,TCR,N,1.3 L,04/08/2025
+KM0111,Hyundai,Creta,2013,148461 km,Diesel,AT,2,KKM,N,1.49,02-05-2025
+KM0112,Mahindra,Scorpio,2015,"128,246",Petrol,AT,2nd,thrissur,N,"Rs 289,000",22-04-2025
+KM0113,Maruti,Baleno,2021,"23,790",D,Automatic,First,TCR,N,"₹340,000",2025-04-23
+KM0114,Tata,Tiago,2012,144682 km,P,AT,Second,KKM,N,1.05,01-11-2025
+KM0115,Tata,Tiago,2023,3000 km,CNG,Manual,3rd,thrissur,N,"Rs 585,000",13/11/2025
+KM0116,Maruti,Ertiga,2012,148.1k km,Diesel,Manual,3rd,TCR,N,0.9 L,26-02-2025
+KM0117,HYUNDAI,Creta,2015,86500 km,petrol,Automatic,2,Kunnamkulam,N,1.89,12-06-2025
+KM0118,Toyota,Glanza,2023,"13,626 km",petrol,AT,2,Thrissur,N,970000,16-02-2025
+KM0119,Toyota,Glanza,2014,"114,910",Diesel,AT,2nd,thrissur,N,2.8 L,04/03/2025
+KM0120,Tata,Nexon,2022,"36,531 km",P,AT,3rd,Kunnamkulam,N,5.19,27/10/2025
+KM0121,Hyundai,Venue,2012,165.0k km,Petrol,Automatic,1st,TCR,N,"Rs 122,000",08-02-2025
+KM0122,MARUTI,Dzire,2016,"73,600",Petrol,Manual,2,Kunnamkulam,N,1.36,28/10/2025
+KM0123,HYUNDAI,Grand i10,2018,"49,927",Petrol,Manual,Second,Trichur,N,"₹260,000",23/07/2025
+KM0124,Maruti,Ertiga,2015,107.0k km,Petrol,Manual,2,thrissur,N,"₹139,000",27/07/2025
+KM0125,Hyundai,Grand i10,2015,98735 km,CNG,AT,Second,Kunnamkulam ,N,1.98,2025-06-26
+KM0126,Toyota,Innova,2020,"56,641 km",Petrol,Automatic,Second,KKM,N,6.07,2025-08-28
+KM0127,Mahindra,Scorpio,2012,"175,600",CNG,MT,1,thrissur,N,"₹191,000",11-07-2025
+KM0128,Kia,Sonet,2014,"132,258 km",petrol,AT,First,TCR,N,224000,2025-06-10
+KM0129,Mahindra,XUV500,2022,25.9k km,Petrol,Automatic,3rd,TCR,N,626000,21-06-2025
+KM0130,Tata,Tiago,1925,36.3k km,petrol,MT,First,Kunnamkulam ,N,5.25,22-09-2025
+KM0131,Tata,Tiago,2020,52433 km,P,AT,2nd,Kunnamkulam ,N,3.47,20-04-2025
+KM0132,Tata,Nexon,2019,59394 km,Petrol,Automatic,1,Trichur,N,2.7 L,30/03/2025
+KM0133,Kia,Sonet,2020,32194 km,P,AT,1,thrissur,N,605000,2025-11-08
+KM0134,Maruti,Dzire,2019,"53,250",Petrol,Manual,2,KKM,N,2.51,24/10/2025
+KM0135,Maruti,Dzire,2022,55970 km,petrol,Automatic,2,Kunnamkulam,N,3.22,2025-03-13
+KM0136,Toyota,Innova,2023,29360 km,Petrol,MT,3rd,TCR,N,"₹867,000",03/03/2025
+KM0137,Toyota,Glanza,2024,15225 km,Petrol,MT,3rd,Kunnamkulam,N,9.03,2025-06-03
+KM0138,Hyundai,i20,2024,3.0k km,Diesel,AT,2nd,Kunnamkulam,N,5.92,2025-08-16
+KM0139,Kia,Sonet,2013,"146,756",CNG,Automatic,Second,Trichur,N,"₹223,000",02/08/2025
+KM0140,Mahindra,XUV500,2012,"141,748",D,Manual,2nd,KKM,N,1.87,2025-03-27
+KM0141,Toyota,Land Cruiser,2024,"2,532",D,Automatic,2,TCR,Y,"Rs 1,056,000",09/11/2025
+KM0142,Hyundai,Grand i10,2013,"131,470",CNG,Automatic,2nd,KKM,N,1.23,07-09-2025
+KM0143,TATA,Nexon,2019,53216 km,D,Automatic,Second,Kunnamkulam ,N,2.87,2025-04-12
+KM0144,Kia,Seltos,2022,"47,388 km",D,Manual,2nd,Thrissur,N,"₹692,000",05/10/2025
+KM0145,Maruti,Ertiga,2020,"46,761 km",P,Automatic,1,Thrissur,N,"₹242,000",2025-01-31
+KM0146,Kia,Seltos,2020,"61,852",P,Automatic,First,Kunnamkulam,N,5.57,2025-05-25
+KM0147,Kia,Sonet,2019,"76,176 km",CNG,Manual,1,thrissur,N,"₹367,000",06-01-2025
+KM0148,Honda,Amaze,2020,"60,482 km",P,Manual,2,Trichur,N,443000,2025-01-29
+KM0149,MAHINDRA,XUV500,2017,"98,224",Petrol,MT,First,KKM,N,3.68,2025-09-01
+KM0150,Mahindra,XUV500,2015,"80,017",petrol,AT,2nd,Trichur,N,"Rs 319,000",04-07-2025
+KM0151,TATA,Nexon,2017,85638 km,Petrol,Automatic,1st,Trichur,N,,16/03/2025
+KM0152,Kia,Sonet,2021,"42,674",Diesel,Manual,Second,Trichur,N,655000,26/02/2025
+KM0153,Toyota,Fortuner,2022,"47,927 km",petrol,MT,First,Trichur,N,6.8 L,2025-05-30
+KM0154,Honda,Amaze,2018,"54,554 km",Diesel,Automatic,First,Kunnamkulam,N,3.05,2025-03-07
+KM0155,Honda,City,2018,"81,669 km",P,MT,1st,KKM,N,2.56,19/01/2025
+KM0156,Maruti,Ertiga,2021,33705 km,Diesel,Automatic,2,Kunnamkulam ,N,3.43,14-03-2025
+KM0157,Maruti,Ertiga,2018,"62,731 km",Petrol,AT,3rd,Kunnamkulam ,N,2.34,29/03/2025
+KM0158,Maruti,Ertiga,2018,100592 km,D,Manual,Second,TCR,N,"Rs 223,000",06-10-2025
+KM0159,Maruti,Ertiga,2019,55223 km,CNG,Manual,First,thrissur,N,"Rs 283,000",02-11-2025
+KM0160,Maruti,Alto,2019,56.0k km,CNG,Automatic,3rd,KKM,N,2.33,21-05-2025
+KM0161,Maruti,Dzire,2015,"113,877",Diesel,Manual,Second,thrissur,N,"₹119,000",2025-05-23
+KM0162,Kia,Seltos,2018,51022 km,petrol,AT,First,Thrissur,N,"Rs 358,000",2025-07-22
+KM0163,MAHINDRA,XUV500,2013,139860 km,Diesel,AT,2nd,thrissur,N,"Rs 206,000",08/05/2025
+KM0164,Toyota,Glanza,2016,105.2k km,P,AT,2nd,Thrissur,N,3.6 L,23-05-2025
+KM0165,MARUTI,Alto,2014,112.5k km,Diesel,AT,3rd,Trichur,N,121000,07/06/2025
+KM0166,MAHINDRA,Scorpio,2020,51.9k km,Petrol,AT,1st,thrissur,N,"₹513,000",2025-02-17
+KM0167,Mahindra,Scorpio,2022,"26,327",petrol,Automatic,3rd,TCR,N,"Rs 793,000",26-09-2025
+KM0168,MAHINDRA,XUV500,2016,91165 km,petrol,MT,First,TCR,N,"₹345,000",2025-09-16
+KM0169,Hyundai,Creta,2019,"71,801",P,Manual,3rd,TCR,N,278000,23-05-2025
+KM0170,TOYOTA,Glanza,2022,20110 km,CNG,MT,1,Trichur,N,740000,01-06-2025
+KM0171,Toyota,Fortuner,2013,139984 km,CNG,Automatic,3rd,Kunnamkulam,N,1.96,06-11-2025
+KM0172,Honda,City,2018,84675 km,CNG,MT,2,KKM,N,2.56,14-05-2025
+KM0173,Maruti,Ertiga,2016,"103,202",petrol,AT,Second,thrissur,N,"₹139,000",2025-03-11
+KM0174,Maruti,Dzire,2021,53316 km,CNG,Automatic,2nd,Kunnamkulam,N,3.06,15-02-2025
+KM0175,Mahindra,XUV500,2013,141.3k km,Diesel,MT,2,KKM,N,1.70,2025-09-04
+KM0176,BMW,320d,2020,"40,989",D,MT,First,Kunnamkulam ,Y,13.74,2025-11-17
+KM0177,MARUTI,Alto,2023,"3,000 km",Diesel,AT,1,TCR,N,"Rs 469,000",06-11-2025
+KM0178,Mahindra,Scorpio,2019,"61,633 km",petrol,AT,3rd,TCR,N,4.2 L,14/02/2025
+KM0179,Tata,Tiago,2024,3000 km,CNG,Automatic,1,TCR,N,583000,12-01-2025
+KM0180,Maruti,Swift,2020,54046 km,Diesel,AT,3rd,TCR,N,"Rs 333,000",2025-09-10
+KM0181,Maruti,Ertiga,2020,74.1k km,Diesel,AT,Second,Thrissur,N,290000,18-02-2025
+KM0182,Honda,Amaze,2018,82783 km,D,Automatic,2nd,Thrissur,N,"₹350,000",11-10-2025
+KM0183,MARUTI,Swift,2022,34.4k km,P,AT,2nd,TCR,N,335000,03/09/2025
+KM0184,MARUTI,Alto,2022,32.3k km,Petrol,MT,First,Thrissur,N,"₹377,000",2025-10-18
+KM0185,Kia,Seltos,2019,94364 km,D,Automatic,2nd,TCR,N,414000,18/07/2025
+KM0186,Hyundai,Creta,2016,120.5k km,Diesel,Manual,Second,Thrissur,N,197000,2025-04-18
+KM0187,Kia,Seltos,2021,"30,307",P,AT,1,thrissur,N,5.8 L,2025-09-06
+KM0188,Toyota,Fortuner,2015,92.5k km,petrol,AT,2nd,Kunnamkulam ,N,2.62,2025-10-29
+KM0189,Hyundai,Venue,2024,,P,AT,3rd,TCR,N,"₹755,000",2025-10-04
+KM0190,Maruti,Dzire,2012,"153,602 km",Diesel,Manual,First,TCR,N,"Rs 78,000",2025-05-15
+KM0191,Toyota,Fortuner,2020,"39,768 km",CNG,MT,2nd,thrissur,N,"Rs 684,000",20/01/2025
+KM0192,HYUNDAI,Creta,2013,"104,868 km",P,Manual,1,TCR,N,150000,23/05/2025
+KM0193,Toyota,Innova,2015,"102,520",Petrol,Manual,1st,Trichur,N,"Rs 366,000",28/08/2025
+KM0194,Honda,Amaze,2019,87.3k km,CNG,Automatic,3rd,TCR,N,"₹351,000",03/07/2025
+KM0195,Maruti,Baleno,2013,"141,399",Diesel,MT,3rd,KKM,N,0.98,17/03/2025
+KM0196,Toyota,Innova,2016,108079 km,Diesel,MT,Second,Kunnamkulam,N,3.84,29-01-2025
+KM0197,Kia,Seltos,2019,64526 km,Petrol,Automatic,2nd,thrissur,N,"₹489,000",13-05-2025
+KM0198,Maruti,Swift,2022,54314 km,D,Automatic,3rd,TCR,N,3.5 L,20/03/2025
+KM0199,Tata,Tiago,2016,107.3k km,P,MT,First,KKM,N,1.66,2025-01-23
+KM0200,Honda,Amaze,2021,"52,953",P,Manual,2,KKM,N,call,15-01-2025
+KM0201,Hyundai,Grand i10,2014,110.3k km,D,AT,3rd,Kunnamkulam ,N,1.55,2025-07-26
+KM0202,Honda,Amaze,2018,79468 km,Diesel,AT,3rd,TCR,N,"₹278,000",20/09/2025
+KM0203,Maruti,Dzire,2017,70674 km,Petrol,AT,1st,TCR,N,1.7 L,2025-04-18
+KM0204,Mini,Cooper,2012,"85,608",Petrol,AT,2nd,TCR,Y,"Rs 422,000",16-07-2025
+KM0205,Mahindra,XUV500,2013,"140,633 km",petrol,MT,2,thrissur,N,1.8 L,01-04-2025
+KM0206,Maruti,Swift,2019,"49,852 km",CNG,Manual,First,Trichur,N,273000,2025-10-12
+KM0207,Hyundai,Grand i10,2018,"81,005 km",P,MT,Second,TCR,N,250000,25/07/2025
+KM0208,Honda,Amaze,2016,"117,029",CNG,Manual,1,KKM,N,1.89,18/03/2025
+KM0209,Kia,Sonet,2023,3.0k km,Diesel,AT,First,KKM,N,7.66,14-10-2025
+KM0210,TOYOTA,Glanza,2016,"86,147",Diesel,Manual,Second,TCR,N,"₹341,000",04/04/2025
+KM0211,Maruti,Alto,2015,"95,906 km",petrol,MT,First,thrissur,N,"₹136,000",23/07/2025
+KM0212,Tata,Nexon,2019,38616 km,Diesel,MT,1,thrissur,N,"₹353,000",06-01-2025
+KM0213,Maruti,Swift,2021,"47,229",D,AT,1,TCR,N,"Rs 356,000",19/05/2025
+KM0214,Tata,Nexon,2013,"112,879 km",CNG,MT,Second,thrissur,N,"Rs 123,000",2025-06-06
+KM0215,Hyundai,Venue,2018,66.6k km,Diesel,AT,1st,KKM,N,2.95,2025-02-06
+KM0216,Maruti,Dzire,2024,"3,000",P,MT,2nd,Thrissur,N,"₹461,000",10/05/2025
+KM0217,Tata,Tiago,2018,"66,173 km",CNG,AT,3rd,Kunnamkulam ,N,2.62,27/01/2025
+KM0218,Hyundai,i20,2018,"99,771",D,Manual,2nd,Trichur,N,3.0 L,2025-01-22
+KM0219,Kia,Sonet,2016,"107,196",CNG,Automatic,2,TCR,N,286000,03/11/2025
+KM0220,Hyundai,Grand i10,2021,"43,676 km",CNG,MT,3rd,Thrissur,N,"₹478,000",2025-03-18
+KM0197,Kia,Seltos,2019,64526 km,Petrol,Automatic,2nd,thrissur,N,"₹489,000",13-05-2025
+KM0025,Maruti,Ertiga,2013,"132,702",D,MT,1st,TCR,N,"Rs 105,000",2025-10-30
+KM0122,MARUTI,Dzire,2016,"73,600",Petrol,Manual,2,Kunnamkulam,N,1.36,28/10/2025
+KM0054,MARUTI,Alto,2019,66.1k km,P,AT,3rd,Kunnamkulam ,N,2.10,21-09-2025
+KM0169,Hyundai,Creta,2019,"71,801",P,Manual,3rd,TCR,N,278000,23-05-2025
+KM0115,Tata,Tiago,2023,3000 km,CNG,Manual,3rd,thrissur,N,"Rs 585,000",13/11/2025

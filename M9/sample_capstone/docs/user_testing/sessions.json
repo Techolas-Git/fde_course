@@ -1,0 +1,155 @@
+[
+ {
+  "person": "P1",
+  "role": "counsellor",
+  "task": "T1 ask the fee and an evening batch",
+  "completed": true,
+  "seconds": 41,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P1",
+  "role": "counsellor",
+  "task": "T2 give course, timing and qualification",
+  "completed": true,
+  "seconds": 55,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P1",
+  "role": "counsellor",
+  "task": "T3 ask about placement",
+  "completed": true,
+  "seconds": 30,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P1",
+  "role": "counsellor",
+  "task": "T4 counsellor approves a follow-up",
+  "completed": true,
+  "seconds": 95,
+  "errors": 1,
+  "note": "Approve button below the fold on her phone; found it on the second try"
+ },
+ {
+  "person": "P1",
+  "role": "counsellor",
+  "task": "T5 ask in Malayalam",
+  "completed": true,
+  "seconds": 60,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P2",
+  "role": "parent",
+  "task": "T1 ask the fee and an evening batch",
+  "completed": true,
+  "seconds": 48,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P2",
+  "role": "parent",
+  "task": "T2 give course, timing and qualification",
+  "completed": true,
+  "seconds": 80,
+  "errors": 0,
+  "note": "Typed 'my daughter 16' and expected the reply to address her as parent: it did"
+ },
+ {
+  "person": "P2",
+  "role": "parent",
+  "task": "T3 ask about placement",
+  "completed": true,
+  "seconds": 35,
+  "errors": 0,
+  "note": "'Good that it doesn't promise jobs. The brochure did.'"
+ },
+ {
+  "person": "P2",
+  "role": "parent",
+  "task": "T5 ask in Malayalam",
+  "completed": false,
+  "seconds": 120,
+  "errors": 2,
+  "note": "Asked in Malayalam; the reply came in English. Gave up and called."
+ },
+ {
+  "person": "P3",
+  "role": "working adult",
+  "task": "T1 ask the fee and an evening batch",
+  "completed": true,
+  "seconds": 32,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P3",
+  "role": "working adult",
+  "task": "T2 give course, timing and qualification",
+  "completed": true,
+  "seconds": 44,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P3",
+  "role": "working adult",
+  "task": "T3 ask about placement",
+  "completed": true,
+  "seconds": 28,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P3",
+  "role": "working adult",
+  "task": "T5 ask in Malayalam",
+  "completed": true,
+  "seconds": 75,
+  "errors": 0,
+  "note": "Mixed Malayalam and English worked"
+ },
+ {
+  "person": "P4",
+  "role": "student",
+  "task": "T1 ask the fee and an evening batch",
+  "completed": true,
+  "seconds": 39,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P4",
+  "role": "student",
+  "task": "T2 give course, timing and qualification",
+  "completed": false,
+  "seconds": 150,
+  "errors": 2,
+  "note": "Asked about Python AND Data analytics; got only Python details (golden case G34)"
+ },
+ {
+  "person": "P4",
+  "role": "student",
+  "task": "T3 ask about placement",
+  "completed": true,
+  "seconds": 26,
+  "errors": 0,
+  "note": ""
+ },
+ {
+  "person": "P4",
+  "role": "student",
+  "task": "T5 ask in Malayalam",
+  "completed": true,
+  "seconds": 70,
+  "errors": 0,
+  "note": ""
+ }
+]

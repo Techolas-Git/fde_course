@@ -1,0 +1,50 @@
+# LiteLLM proxy config for the HR assistant (M8.08). The SAME file is read by:
+#   - the real LiteLLM proxy:   pip install 'litellm[proxy]' && litellm --config gateway/litellm_config.yaml --port 4000
+#     (VERIFY the version you pin: LiteLLM releases weekly; checked 17 Dec 2026, 1.10x-1.110)
+#   - the course gateway:       python3 -m uvicorn gateway.gateway_server:app --port 4000   (offline, no install)
+# The course gateway understands the keys used below and ignores the rest.
+#
+# Prices: the two course models are priced like claude-haiku-5-5 and claude-sonnet-5-5 (US$ per token,
+# checked 15 Dec 2026, see M4/llm/pricing.py) so the spend log shows realistic rupees at Rs 93 per US$.
+
+model_list:
+  - model_name: hr-fast                      # what the app asks for
+    litellm_params:
+      model: openai/course-small             # provider/model: any OpenAI-compatible server
+      api_base: os.environ/PROVIDER_A_URL    # http://model-a:8100/v1
+      api_key: os.environ/PROVIDER_A_KEY
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000005
+  - model_name: hr-fast-backup               # same model at a second provider
+    litellm_params:
+      model: openai/course-small
+      api_base: os.environ/PROVIDER_B_URL
+      api_key: os.environ/PROVIDER_B_KEY
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000005
+  - model_name: hr-smart                     # the bigger model, for hard questions
+    litellm_params:
+      model: openai/course-large
+      api_base: os.environ/PROVIDER_A_URL
+      api_key: os.environ/PROVIDER_A_KEY
+      input_cost_per_token: 0.000002
+      output_cost_per_token: 0.00001
+
+router_settings:
+  num_retries: 1                             # one more try on the same deployment for 429/5xx/timeouts
+  timeout: 10                                # seconds per call
+  allowed_fails: 1                           # after this many failures a deployment cools down ...
+  cooldown_time: 30                          # ... for 30 s: no calls are sent to it
+  fallbacks:
+    - hr-fast: ["hr-fast-backup"]
+    - hr-smart: ["hr-fast-backup"]
+
+litellm_settings:
+  cache: true
+  cache_params:
+    type: local                              # 'redis' in production, so every gateway replica shares it
+    ttl: 600                                 # seconds
+    # host: os.environ/REDIS_HOST
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY  # admin key: creates virtual keys; never given to apps

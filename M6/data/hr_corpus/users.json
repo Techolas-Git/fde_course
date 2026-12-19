@@ -1,0 +1,31 @@
+{
+ "anu": {
+  "name": "Anu (employee, Engineering, Kochi)",
+  "groups": [
+   "all",
+   "dept:Engineering"
+  ],
+  "department": "Engineering",
+  "location": "Kochi"
+ },
+ "rahul": {
+  "name": "Rahul (manager, Engineering, Kochi)",
+  "groups": [
+   "all",
+   "manager",
+   "dept:Engineering"
+  ],
+  "department": "Engineering",
+  "location": "Kochi"
+ },
+ "meera": {
+  "name": "Meera (HR, Thiruvananthapuram)",
+  "groups": [
+   "all",
+   "hr",
+   "dept:HR"
+  ],
+  "department": "HR",
+  "location": "Thiruvananthapuram"
+ }
+}

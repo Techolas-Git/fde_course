@@ -1,0 +1,7 @@
+[
+  {"id": "P1", "name": "Anu", "education": "BCom, 2025", "skills": ["Excel", "Tally"], "interests": ["data", "finance"], "goal": "Data analyst job in Kochi"},
+  {"id": "P2", "name": "Rahul", "education": "BTech Mechanical, 2023", "skills": ["AutoCAD", "basic Python"], "interests": ["automation", "AI"], "goal": "Move into software"},
+  {"id": "P3", "name": "Fathima", "education": "BSc Computer Science, 2019; 4-year career gap", "skills": ["Java (old)", "HTML"], "interests": ["web apps"], "goal": "Return to work as a developer"},
+  {"id": "P4", "name": "Arjun", "education": "Plus Two (12th), 2024", "skills": ["video editing"], "interests": ["design", "social media"], "goal": "First job in digital marketing"},
+  {"id": "P5", "name": "Lakshmi", "education": "MA English, 2022", "skills": ["writing", "Malayalam translation"], "interests": ["AI tools", "content"], "goal": "Technical writer at an AI startup"}
+]

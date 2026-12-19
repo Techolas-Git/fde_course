@@ -1,0 +1,21 @@
+# Never send these into the build (and so never into an image layer)
+.env
+.env.*
+*.pem
+*.key
+secrets/
+.git
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+exercises/
+deploy/
+*.zip
+gateway/spend.jsonl
+traces/
+practice/
+evals/
+budgets/
+data/traces/
+.github/

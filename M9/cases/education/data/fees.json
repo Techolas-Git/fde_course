@@ -1,0 +1,4692 @@
+[
+ {
+  "student_id": "AS-3001",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3001",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3001",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3002",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3002",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3002",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3003",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3003",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3003",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3004",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3004",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3005",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3005",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3006",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3006",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3007",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3007",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3007",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3008",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3008",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3008",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3009",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3009",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3009",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3010",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3010",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3010",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3011",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3011",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3011",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3012",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3012",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3013",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3013",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3013",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3014",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3014",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3014",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3015",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3015",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3016",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3016",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3017",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3017",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3017",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3018",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3018",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3019",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3019",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3019",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3020",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3020",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3021",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3021",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3022",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3022",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3022",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3023",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3023",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3024",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3024",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3024",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3025",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3025",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3025",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3026",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3026",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3026",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3027",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3027",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3027",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3028",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3028",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3029",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3029",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3030",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3030",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3030",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3031",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3031",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3032",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3032",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3032",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3033",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3033",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3033",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3034",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3034",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3035",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3035",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3035",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3036",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3036",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3036",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3037",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3037",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3038",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3038",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3038",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3039",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3039",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3040",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3040",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3040",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3041",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3041",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3042",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3042",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3042",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3043",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3043",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3043",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3044",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3044",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3045",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3045",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3045",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3046",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3046",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3046",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3047",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3047",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3048",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3048",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3048",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3049",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3049",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3049",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3050",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3050",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3050",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3051",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3051",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3051",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3052",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3052",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3052",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3053",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3053",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3054",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3054",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3054",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3055",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3055",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3056",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3056",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3057",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3057",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3057",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3058",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3058",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3058",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3059",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3059",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3059",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3060",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3060",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3060",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3061",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3061",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3062",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3062",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3063",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3063",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3064",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3064",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3064",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3065",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3065",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3065",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3066",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3066",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3066",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3067",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3067",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3068",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3068",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3068",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3069",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3069",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3070",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3070",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3071",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3071",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3072",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3072",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3072",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3073",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3073",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3074",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3074",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3075",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3075",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3076",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3076",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3076",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3077",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3077",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3077",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3078",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3078",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3078",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3079",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3079",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3080",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3080",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3080",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3081",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3081",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3081",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3082",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3082",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3083",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3083",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3084",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3084",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3085",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3085",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3085",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3086",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3086",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3086",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3087",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3087",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3088",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3088",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3088",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3089",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3089",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3090",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3090",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3090",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3091",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3091",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3091",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3092",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3092",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3092",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3093",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3093",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3094",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3094",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3095",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3095",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3096",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3096",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3097",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3097",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3097",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3098",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3098",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3098",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3099",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3099",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3099",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3100",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3100",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3101",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3101",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3101",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3102",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3102",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3102",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3103",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3103",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3103",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3104",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3104",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3105",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3105",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3105",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3106",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3106",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3106",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3107",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3107",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3108",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3108",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3108",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3109",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3109",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3109",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3110",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3110",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3111",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3111",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3111",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3112",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3112",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3113",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3113",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3113",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3114",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3114",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3114",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3115",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3115",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3116",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3116",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3117",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3117",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3117",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3118",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3118",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3118",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3119",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3119",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3120",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3120",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3120",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3121",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3121",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3122",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3122",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3122",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3123",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3123",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3123",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3124",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3124",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3125",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3125",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3125",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3126",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3126",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3126",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3127",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3127",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3128",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3128",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3128",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3129",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3129",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3129",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3130",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3130",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3131",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3131",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3131",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3132",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3132",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3132",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3133",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3133",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3133",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3134",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3134",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3135",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3135",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3136",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3136",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3137",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3137",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3138",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3138",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3139",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3139",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3139",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3140",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3140",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3141",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3141",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3142",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3142",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3142",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3143",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3143",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3143",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3144",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3144",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3144",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3145",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3145",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3145",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3146",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3146",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3147",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3147",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3148",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3148",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3149",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3149",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3150",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3150",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3150",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3151",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3151",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3151",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3152",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3152",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3153",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3153",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3154",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3154",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3155",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3155",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3155",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3156",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3156",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3157",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3157",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3158",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3158",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3158",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3159",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3159",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3159",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3160",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3160",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3161",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3161",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3162",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3162",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3163",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3163",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3164",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3164",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3165",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3165",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3165",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3166",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3166",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3166",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3167",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3167",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3168",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3168",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3168",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3169",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3169",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3169",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3170",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3170",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3170",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3171",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3171",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3171",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3172",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3172",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3172",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3173",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3173",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3173",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3174",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3174",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3175",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3175",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3176",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3176",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3176",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3177",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3177",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3177",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3178",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3178",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3178",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3179",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3179",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3179",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3180",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3180",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3181",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3181",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3182",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3182",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3183",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3183",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3183",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3184",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3184",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3184",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3185",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3185",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3185",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3186",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3186",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3186",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3187",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3187",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3187",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3188",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3188",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3188",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3189",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3189",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3189",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3190",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3190",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3191",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3191",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3192",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3192",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3192",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3193",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3193",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3193",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3194",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3194",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3194",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3195",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3195",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3195",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3196",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3196",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3196",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3197",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3197",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3197",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3198",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3198",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3199",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3199",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3200",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3200",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3200",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3201",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3201",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3201",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3202",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3202",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3202",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3203",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3203",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3203",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3204",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3204",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3205",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3205",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3205",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3206",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3206",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3206",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3207",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3207",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3207",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3208",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3208",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3208",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3209",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3209",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3209",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3210",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3210",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3210",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3211",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3211",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3211",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3212",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3212",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3213",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3213",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3214",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3214",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3214",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3215",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3215",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3216",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3216",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3217",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3217",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3218",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3218",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3218",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3219",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3219",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3220",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3220",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3220",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3221",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3221",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3222",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3222",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3222",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3223",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3223",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3224",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3224",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3225",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3225",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3225",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3226",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3226",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3226",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3227",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3227",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3228",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3228",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3228",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3229",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3229",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3229",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3230",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3230",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3230",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3231",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3231",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3231",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3232",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3232",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3233",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3233",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3233",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3234",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3234",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3234",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3235",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2027-01-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3235",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-02-23",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3235",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-03-25",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3236",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3236",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3236",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3237",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3237",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3238",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3238",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3239",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3239",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3240",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3240",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3240",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3241",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3241",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3241",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3242",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3242",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3243",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3243",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3244",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3244",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3244",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3245",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3245",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3245",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3246",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3246",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3246",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3247",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3247",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3248",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3248",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3249",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3249",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3249",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3250",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3250",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3251",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3251",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-02-03",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3252",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3252",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3253",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2026-12-16",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3253",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-01-15",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3254",
+  "instalment": 1,
+  "amount_rs": 3500,
+  "due": "2027-01-20",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3254",
+  "instalment": 2,
+  "amount_rs": 3500,
+  "due": "2027-02-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3255",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3255",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3255",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3256",
+  "instalment": 1,
+  "amount_rs": 3000,
+  "due": "2026-12-24",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3256",
+  "instalment": 2,
+  "amount_rs": 3000,
+  "due": "2027-01-23",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3257",
+  "instalment": 1,
+  "amount_rs": 6000,
+  "due": "2027-01-18",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3257",
+  "instalment": 2,
+  "amount_rs": 6000,
+  "due": "2027-02-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3257",
+  "instalment": 3,
+  "amount_rs": 6000,
+  "due": "2027-03-19",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3258",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2027-01-04",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3258",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-02-03",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3258",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-03-05",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3259",
+  "instalment": 1,
+  "amount_rs": 5333,
+  "due": "2026-12-08",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3259",
+  "instalment": 2,
+  "amount_rs": 5333,
+  "due": "2027-01-07",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3259",
+  "instalment": 3,
+  "amount_rs": 5333,
+  "due": "2027-02-06",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3260",
+  "instalment": 1,
+  "amount_rs": 4000,
+  "due": "2026-12-18",
+  "paid": true
+ },
+ {
+  "student_id": "AS-3260",
+  "instalment": 2,
+  "amount_rs": 4000,
+  "due": "2027-01-17",
+  "paid": false
+ },
+ {
+  "student_id": "AS-3260",
+  "instalment": 3,
+  "amount_rs": 4000,
+  "due": "2027-02-16",
+  "paid": false
+ }
+]

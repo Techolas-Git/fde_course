@@ -1,0 +1,17 @@
+product_id,product,category,unit_price
+P01,Matta rice 5 kg,Groceries,340
+P02,Coconut oil 1 L,Groceries,260
+P03,Banana chips 250 g,Snacks,120
+P04,Tea powder 500 g,Beverages,230
+P05,Filter coffee 250 g,Beverages,190
+P06,Sambar powder 200 g,Spices,75
+P07,Black pepper 100 g,Spices,110
+P08,Cardamom 50 g,Spices,180
+P09,Jackfruit chips 200 g,Snacks,150
+P10,Appam mix 1 kg,Groceries,95
+P11,Puttu podi 1 kg,Groceries,85
+P12,Ghee 500 ml,Dairy,380
+P13,Curd 400 g,Dairy,45
+P14,Halwa 250 g,Snacks,140
+P15,Detergent 1 kg,Household,165
+P16,Dishwash bar,Household,30

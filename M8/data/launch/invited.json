@@ -1,0 +1,98 @@
+[
+ {
+  "user": "u_629bfe419d",
+  "role": "engineer",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_5b9cd012f5",
+  "role": "engineer",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_ae8ba9194b",
+  "role": "engineer",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_ea1e68146e",
+  "role": "QA",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_e133f3d15c",
+  "role": "sales",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_fc28dfbc69",
+  "role": "sales",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_5898145a3c",
+  "role": "finance",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_6e3f88bdd2",
+  "role": "facilities",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "ml"
+ },
+ {
+  "user": "u_e08a307532",
+  "role": "team lead",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_2d9a1a5576",
+  "role": "HR (not on the HR team's admin list)",
+  "invited": "2027-01-08",
+  "consent": null,
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_195fd81246",
+  "role": "new joiner",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "en"
+ },
+ {
+  "user": "u_4e85ce2999",
+  "role": "new joiner",
+  "invited": "2027-01-08",
+  "consent": "2027-01-11",
+  "notice_version": "v1",
+  "language": "ml"
+ }
+]

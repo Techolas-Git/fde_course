@@ -1,0 +1,43 @@
+Enrol ID,Student Name ,PHONE,Course,Fee,Joined,City,Age
+BP001,Anjali Raj,+91 97893 28804,Physics,10500,2025-04-07,kochi,15
+BP002,Sreya Kurian,09733311387,Physics,"₹10,500",18-Jun-2025,Kochi,15
+BP003,Meera Rafi,09814781580,Chemistry,"₹9,500",04/07/2025,Cochin,18
+BP004,Riya Kurian,9007056148,Physics,10500,25/07/2025,kochi,14
+BP005,Fathima Joseph,9690072003,Maths,"₹12,000",2025-07-01,kochi,3
+BP006,Riya Kurian,09122200386,MATHS,12000,08/06/2025,Calicut,18
+BP007,Arjun Nair,09844730971,Physics,,2025-07-16,Thrissur,14
+BP008,Vishnu Pillai,9216477863,Chemistry,9500,2025-04-22,kozhikode ,16
+BP009,Fathima Pillai,09868864684,Physics,10.5k,12-Jul-2025,Kozhikode,15
+BP010,Sreya Rafi,9091242508,Physics,"₹10,500",7-Apr-2025,kozhikode ,-
+BP011,Meera K,+91 92768 16010,mathematics,"₹12,000",2-Jul-2025,Ernakulam,15
+BP012,Divya Raj,+91 96812 73895,Chemistry,"₹9,500",3-Apr-2025,Calicut,18
+BP013,Neha Das,98470123,Physics,"Rs.10,500",2025-05-24,Calicut,16
+BP014,Fathima Pillai,9874473179,Math,12k,2025-05-22,Kozhikode,16
+BP015,Abhinav Varghese,09785776266,Chem,"Rs.9,500",23/07/2025,Kochi,18
+BP016,Joel Das,9909165549,Physics,"Rs.10,500",17-Jul-2025,Kozhikode,17
+BP017,Anjali Raj,09455142256,Chemistry,9500,2-Jul-2025,kozhikode ,17
+BP018,Meera Krishnan,+91 96010 05774,Math,"₹12,000",16-Apr-2025,Ernakulam,18
+BP019,Neha Thomas,9834540881,MATHS,"₹12,000",22/05/2025,Trichur,15
+BP020,Mohammed Krishnan,9697152173,mathematics,"Rs.12,000",24-Jul-2025,Ernakulam,150
+BP021,Rahul Rafi,9083906136,Phy,10500,26/04/2025,Thrissur,16
+BP022,Anjali Nair,+91 99972 67622,Physics,"₹10,500",2025-06-21,Kochi,16
+BP023,Nikhil Menon,+91 96819 70257,Phy,NA,2025-04-17,Ernakulam,16
+BP024,Anjali Krishnan,09244736452,MATHS,12k,27/06/2025,kozhikode ,15
+BP025,Mohammed Thomas,09663621415,Chem,"₹9,500",26-Apr-2025,Thrissur,18
+BP026,Sreya K,+91 98902 46174,Phy,"₹10,500",05/04/2025,Thrissur,17
+BP027,Vishnu Menon,+91 96603 30936,Math,12000,2025-07-25,Trichur,18
+BP028,Mohammed K,09218110646,Chemistry,9500,2025-06-06,Trichur,NA
+BP029,Mohammed Menon,9013408914,physics ,"Rs.10,500",2025-06-13,Kozhikode,17
+BP030,Hari Krishnan,9440445130,Physics,"₹10,500",2025-07-10,Ernakulam,17
+BP031,Meera Das,09829306706,Chem,waived,27/06/2025,Kochi,14
+BP032,Anjali Varghese,09365785689,MATHS,12000,13/06/2025,kochi,15
+BP033,Divya K,09435543782,mathematics,"₹12,000",2025-04-04,Trichur,18
+BP034,Sneha Rafi,-,Math,12000,2025-07-14,Cochin,17
+BP035,Hari Menon,+91 93600 97787,mathematics,"₹12,000",23/06/2025,Thrissur,17
+BP036,Lakshmi Menon,+91 91541 60893,physics ,"₹10,500",2025-05-24,Ernakulam,18
+BP037,Anjali Das,9177120410,MATHS,"Rs.12,000",2025-06-16,Kochi,18
+BP038,Lakshmi Krishnan,9651808222,Phy,10500,10-Jul-2025,Cochin,18
+BP004,Riya Kurian,9007056148,Physics,10500,25/07/2025,kochi,14
+BP018,Meera Krishnan,+91 96010 05774,Math,"₹12,000",16-Apr-2025,Ernakulam,18
+BP099,SREYA K,+91 98902 46174,Phy,"₹10,500",05/04/2025,Thrissur,17
+TOTAL,,,,,,,

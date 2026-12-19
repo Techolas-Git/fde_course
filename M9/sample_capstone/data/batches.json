@@ -1,0 +1,106 @@
+[
+ {
+  "batch_id": "PY-79",
+  "course": "PY",
+  "time": "7-9 am",
+  "starts": "2027-03-15",
+  "seats": 20,
+  "seats_left": 1
+ },
+ {
+  "batch_id": "PY-68",
+  "course": "PY",
+  "time": "6-8 pm",
+  "starts": "2027-03-08",
+  "seats": 20,
+  "seats_left": 4
+ },
+ {
+  "batch_id": "DA-10",
+  "course": "DA",
+  "time": "10 am-12",
+  "starts": "2027-02-22",
+  "seats": 20,
+  "seats_left": 7
+ },
+ {
+  "batch_id": "DA-68",
+  "course": "DA",
+  "time": "6-8 pm",
+  "starts": "2027-03-01",
+  "seats": 20,
+  "seats_left": 8
+ },
+ {
+  "batch_id": "TALLY-79",
+  "course": "TALLY",
+  "time": "7-9 am",
+  "starts": "2027-03-01",
+  "seats": 20,
+  "seats_left": 3
+ },
+ {
+  "batch_id": "TALLY-24",
+  "course": "TALLY",
+  "time": "2-4 pm",
+  "starts": "2027-03-01",
+  "seats": 20,
+  "seats_left": 8
+ },
+ {
+  "batch_id": "SE-79",
+  "course": "SE",
+  "time": "7-9 am",
+  "starts": "2027-02-22",
+  "seats": 20,
+  "seats_left": 5
+ },
+ {
+  "batch_id": "SE-10",
+  "course": "SE",
+  "time": "10 am-12",
+  "starts": "2027-02-22",
+  "seats": 20,
+  "seats_left": 7
+ },
+ {
+  "batch_id": "SE-68",
+  "course": "SE",
+  "time": "6-8 pm",
+  "starts": "2027-03-08",
+  "seats": 20,
+  "seats_left": 1
+ },
+ {
+  "batch_id": "DM-24",
+  "course": "DM",
+  "time": "2-4 pm",
+  "starts": "2027-03-08",
+  "seats": 20,
+  "seats_left": 1
+ },
+ {
+  "batch_id": "DM-68",
+  "course": "DM",
+  "time": "6-8 pm",
+  "starts": "2027-03-15",
+  "seats": 20,
+  "seats_left": 4
+ },
+ {
+  "batch_id": "AIO-10",
+  "course": "AIO",
+  "time": "10 am-12",
+  "starts": "2027-03-15",
+  "seats": 20,
+  "seats_left": 3
+ },
+ {
+  "batch_id": "AIO-68",
+  "course": "AIO",
+  "time": "6-8 pm",
+  "starts": "2027-02-22",
+  "seats": 20,
+  "seats_left": 5
+ }
+]

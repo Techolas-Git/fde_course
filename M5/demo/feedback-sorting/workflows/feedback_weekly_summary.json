@@ -1,0 +1,169 @@
+{
+  "name": "M5 Demo · Weekly summary email",
+  "nodes": [
+    {
+      "id": "00000016-0005-4000-8000-000000000000",
+      "position": [
+        0,
+        0
+      ],
+      "name": "Every Monday 9 am",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "00000017-0005-4000-8000-000000000000",
+      "position": [
+        220,
+        0
+      ],
+      "name": "Read All feedback",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PASTE_YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "All feedback"
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "REPLACE_ME",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "id": "00000018-0005-4000-8000-000000000000",
+      "position": [
+        440,
+        0
+      ],
+      "name": "Last 7 days only",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "// n8n Code node · \"Last 7 days only\" · keeps rows whose received_at is within 7 days of now\nconst cutoff = Date.now() - 7 * 24 * 3600 * 1000;\nreturn $input.all().filter(i => new Date(String(i.json.received_at).replace(\" \", \"T\") + \"+05:30\").getTime() >= cutoff);\n"
+      }
+    },
+    {
+      "id": "00000019-0005-4000-8000-000000000000",
+      "position": [
+        660,
+        0
+      ],
+      "name": "Build weekly summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "// n8n Code node · \"Build weekly summary\" · Mode: Run Once for All Items\n// Input: every row from the team sheets for the last 7 days. Output: ONE item = one email.\nconst rows = $input.all().map(i => i.json);\nconst count = (key) => rows.reduce((acc, r) => { acc[r[key]] = (acc[r[key]] || 0) + 1; return acc; }, {});\nconst bySentiment = count(\"sentiment\");\nconst byTopic = count(\"topic\");\nconst urgent = rows.filter(r => r.urgent);\nconst review = rows.filter(r => r.needs_review);\nconst avg = (rows.reduce((s, r) => s + Number(r.rating || 0), 0) / (rows.length || 1)).toFixed(1);\n\nconst lines = [\n  `Nila Kart · customer feedback, last 7 days`,\n  `Total: ${rows.length} · average rating ${avg} / 5`,\n  `Sentiment: ` + Object.entries(bySentiment).map(([k, v]) => `${k} ${v}`).join(\", \"),\n  `Topics: ` + Object.entries(byTopic).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(\", \"),\n  `Urgent (${urgent.length}): ` + urgent.slice(0, 5).map(r => `${r.order_id} ${r.summary || r.message.slice(0, 40)}`).join(\" | \"),\n  `Needs a human check: ${review.length}` + (review.length ? \" (\" + review.map(r => r.order_id).join(\", \") + \")\" : \"\"),\n];\nreturn [{ json: { subject: `Weekly feedback summary: ${rows.length} responses, ${urgent.length} urgent`, body: lines.join(\"\\n\"), counts: { bySentiment, byTopic } } }];\n"
+      }
+    },
+    {
+      "id": "0000001a-0005-4000-8000-000000000000",
+      "position": [
+        880,
+        0
+      ],
+      "name": "Email the manager",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "parameters": {
+        "sendTo": "manager@nilakart.example.in",
+        "subject": "={{ $json.subject }}",
+        "emailType": "text",
+        "message": "={{ $json.body }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "REPLACE_ME",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Every Monday 9 am": {
+      "main": [
+        [
+          {
+            "node": "Read All feedback",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read All feedback": {
+      "main": [
+        [
+          {
+            "node": "Last 7 days only",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Last 7 days only": {
+      "main": [
+        [
+          {
+            "node": "Build weekly summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build weekly summary": {
+      "main": [
+        [
+          {
+            "node": "Email the manager",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata",
+    "saveManualExecutions": true
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": [
+    {
+      "name": "M5"
+    }
+  ]
+}

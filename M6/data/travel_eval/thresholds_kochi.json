@@ -1,0 +1,9 @@
+{
+ "agreed_with": "Reshma Varghese, founder, Kaayal Trails (course character)",
+ "success_metric": "8 in 10 real traveller questions answered correctly with a source; every unanswerable question refused; answers within 5 seconds on a phone",
+ "correct_with_citation": 0.8,
+ "refused_when_should": 1.0,
+ "faithfulness": 0.95,
+ "p90_latency_s": 5.0,
+ "rs_per_question": 0.05
+}

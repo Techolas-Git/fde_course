@@ -1,0 +1,12 @@
+{
+  "event_id": "evt_form_20261208_0001",
+  "source": "web_form",
+  "received_at": "2026-12-08T10:42:05+05:30",
+  "name": "Anjali Menon",
+  "phone": "98470 00012",
+  "email": "anjali.menon@example.in",
+  "course": "Data Analytics",
+  "message": "Is there a weekend batch? I work in Kakkanad till 6.",
+  "preferred_language": "en",
+  "consent": true
+}

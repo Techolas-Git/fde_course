@@ -1,0 +1,13 @@
+TAX INVOICE
+Supplier: Valiyathura Glass House
+Invoice No: VGH-12
+Invoice Date: 2027-02-03
+Due Date: 2027-03-05
+Bill to: Pachakili Supplies, Kochi
+
+Description | Qty | Rate | Amount
+Toughened glass 8 mm (sq ft) | 40 | 145 | 5800
+
+Subtotal: 5800
+GST 18%: 1044
+Total: 6844

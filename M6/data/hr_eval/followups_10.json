@@ -1,0 +1,82 @@
+[
+ {
+  "history": [
+   "How many casual leave days do I get in a year?"
+  ],
+  "q": "And sick leave?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 1
+ },
+ {
+  "history": [
+   "What is the hotel limit per night in a metro city?"
+  ],
+  "q": "what about tier 2?",
+  "doc": "travel_policy_v3.2.md",
+  "section": 2
+ },
+ {
+  "history": [
+   "How much do I get per km for my car?"
+  ],
+  "q": "and for a bike?",
+  "doc": "travel_policy_v3.2.md",
+  "section": 3
+ },
+ {
+  "history": [
+   "Where do I get Form HR-07?"
+  ],
+  "q": "Who enters it into the portal?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 2
+ },
+ {
+  "history": [
+   "What time is the shuttle from Vyttila?"
+  ],
+  "q": "And when does it come back?",
+  "doc": "kochi_office_guide.md",
+  "section": 1
+ },
+ {
+  "history": [
+   "How many days a week can I work from home?"
+  ],
+  "q": "What about during probation?",
+  "doc": "wfh_conduct_v3.2.md",
+  "section": 1
+ },
+ {
+  "history": [
+   "What is Form 12B for?"
+  ],
+  "q": "By when do I upload it?",
+  "doc": "payroll_tax_faq.md",
+  "section": 2
+ },
+ {
+  "history": [
+   "How long is paternity leave?"
+  ],
+  "q": "and maternity?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 3
+ },
+ {
+  "history": [
+   "Are traffic fines reimbursed?"
+  ],
+  "q": "what about alcohol?",
+  "doc": "travel_policy_v3.2.md",
+  "section": 4
+ },
+ {
+  "history": [
+   "How much does food cost at the Kakkanad office?"
+  ],
+  "q": "And at Technopark?",
+  "doc": "tvm_office_guide.md",
+  "section": 2
+ }
+]

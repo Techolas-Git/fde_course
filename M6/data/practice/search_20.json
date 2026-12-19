@@ -1,0 +1,22 @@
+[
+ {"type": "exact", "q": "Rs 6 ferry", "doc": "transport_water.md", "section": 3},
+ {"type": "exact", "q": "112", "doc": "practical.md", "section": 4},
+ {"type": "exact", "q": "Vypin ro-ro", "doc": "transport_water.md", "section": 4},
+ {"type": "exact", "q": "karimeen pollichathu", "doc": "food.md", "section": 2},
+ {"type": "exact", "q": "pazham pori", "doc": "food.md", "section": 3},
+ {"type": "exact", "q": "Kalaripayattu", "doc": "culture.md", "section": 2},
+ {"type": "exact", "q": "Vasco da Gama Square toilet", "doc": "kaayal_team_notes.md", "section": 1},
+ {"type": "exact", "q": "Princess Street ATM", "doc": "practical.md", "section": 2},
+ {"type": "exact", "q": "SN Junction metro", "doc": "sights_ernakulam.md", "section": 1},
+ {"type": "exact", "q": "Bolgatty", "doc": "sights_ernakulam.md", "section": 3},
+ {"type": "meaning", "q": "where can we watch the classical dance drama with painted green faces", "doc": "culture.md", "section": 1},
+ {"type": "meaning", "q": "a palace with old paintings of the Ramayana on the walls", "doc": "sights_mattancherry.md", "section": 1},
+ {"type": "meaning", "q": "is the sea safe for a dip near the fishing nets", "doc": "sights_fort_kochi.md", "section": 4},
+ {"type": "meaning", "q": "how do we get from the airport to our homestay in the old town", "doc": "transport_road.md", "section": 3},
+ {"type": "meaning", "q": "cheap local food served on a leaf for lunch", "doc": "food.md", "section": 1},
+ {"type": "meaning", "q": "what should my wife wear to visit the old church", "doc": "practical.md", "section": 1},
+ {"type": "meaning", "q": "which places are easy with my father's wheelchair", "doc": "practical.md", "section": 5},
+ {"type": "meaning", "q": "big art festival with installations across the old town", "doc": "culture.md", "section": 3},
+ {"type": "meaning", "q": "a canoe trip in a quiet backwater village with crab farms", "doc": "day_trips.md", "section": 2},
+ {"type": "meaning", "q": "a tall waterfall a couple of hours north of the city", "doc": "day_trips.md", "section": 3}
+]

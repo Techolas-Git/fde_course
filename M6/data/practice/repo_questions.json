@@ -1,0 +1,14 @@
+[
+ {"q": "Where is the alert limit set?", "path": "config.json", "name": null},
+ {"q": "Which function decides if a rate is above the limit?", "path": "tracker/alerts.py", "name": "check"},
+ {"q": "Where is history_file used?", "path": "main.py", "name": "main"},
+ {"q": "What happens when I add a date that is already saved?", "path": "tracker/storage.py", "name": "add_rate"},
+ {"q": "Where is the change between the first and latest rate worked out?", "path": "tracker/stats.py", "name": "change"},
+ {"q": "Which function prints the usage help?", "path": "tracker/report.py", "name": "usage"},
+ {"q": "Where is the summary text built?", "path": "tracker/report.py", "name": "summary"},
+ {"q": "How is the bar chart in the history table drawn?", "path": "tracker/report.py", "name": "history_table"},
+ {"q": "Where is config.json read?", "path": "tracker/storage.py", "name": "load_config"},
+ {"q": "Which function finds the highest rate?", "path": "tracker/stats.py", "name": "highest"},
+ {"q": "Where does the program handle an unknown command?", "path": "main.py", "name": "main"},
+ {"q": "Why must I run the commands from inside the rate-tracker folder?", "path": "README.md", "name": "Run it"}
+]

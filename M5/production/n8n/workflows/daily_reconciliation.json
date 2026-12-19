@@ -1,0 +1,331 @@
+{
+  "name": "Daily reconciliation (form -> CRM)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "30 2 * * *"
+            }
+          ]
+        }
+      },
+      "name": "Every day 02:30 IST",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT coalesce((SELECT cursor FROM sync_state WHERE name='form_to_crm'), '') AS cursor;",
+        "options": {}
+      },
+      "name": "Read checkpoint",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        220,
+        0
+      ],
+      "credentials": {
+        "postgres": {
+          "id": "REPLACE_ON_IMPORT",
+          "name": "Automation DB"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $env.FORMS_API }}/forms/submissions?limit=25&after={{ encodeURIComponent($json.cursor) }}",
+        "options": {
+          "timeout": 10000,
+          "pagination": {
+            "pagination": {
+              "paginationMode": "updateAParameterInEachRequest",
+              "parameters": {
+                "parameters": [
+                  {
+                    "type": "qs",
+                    "name": "after",
+                    "value": "={{ $response.body.paging?.next?.after }}"
+                  }
+                ]
+              },
+              "paginationCompleteWhen": "other",
+              "completeExpression": "={{ !$response.body.paging }}",
+              "limitPagesFetched": true,
+              "maxRequests": 200
+            }
+          }
+        }
+      },
+      "name": "Get form submissions (paged)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
+    },
+    {
+      "parameters": {
+        "jsCode": "// Form submissions arrive in pages (the HTTP node follows paging.next.after for us).\n// Flatten them and normalise each phone to +91XXXXXXXXXX, the same rule as M5.01–M5.10.\nfunction normalise(raw) {\n  let d = String(raw ?? '').replace(/\\D/g, '').replace(/^0+/, '');\n  if (d.length === 12 && d.startsWith('91')) d = d.slice(2);\n  return d.length === 10 && '6789'.includes(d[0]) ? '+91' + d : null;\n}\nconst out = [];\nfor (const page of $input.all()) {\n  for (const s of page.json.results ?? []) {\n    out.push({ json: { ...s, phone_norm: normalise(s.phone) } });\n  }\n}\nreturn out;"
+      },
+      "name": "Split + normalise phones",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.CRM_API }}/crm/v3/objects/contacts/search",
+        "options": {
+          "timeout": 10000
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ filterGroups: [{ filters: [{ propertyName: \"phone\", operator: \"EQ\", value: $json.phone_norm }] }] }) }}"
+      },
+      "name": "CRM search by phone",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_ON_IMPORT",
+          "name": "CRM sandbox token"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Keep only the submissions the CRM search did NOT find (total === 0).\n// A bad phone can't be upserted: skip it here; the report counts it for a human.\nconst subs = $('Split + normalise phones').all();\nconst found = $input.all();\nconst missing = [];\nfound.forEach((r, i) => {\n  if ((r.json.total ?? 0) === 0 && subs[i].json.phone_norm) missing.push({ json: subs[i].json });\n});\nreturn missing;"
+      },
+      "name": "Keep missing only",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        0
+      ],
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.CRM_API }}/crm/v3/objects/contacts/batch/upsert",
+        "options": {
+          "timeout": 10000
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ inputs: [{ idProperty: \"phone\", id: $json.phone_norm, properties: { email: $json.email, firstname: $json.name.split(\" \")[0], course_interest: $json.course, source_id: $json.id, lead_source: \"reconciliation\" } }] }) }}"
+      },
+      "name": "CRM upsert missing",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1320,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_ON_IMPORT",
+          "name": "CRM sandbox token"
+        }
+      },
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "jsCode": "// Counts on both sides + the new checkpoint (the last submission we saw).\nconst subs = $('Split + normalise phones').all().map(i => i.json);\nconst fixed = $('CRM upsert missing').all().filter(i => i.json.results); // alwaysOutputData adds one empty item when nothing was missing\nconst bad = subs.filter(s => !s.phone_norm);\nconst last = subs[subs.length - 1];\nconst cursor = last ? `${last.submittedAt}|${last.id}` : $('Read checkpoint').first().json.cursor;\nconst text = [\n  'Daily reconciliation · form -> CRM',\n  `Form submissions checked: ${subs.length} · fixed: ${fixed.length} · bad phone (needs a human): ${bad.length}`,\n].join('\\n');\nreturn [{ json: { text, cursor } }];"
+      },
+      "name": "Build report + new checkpoint",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "INSERT INTO sync_state (name, cursor, updated_at) VALUES ('form_to_crm', '{{ $json.cursor }}', now()) ON CONFLICT (name) DO UPDATE SET cursor = EXCLUDED.cursor, updated_at = now();",
+        "options": {}
+      },
+      "name": "Save checkpoint",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        1760,
+        -80
+      ],
+      "credentials": {
+        "postgres": {
+          "id": "REPLACE_ON_IMPORT",
+          "name": "Automation DB"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "#admissions-ops",
+          "mode": "name"
+        },
+        "text": "={{ $json.text }}",
+        "otherOptions": {}
+      },
+      "name": "Slack #admissions-ops report",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [
+        1760,
+        80
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "credentials": {
+        "slackApi": {
+          "id": "REPLACE_ON_IMPORT",
+          "name": "Slack course bot"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Every day 02:30 IST": {
+      "main": [
+        [
+          {
+            "node": "Read checkpoint",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read checkpoint": {
+      "main": [
+        [
+          {
+            "node": "Get form submissions (paged)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get form submissions (paged)": {
+      "main": [
+        [
+          {
+            "node": "Split + normalise phones",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split + normalise phones": {
+      "main": [
+        [
+          {
+            "node": "CRM search by phone",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "CRM search by phone": {
+      "main": [
+        [
+          {
+            "node": "Keep missing only",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Keep missing only": {
+      "main": [
+        [
+          {
+            "node": "CRM upsert missing",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "CRM upsert missing": {
+      "main": [
+        [
+          {
+            "node": "Build report + new checkpoint",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build report + new checkpoint": {
+      "main": [
+        [
+          {
+            "node": "Save checkpoint",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Slack #admissions-ops report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "errorWorkflow": "REPLACE_WITH_ERROR_WORKFLOW_ID",
+    "timezone": "Asia/Kolkata"
+  },
+  "active": false,
+  "meta": {
+    "note": "M5.11 reference. Hand-built for n8n 2.x: import, re-select the 3 credentials, set settings.errorWorkflow to your error workflow's ID, then VERIFY with a manual run."
+  }
+}

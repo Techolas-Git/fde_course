@@ -1,0 +1,91 @@
+{
+  "name": "M5 Demo v3 · WhatsApp alert (trainer test number)",
+  "nodes": [
+    {
+      "id": "0000001c-0005-4000-8000-000000000000",
+      "position": [
+        0,
+        0
+      ],
+      "name": "Negative feedback in",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "negative-feedback",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "webhookId": "0000001b-0005-4000-8000-000000000000"
+    },
+    {
+      "id": "0000001d-0005-4000-8000-000000000000",
+      "position": [
+        220,
+        0
+      ],
+      "name": "Send WhatsApp template",
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1,
+      "parameters": {
+        "operation": "send",
+        "phoneNumberId": "PASTE_TEST_PHONE_NUMBER_ID",
+        "recipientPhoneNumber": "={{ $json.body.manager_phone }}",
+        "messageType": "template",
+        "template": "feedback_alert|en",
+        "components": {
+          "component": [
+            {
+              "type": "body",
+              "bodyParameters": {
+                "parameter": [
+                  {
+                    "type": "text",
+                    "text": "={{ $json.body.order_id }}"
+                  },
+                  {
+                    "type": "text",
+                    "text": "={{ $json.body.summary }}"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "credentials": {
+        "whatsAppApi": {
+          "id": "REPLACE_ME",
+          "name": "WhatsApp test number"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Negative feedback in": {
+      "main": [
+        [
+          {
+            "node": "Send WhatsApp template",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata",
+    "saveManualExecutions": true
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": [
+    {
+      "name": "M5"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+house_id,locality,area_sqft,bedrooms,age_years,distance_km,price_lakh
+H01,Kakkanad,1760,3,9,8.4,93.1
+H02,Edappally,1640,3,26,10.8,82.8
+H03,Vyttila,710,2,3,6.8,49.7
+H04,Aluva,870,2,5,18.3,49.3
+H05,Tripunithura,690,2,7,14.1,38.4
+H06,Kalamassery,690,1,27,9.4,31.6
+H07,Palarivattom,2030,4,0,9.9,115.8
+H08,Fort Kochi,1820,4,18,14.1,77.0
+H09,Kakkanad,900,2,4,3.9,69.9
+H10,Edappally,2140,4,13,19.3,95.7
+H11,Vyttila,880,1,28,21.8,18.2
+H12,Aluva,660,1,11,16.9,36.8
+H13,Tripunithura,820,1,13,11.0,42.6
+H14,Kalamassery,1600,2,16,6.8,82.5
+H15,Palarivattom,970,3,2,11.2,60.7
+H16,Fort Kochi,1230,2,7,9.4,66.7
+H17,Kakkanad,1360,2,14,16.3,61.6
+H18,Edappally,1960,4,8,14.0,99.5
+H19,Vyttila,1500,4,15,5.0,89.2
+H20,Aluva,1470,3,10,11.6,66.3
+H21,Tripunithura,1920,4,22,8.1,95.1
+H22,Kalamassery,1020,2,29,7.1,42.7
+H23,Palarivattom,2060,4,4,19.8,94.7
+H24,Fort Kochi,930,2,13,21.0,41.6
+H25,Kakkanad,2050,4,13,7.9,105.6
+H26,Edappally,880,1,24,20.5,27.2
+H27,Vyttila,1850,3,0,16.3,109.8
+H28,Aluva,930,1,19,13.2,42.2
+H29,Tripunithura,1660,2,5,16.3,74.8
+H30,Kalamassery,1080,2,18,15.7,49.2
+H31,Palarivattom,1900,4,16,9.4,101.1
+H32,Fort Kochi,1520,3,0,10.7,86.2
+H33,Kakkanad,1050,1,20,20.7,35.6
+H34,Edappally,1590,3,12,17.2,82.1
+H35,Vyttila,1220,3,0,21.0,64.4
+H36,Aluva,1340,3,24,15.0,48.7
+H37,Tripunithura,1430,3,24,20.9,56.1
+H38,Kalamassery,1050,2,29,7.5,50.2
+H39,Palarivattom,1480,3,21,5.0,90.6
+H40,Fort Kochi,1680,3,29,8.6,80.9
+H41,Panampilly Nagar,3800,5,2,2.5,410.0
+H42,Marine Drive,3200,4,1,1.0,365.0
+H43,Kadavanthra,2900,4,3,3.0,290.0

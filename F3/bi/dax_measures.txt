@@ -1,0 +1,25 @@
+-- F3.09 · DAX measures (Power BI Desktop: Modeling -> New measure / New table)
+
+-- Kayal Mart sales dashboard ------------------------------------------
+Date = CALENDAR ( DATE ( 2025, 1, 1 ), DATE ( 2025, 12, 31 ) )      -- New table; mark as date table
+Month = FORMAT ( 'Date'[Date], "MMM" )                              -- New column on Date
+MonthNo = MONTH ( 'Date'[Date] )                                    -- New column; sort Month by MonthNo
+
+Total Sales = SUM ( sales[amount] )
+Average Sale = AVERAGE ( sales[amount] )
+Sales Last Month =
+    CALCULATE ( [Total Sales], DATEADD ( 'Date'[Date], -1, MONTH ) )
+% Change vs Last Month =
+    DIVIDE ( [Total Sales] - [Sales Last Month], [Sales Last Month] )
+
+-- Check against pandas (dashboard_numbers notebook): Total 66,86,555 · Average 402 · Dec vs Nov +22.1% · Kottayam 6,49,875
+
+-- House price dashboard v1 --------------------------------------------
+Listings = COUNTROWS ( houses )
+Median Price (lakh) = MEDIAN ( houses[price_lakh] )
+Avg Price per Sq Ft =
+    AVERAGEX ( houses, houses[price_lakh] * 100000 / houses[area_sqft] )
+
+-- Check: 480 listings · 93.3 lakh median · 6,577 per sq ft
+
+-- Tableau calculated fields: SUM([amount]) · AVG([amount]) · MEDIAN([price_lakh])

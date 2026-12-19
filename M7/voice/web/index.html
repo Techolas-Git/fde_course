@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Malabar Table · voice bot (course lab)</title>
+<style>
+ body{font-family:system-ui,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1d2433}
+ h1{font-size:20px} .row{display:flex;gap:8px;margin:12px 0} input{flex:1;padding:10px;font-size:16px}
+ button{padding:10px 14px;font-size:15px;border:0;border-radius:6px;background:#0f766e;color:#fff;cursor:pointer}
+ button.hold{background:#b45309} #chat div{margin:6px 0} .bot{color:#0f766e} .you{color:#334155}
+ table{border-collapse:collapse;width:100%;margin-top:12px;font-size:14px} td,th{border-bottom:1px solid #e2e8f0;padding:4px 6px;text-align:left}
+ .slow{background:#fef3c7} small{color:#64748b}
+</style></head><body>
+<h1>Malabar Table · voice bot</h1>
+<small id="svc">connecting…</small>
+<div id="chat"></div>
+<div class="row"><input id="say" placeholder="Type what you would say (text mode)" autofocus>
+<button id="send">Send</button><button id="talk" class="hold" title="Hold to speak (needs a speech service)">Hold to speak</button></div>
+<table><thead><tr><th>turn</th><th>speech-to-text</th><th>bot (model)</th><th>text-to-speech</th><th>slowest</th></tr></thead><tbody id="log"></tbody></table>
+<script>
+let turnNo = 0, rec = null, chunks = [];
+const chat = document.getElementById('chat'), log = document.getElementById('log');
+function add(who, text){ const d=document.createElement('div'); d.className=who; d.textContent=(who==='bot'?'BOT: ':'YOU: ')+text; chat.appendChild(d); }
+function stopSpeaking(){ speechSynthesis.cancel(); document.querySelectorAll('audio').forEach(a=>a.pause()); }
+function speak(text, audioB64){
+  stopSpeaking();
+  if(audioB64){ const a=new Audio('data:audio/wav;base64,'+audioB64); document.body.appendChild(a); a.play(); return; }
+  for(const s of text.split(/(?<=[.?!])\s+/)){ const u=new SpeechSynthesisUtterance(s); u.lang='en-IN'; speechSynthesis.speak(u); }  // sentence by sentence
+}
+function row(ms){
+  turnNo++; const keys=['speech-to-text','bot (model)','text-to-speech'];
+  const slow=keys.reduce((a,b)=>(ms[b]||0)>(ms[a]||0)?b:a);
+  const tr=document.createElement('tr');
+  tr.innerHTML=`<td>${turnNo}</td>`+keys.map(k=>`<td class="${k===slow?'slow':''}">${(ms[k]??0).toFixed(1)} ms</td>`).join('')+`<td>${slow}</td>`;
+  log.appendChild(tr);
+}
+async function send(body){
+  const r=await fetch('/api/turn',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  const j=await r.json(); if(body.audio && j.heard) add('you', j.heard); add('bot', j.reply); speak(j.reply, j.audio); if(j.ms) row(j.ms);
+}
+document.getElementById('send').onclick=()=>{ const i=document.getElementById('say'); if(!i.value) return; stopSpeaking(); add('you', i.value); send({text:i.value}); i.value=''; };
+document.getElementById('say').addEventListener('keydown',e=>{ if(e.key==='Enter') document.getElementById('send').click(); });
+const talk=document.getElementById('talk');
+talk.onmousedown=async()=>{ stopSpeaking();                      // barge-in: pressing the button stops the bot at once
+  try{ const s=await navigator.mediaDevices.getUserMedia({audio:true}); rec=new MediaRecorder(s); chunks=[];
+       rec.ondataavailable=e=>chunks.push(e.data); rec.start(); }catch(e){ add('bot','Microphone blocked: use text mode, or allow the mic for localhost.'); } };
+talk.onmouseup=()=>{ if(!rec) return; rec.onstop=async()=>{ const b=new Blob(chunks,{type:'audio/webm'});
+  const b64=await new Promise(res=>{const fr=new FileReader(); fr.onload=()=>res(fr.result.split(',')[1]); fr.readAsDataURL(b);});
+  send({audio:b64}); rec.stream.getTracks().forEach(t=>t.stop()); rec=null; }; rec.stop(); };
+fetch('/api/start').then(r=>r.json()).then(j=>{ document.getElementById('svc').textContent='service: '+j.service+' · press Send or hold to speak'; add('bot', j.reply); speak(j.reply); });
+</script></body></html>

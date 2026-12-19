@@ -1,0 +1,16 @@
+{
+  "client": "Periyar Coaching Centre, Aluva (made-up client for this exercise)",
+  "form": "Google Form: 'Book a free demo class'",
+  "fields": [
+    {"question": "Student name", "example": "Meenakshi R"},
+    {"question": "Parent's mobile number", "example": "094470 00123"},
+    {"question": "Class (8, 9, 10, Plus One, Plus Two)", "example": "Plus One"},
+    {"question": "Subjects", "example": "Physics, Maths"},
+    {"question": "Preferred demo slot", "example": "Saturday 4 PM"},
+    {"question": "Language for the counsellor call", "example": "മലയാളം"},
+    {"question": "How did you hear about us?", "example": "Instagram"},
+    {"question": "I agree to be contacted on WhatsApp", "example": "Yes"},
+    {"question": "Timestamp (added by Google Forms)", "example": "08/12/2026 21:14:05"}
+  ],
+  "crm_notes": "HubSpot free. Contacts are parents (the person who pays). Deals pipeline: Demo booked -> Demo attended -> Enrolled / Lost."
+}

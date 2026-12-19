@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- F2.02 build: weather widget. Open index.html in the browser (or use VS Code "Live Server"). -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather widget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="widget">
+    <h1>Weather now</h1>
+    <form id="search">
+      <label for="city">City in India</label>
+      <div class="row">
+        <input id="city" name="city" placeholder="e.g. Kochi" required>
+        <button type="submit">Check</button>
+      </div>
+    </form>
+    <p id="status" class="status"></p>
+    <section id="result" class="result" hidden>
+      <h2 id="place"></h2>
+      <p class="temp"><span id="temp"></span>°C</p>
+      <p>Humidity <span id="humidity"></span>% · Wind <span id="wind"></span> km/h</p>
+    </section>
+    <p class="credit">Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

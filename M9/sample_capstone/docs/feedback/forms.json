@@ -1,0 +1,7 @@
+{
+ "_note": "Course-made stakeholder feedback forms for the three sample versions (M9.15). Each question 0-4.",
+ "questions": ["They understood our problem", "They kept us informed", "They delivered what we signed", "Our staff can use it", "We would work with them again"],
+ "excellent": {"scores": [4, 4, 4, 3, 3], "comment": "Clear and honest. The Malayalam gap matters to our parents; please fix it first."},
+ "average":   {"scores": [2, 3, 2, 2, 2], "comment": "The demo was nice but we never agreed what success was. Follow-ups went out without our counsellors seeing them."},
+ "weak":      {"scores": [1, 1, 1, 1, 1], "comment": "It repeats our old fees and the placement line we asked to remove."}
+}

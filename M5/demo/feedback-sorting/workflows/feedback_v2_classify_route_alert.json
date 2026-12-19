@@ -1,0 +1,571 @@
+{
+  "name": "M5 Demo v2+v3 · Classify, route, alert",
+  "nodes": [
+    {
+      "id": "00000009-0005-4000-8000-000000000000",
+      "position": [
+        0,
+        0
+      ],
+      "name": "New form response",
+      "type": "n8n-nodes-base.googleSheetsTrigger",
+      "typeVersion": 1,
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PASTE_YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Form responses 1"
+        },
+        "event": "rowAdded",
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsTriggerOAuth2Api": {
+          "id": "REPLACE_ME",
+          "name": "Google Sheets Trigger account"
+        }
+      }
+    },
+    {
+      "id": "0000000a-0005-4000-8000-000000000000",
+      "position": [
+        220,
+        0
+      ],
+      "name": "Normalise feedback",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "// n8n Code node · \"Normalise feedback\" · Mode: Run Once for All Items\n// Turns Google Form column names into short, clean field names.\nconst out = [];\nfor (const item of $input.all()) {\n  const r = item.json;\n  out.push({\n    json: {\n      received_at: r[\"Timestamp\"] ?? r.timestamp,\n      name: String(r[\"Name\"] ?? r.name ?? \"\").trim(),\n      email: String(r[\"Email\"] ?? r.email ?? \"\")\n        .trim().toLowerCase(),\n      order_id: String(r[\"Order ID\"] ?? r.order_id ?? \"\").trim(),\n      rating: Number(r[\"Rating\"] ?? r.rating),\n      message: String(r[\"Your feedback\"] ?? r.message ?? \"\")\n        .trim(),\n    },\n  });\n}\nreturn out;\n"
+      }
+    },
+    {
+      "id": "0000000b-0005-4000-8000-000000000000",
+      "position": [
+        440,
+        0
+      ],
+      "name": "Classify feedback (LLM)",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.5,
+      "onError": "continueRegularOutput",
+      "retryOnFail": true,
+      "maxTries": 2,
+      "parameters": {
+        "promptType": "define",
+        "text": "=Classify this customer feedback for Nila Kart, an online grocery in Kochi.\nFeedback (may be English, Malayalam or Manglish): \"\"\"{{ $json.message }}\"\"\"\nRating: {{ $json.rating }} / 5\n\nReply with JSON only, no other text:\n{\"sentiment\": \"positive\" | \"neutral\" | \"negative\",\n \"topic\": \"delivery\" | \"product\" | \"staff\" | \"price\" | \"other\",\n \"summary\": \"<= 8 words in English\",\n \"urgent\": true | false}\nurgent = true only for money lost, wrong or unsafe items, or rude behaviour."
+      }
+    },
+    {
+      "id": "0000000c-0005-4000-8000-000000000000",
+      "position": [
+        440,
+        220
+      ],
+      "name": "Claude Haiku",
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "claude-haiku-5-5"
+        },
+        "options": {
+          "maxTokensToSample": 300,
+          "temperature": 0
+        }
+      },
+      "credentials": {
+        "anthropicApi": {
+          "id": "REPLACE_ME",
+          "name": "Anthropic (course key)"
+        }
+      }
+    },
+    {
+      "id": "0000000d-0005-4000-8000-000000000000",
+      "position": [
+        660,
+        0
+      ],
+      "name": "Check LLM output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "// n8n Code node · \"Check LLM output\" · Mode: Run Once for All Items\n// Never trust the LLM blindly: parse, check every field, fall back if anything is wrong.\nconst SENTIMENTS = [\"positive\", \"neutral\", \"negative\"];\nconst TOPICS = [\"delivery\", \"product\", \"staff\", \"price\", \"other\"];\nconst originals = $(\"Normalise feedback\").all();   // same order as the LLM's items\n\nfunction parse(raw) {\n  if (typeof raw !== \"string\" || raw.trim() === \"\") return { error: \"no reply (timeout or LLM error)\" };\n  const cleaned = raw.trim().replace(/^```(?:json)?\\s*/i, \"\").replace(/\\s*```$/, \"\");\n  try { return { data: JSON.parse(cleaned) }; }\n  catch (e) { return { error: \"not JSON\" }; }\n}\n\nreturn $input.all().map((item, i) => {\n  const base = originals[i].json;\n  const { data, error } = parse(item.json.text);\n  let problem = error;\n  if (!problem && !SENTIMENTS.includes(data.sentiment)) problem = `bad sentiment: ${data.sentiment}`;\n  if (!problem && !TOPICS.includes(data.topic)) problem = `bad topic: ${data.topic}`;\n  if (problem) {\n    // Fallback: keep the feedback, send it to a person, never drop it.\n    return { json: { ...base, sentiment: \"unknown\", topic: \"other\", summary: \"\",\n      urgent: base.rating <= 2, needs_review: true, check: problem } };\n  }\n  return { json: { ...base, sentiment: data.sentiment, topic: data.topic,\n    summary: String(data.summary || \"\").slice(0, 120), urgent: data.urgent === true,\n    needs_review: false, check: \"ok\" } };\n});\n"
+      }
+    },
+    {
+      "id": "0000000e-0005-4000-8000-000000000000",
+      "position": [
+        880,
+        0
+      ],
+      "name": "Route by topic",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "00000004-0005-4000-8000-000000000000",
+                    "leftValue": "={{ $json.topic }}",
+                    "rightValue": "delivery",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "delivery"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "00000005-0005-4000-8000-000000000000",
+                    "leftValue": "={{ $json.topic }}",
+                    "rightValue": "product",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "product"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "00000006-0005-4000-8000-000000000000",
+                    "leftValue": "={{ $json.topic }}",
+                    "rightValue": "staff",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "staff"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "00000007-0005-4000-8000-000000000000",
+                    "leftValue": "={{ $json.topic }}",
+                    "rightValue": "price",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "price"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra",
+          "renameFallbackOutput": "other"
+        }
+      }
+    },
+    {
+      "id": "0000000f-0005-4000-8000-000000000000",
+      "position": [
+        1100,
+        -320
+      ],
+      "name": "Delivery team",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PASTE_YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Delivery"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "REPLACE_ME",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "id": "00000010-0005-4000-8000-000000000000",
+      "position": [
+        1100,
+        -160
+      ],
+      "name": "Product team",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PASTE_YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Product"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "REPLACE_ME",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "id": "00000011-0005-4000-8000-000000000000",
+      "position": [
+        1100,
+        0
+      ],
+      "name": "Staff & service",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PASTE_YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Staff"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "REPLACE_ME",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "id": "00000012-0005-4000-8000-000000000000",
+      "position": [
+        1100,
+        160
+      ],
+      "name": "Pricing",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PASTE_YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Price"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "REPLACE_ME",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "id": "00000013-0005-4000-8000-000000000000",
+      "position": [
+        1100,
+        320
+      ],
+      "name": "Other / review",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "PASTE_YOUR_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Review"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "REPLACE_ME",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "id": "00000014-0005-4000-8000-000000000000",
+      "position": [
+        880,
+        420
+      ],
+      "name": "Negative or unchecked?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "00000008-0005-4000-8000-000000000000",
+              "leftValue": "={{ $json.sentiment === 'negative' || ($json.needs_review && $json.urgent) }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "00000015-0005-4000-8000-000000000000",
+      "position": [
+        1100,
+        520
+      ],
+      "name": "Alert team on Telegram",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "parameters": {
+        "chatId": "={{ $vars.TEAM_CHAT_ID || 'PASTE_GROUP_CHAT_ID' }}",
+        "text": "=⚠️ {{ $json.sentiment }} feedback · {{ $json.topic }}\nOrder {{ $json.order_id }} · rating {{ $json.rating }}/5\n{{ $json.summary || $json.message }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "credentials": {
+        "telegramApi": {
+          "id": "REPLACE_ME",
+          "name": "Telegram bot"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "New form response": {
+      "main": [
+        [
+          {
+            "node": "Normalise feedback",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalise feedback": {
+      "main": [
+        [
+          {
+            "node": "Classify feedback (LLM)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude Haiku": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Classify feedback (LLM)",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Classify feedback (LLM)": {
+      "main": [
+        [
+          {
+            "node": "Check LLM output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check LLM output": {
+      "main": [
+        [
+          {
+            "node": "Route by topic",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Negative or unchecked?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route by topic": {
+      "main": [
+        [
+          {
+            "node": "Delivery team",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Product team",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Staff & service",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Pricing",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Other / review",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Negative or unchecked?": {
+      "main": [
+        [
+          {
+            "node": "Alert team on Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata",
+    "saveManualExecutions": true
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": [
+    {
+      "name": "M5"
+    }
+  ]
+}

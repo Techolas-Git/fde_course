@@ -1,0 +1,20 @@
+# The capstone's CI (M8.11): tests + the eval gate on every pull request. A red check blocks the merge
+# (Settings > Branches > require status checks). Keys come from GitHub secrets, never from the repo.
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  test-and-gate:
+    runs-on: ubuntu-latest
+    env:
+      CASE: retail            # your partner's case slug
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r capstone_starter/requirements.txt
+      - run: python -m pytest -q capstone_starter/tests
+      - run: python capstone_starter/evals/run_evals.py

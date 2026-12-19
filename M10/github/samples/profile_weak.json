@@ -1,0 +1,7 @@
+{"_note": "Course-made snapshot of a learner's GitHub before cleanup.",
+ "profile_readme": "",
+ "pinned": [
+  {"name": "test-repo", "description": "", "files": ["main.py"], "readme": ""},
+  {"name": "travel-guide", "description": "RAG app", "files": ["app.py", ".env", "requirements.txt"],
+   "readme": "# Travel guide\nA RAG app I built for a client.\n\nRun: python app.py"}
+ ]}

@@ -1,0 +1,11 @@
+MATTUPETTY TILES
+Invoice #MT 3310    Dated 10/01/2027
+Payment due by 24/02/2027
+To: Pachakili Supplies
+
+- Vitrified tile 2x2 (box): 9 x Rs 940 = Rs 8,460
+- Tile adhesive 20 kg: 31 x Rs 520 = Rs 16,120
+
+Sub-total Rs 24,580
+CGST 9% Rs 2,212  SGST 9% Rs 2,212
+Grand total Rs 29,004

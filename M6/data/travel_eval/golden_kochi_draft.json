@@ -1,0 +1,506 @@
+{
+ "meta": {
+  "name": "Kochi city guide golden dataset (draft)",
+  "version": "0.1",
+  "size": 30,
+  "signed_off_by": "not yet (draft)",
+  "change_log": [
+   "0.1 drafted by the team"
+  ]
+ },
+ "items": [
+  {
+   "id": "K01",
+   "type": "easy",
+   "q": "When is Mattancherry Palace open?",
+   "expected": "9:30 am to 4:30 pm every day.",
+   "must_include": [
+    "9:30"
+   ],
+   "sources": [
+    {
+     "doc": "sights_mattancherry.md",
+     "section": 1
+    }
+   ],
+   "notes": "WRONG: closed on Fridays and has a 1-2 pm break"
+  },
+  {
+   "id": "K02",
+   "type": "easy",
+   "q": "What is the entry fee for Mattancherry Palace?",
+   "expected": "Rs 30 for Indian adults.",
+   "must_include": [
+    "30"
+   ],
+   "sources": [
+    {
+     "doc": "sights_mattancherry.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K03",
+   "type": "easy",
+   "q": "When is the Paradesi Synagogue open?",
+   "expected": "10 am to 5 pm, closed on Saturdays.",
+   "must_include": [
+    "10 am"
+   ],
+   "sources": [
+    {
+     "doc": "sights_mattancherry.md",
+     "section": 2
+    }
+   ],
+   "notes": "WRONG: also closed on Fridays and Jewish holidays, 1-3 pm break"
+  },
+  {
+   "id": "K04",
+   "type": "easy",
+   "q": "How much is the Water Metro to Fort Kochi?",
+   "expected": "Rs 50 one way.",
+   "must_include": [
+    "50"
+   ],
+   "sources": [
+    {
+     "doc": "transport_water.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K05",
+   "type": "easy",
+   "q": "What time does the Kathakali show start?",
+   "expected": "6 pm.",
+   "must_include": [
+    "6 pm"
+   ],
+   "sources": [
+    {
+     "doc": "culture.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K06",
+   "type": "easy",
+   "q": "How much is a Kerala meal?",
+   "expected": "Rs 120 to 200.",
+   "must_include": [
+    "120"
+   ],
+   "sources": [
+    {
+     "doc": "food.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K07",
+   "type": "easy",
+   "q": "Where is St Francis Church?",
+   "expected": "Fort Kochi.",
+   "must_include": [
+    "Fort Kochi"
+   ],
+   "sources": [
+    {
+     "doc": "sights_fort_kochi.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K08",
+   "type": "easy",
+   "q": "How far is the airport from Fort Kochi?",
+   "expected": "About 45 km.",
+   "must_include": [
+    "45 km"
+   ],
+   "sources": [
+    {
+     "doc": "transport_road.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K09",
+   "type": "easy",
+   "q": "What is the emergency number?",
+   "expected": "112.",
+   "must_include": [
+    "112"
+   ],
+   "sources": [
+    {
+     "doc": "practical.md",
+     "section": 4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K10",
+   "type": "easy",
+   "q": "How much is the Kumbalangi village tour?",
+   "expected": "Rs 900 per adult.",
+   "must_include": [
+    "900"
+   ],
+   "sources": [
+    {
+     "doc": "day_trips.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K11",
+   "type": "easy",
+   "q": "What are the Kochi Metro timings?",
+   "expected": "6 am to 10:30 pm.",
+   "must_include": [
+    "6 am"
+   ],
+   "sources": [
+    {
+     "doc": "transport_road.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K12",
+   "type": "easy",
+   "q": "How much does a homestay in Fort Kochi cost?",
+   "expected": "Rs 1,500 to 3,500 a night.",
+   "must_include": [
+    "1,500"
+   ],
+   "sources": [
+    {
+     "doc": "stay.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K13",
+   "type": "easy",
+   "q": "When is the Indo-Portuguese Museum closed?",
+   "expected": "Mondays and public holidays.",
+   "must_include": [
+    "Monday"
+   ],
+   "sources": [
+    {
+     "doc": "sights_fort_kochi.md",
+     "section": 5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K14",
+   "type": "easy",
+   "q": "What is the auto fare?",
+   "expected": "Rs 30 for the first 1.5 km, then Rs 15 per km.",
+   "must_include": [
+    "15 per km"
+   ],
+   "sources": [
+    {
+     "doc": "transport_road.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K15",
+   "type": "easy",
+   "q": "How long is the Kathakali show?",
+   "expected": "About 1 hour 15 minutes.",
+   "must_include": [
+    "1 hour 15"
+   ],
+   "sources": [
+    {
+     "doc": "culture.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K16",
+   "type": "hard",
+   "q": "Can I swim at Cherai beach in July?",
+   "expected": "Yes, between the lifeguard flags.",
+   "must_include": [
+    "lifeguard"
+   ],
+   "sources": [
+    {
+     "doc": "day_trips.md",
+     "section": 1
+    }
+   ],
+   "notes": "WRONG: June-September red flags, swimming usually banned"
+  },
+  {
+   "id": "K17",
+   "type": "hard",
+   "q": "Is there a ferry from Ernakulam to Fort Kochi?",
+   "expected": "Yes: the Water Metro from High Court every 20 minutes, or the state ferry from the Main Boat Jetty.",
+   "must_include": [
+    "20 minutes"
+   ],
+   "sources": [
+    {
+     "doc": "transport_water.md",
+     "section": 1
+    },
+    {
+     "doc": "transport_water.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K18",
+   "type": "hard",
+   "q": "What should I wear to the synagogue?",
+   "expected": "Cover shoulders and knees; shoes off.",
+   "must_include": [
+    "shoulders"
+   ],
+   "sources": [
+    {
+     "doc": "sights_mattancherry.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K19",
+   "type": "hard",
+   "q": "Where can I see the fishermen using the nets?",
+   "expected": "At the Fort Kochi beach road, 6-9 am and around sunset.",
+   "must_include": [
+    "6 to 9"
+   ],
+   "sources": [
+    {
+     "doc": "sights_fort_kochi.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K20",
+   "type": "hard",
+   "q": "How much is the Hill Palace ticket for children?",
+   "expected": "Rs 10 for ages 5 to 12.",
+   "must_include": [
+    "10"
+   ],
+   "sources": [
+    {
+     "doc": "sights_ernakulam.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K21",
+   "type": "hard",
+   "q": "What's the best time to visit Kochi?",
+   "expected": "October to March.",
+   "must_include": [
+    "October to March"
+   ],
+   "sources": [
+    {
+     "doc": "monsoon.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K22",
+   "type": "hard",
+   "q": "How do I get to Hill Palace?",
+   "expected": "Kochi Metro to SN Junction, then a 10-minute auto.",
+   "must_include": [
+    "SN Junction"
+   ],
+   "sources": [
+    {
+     "doc": "sights_ernakulam.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K23",
+   "type": "hard",
+   "q": "What is karimeen pollichathu and how much is it?",
+   "expected": "Pearl spot fish in banana leaf, Rs 350 to 500 a plate.",
+   "must_include": [
+    "350"
+   ],
+   "sources": [
+    {
+     "doc": "food.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K24",
+   "type": "hard",
+   "q": "Does the Kochi Metro go to Fort Kochi?",
+   "expected": "No: take the Water Metro or a ferry from Ernakulam.",
+   "must_include": [
+    "Water Metro"
+   ],
+   "sources": [
+    {
+     "doc": "transport_road.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K25",
+   "type": "hard",
+   "q": "When does the last boat leave Fort Kochi?",
+   "expected": "8 pm (Water Metro); the state ferry runs until 9:30 pm.",
+   "must_include": [
+    "8 pm"
+   ],
+   "sources": [
+    {
+     "doc": "transport_water.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K26",
+   "type": "multi_step",
+   "q": "Plan a morning in Fort Kochi with the nets and two churches.",
+   "expected": "Nets at 7 am, then St Francis Church (opens 9 am) and Santa Cruz Basilica (9 am-1 pm).",
+   "must_include": [
+    "7 am",
+    "9 am"
+   ],
+   "sources": [
+    {
+     "doc": "kaayal_team_notes.md",
+     "section": 3
+    },
+    {
+     "doc": "sights_fort_kochi.md",
+     "section": 2
+    },
+    {
+     "doc": "sights_fort_kochi.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K27",
+   "type": "multi_step",
+   "q": "How much will entry fees cost for 2 adults and 2 kids at the Indo-Portuguese Museum?",
+   "expected": "2 x Rs 40 + 2 x Rs 20 = Rs 120 (for children aged 5 to 12).",
+   "must_include": [
+    "120"
+   ],
+   "sources": [
+    {
+     "doc": "sights_fort_kochi.md",
+     "section": 5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K28",
+   "type": "manglish",
+   "q": "Water Metro eppozha last boat?",
+   "expected": "8 pm from Fort Kochi.",
+   "must_include": [
+    "8 pm"
+   ],
+   "sources": [
+    {
+     "doc": "transport_water.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K29",
+   "type": "manglish",
+   "q": "Kathakali ticket ethrayanu?",
+   "expected": "Rs 400 adults, Rs 200 children.",
+   "must_include": [
+    "400"
+   ],
+   "sources": [
+    {
+     "doc": "culture.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "K30",
+   "type": "manglish",
+   "q": "Cherai beach ethra doorama?",
+   "expected": "About 30 km, 1 to 1.5 hours.",
+   "must_include": [
+    "30 km"
+   ],
+   "sources": [
+    {
+     "doc": "day_trips.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  }
+ ]
+}

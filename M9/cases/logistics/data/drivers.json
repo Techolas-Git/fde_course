@@ -1,0 +1,77 @@
+[
+ {
+  "driver_id": "DRV-01",
+  "name": "Prasad Krishnan",
+  "hub": "Angamaly"
+ },
+ {
+  "driver_id": "DRV-02",
+  "name": "Ajmal George",
+  "hub": "Thrissur"
+ },
+ {
+  "driver_id": "DRV-03",
+  "name": "Prasad Menon",
+  "hub": "Kottayam"
+ },
+ {
+  "driver_id": "DRV-04",
+  "name": "Rizwan Kumar",
+  "hub": "Kozhikode"
+ },
+ {
+  "driver_id": "DRV-05",
+  "name": "Ajmal Menon",
+  "hub": "Aluva"
+ },
+ {
+  "driver_id": "DRV-06",
+  "name": "Mariya Pillai",
+  "hub": "Angamaly"
+ },
+ {
+  "driver_id": "DRV-07",
+  "name": "Aswathy Nair",
+  "hub": "Thrissur"
+ },
+ {
+  "driver_id": "DRV-08",
+  "name": "Joseph Varghese",
+  "hub": "Kottayam"
+ },
+ {
+  "driver_id": "DRV-09",
+  "name": "Sunil Kumar",
+  "hub": "Kozhikode"
+ },
+ {
+  "driver_id": "DRV-10",
+  "name": "Annie Kumar",
+  "hub": "Aluva"
+ },
+ {
+  "driver_id": "DRV-11",
+  "name": "Joseph Varghese",
+  "hub": "Angamaly"
+ },
+ {
+  "driver_id": "DRV-12",
+  "name": "Shilpa Haneef",
+  "hub": "Thrissur"
+ },
+ {
+  "driver_id": "DRV-13",
+  "name": "Asha Thomas",
+  "hub": "Kottayam"
+ },
+ {
+  "driver_id": "DRV-14",
+  "name": "Prasad Chacko",
+  "hub": "Kozhikode"
+ },
+ {
+  "driver_id": "DRV-15",
+  "name": "Reshma Pillai",
+  "hub": "Aluva"
+ }
+]

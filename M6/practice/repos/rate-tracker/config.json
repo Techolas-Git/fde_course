@@ -1,0 +1,6 @@
+{
+  "base": "USD",
+  "target": "INR",
+  "limit": 84.4,
+  "history_file": "data/rate_history.json"
+}

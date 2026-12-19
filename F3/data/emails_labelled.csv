@@ -1,0 +1,21 @@
+email_id,subject,actual_spam,predicted_spam
+E01,You WON ₹10000 FREE,1,1
+E02,Team lunch on Friday,0,0
+E03,Assignment 3 feedback,0,0
+E04,Claim your FREE gift card,1,0
+E05,Kochi metro pass renewal,0,0
+E06,FREE webinar: AI careers,0,1
+E07,Electricity bill for October,0,0
+E08,URGENT: verify your KYC now,1,1
+E09,Notes from Monday class,0,0
+E10,Your Swiggy order,0,0
+E11,Lottery winner - claim prize,1,1
+E12,Interview slot confirmed,0,0
+E13,Mom: call when free,0,0
+E14,GitHub PR review requested,0,0
+E15,Cheap loans - instant approval,1,1
+E16,Library book due,0,0
+E17,Limited offer on laptops,0,1
+E18,Batch photo from Onam,0,0
+E19,Earn ₹5000 daily from home,1,0
+E20,Project demo schedule,0,0

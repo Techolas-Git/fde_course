@@ -1,0 +1,162 @@
+{
+ "leave_policy_v3.2.md": {
+  "title": "Leave Policy",
+  "version": "3.2",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "policy",
+  "access": [
+   "all"
+  ],
+  "department": null,
+  "location": null,
+  "language": "en"
+ },
+ "leave_policy_v3.1.md": {
+  "title": "Leave Policy",
+  "version": "3.1",
+  "effective": "2025-04-01",
+  "status": "superseded",
+  "type": "policy",
+  "access": [
+   "all"
+  ],
+  "department": null,
+  "location": null,
+  "language": "en"
+ },
+ "travel_policy_v3.2.md": {
+  "title": "Travel and Reimbursement Policy",
+  "version": "3.2",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "policy",
+  "access": [
+   "all"
+  ],
+  "department": null,
+  "location": null,
+  "language": "en"
+ },
+ "wfh_conduct_v3.2.md": {
+  "title": "Work from Home and Conduct",
+  "version": "3.2",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "policy",
+  "access": [
+   "all"
+  ],
+  "department": null,
+  "location": null,
+  "language": "en"
+ },
+ "payroll_tax_faq.md": {
+  "title": "Payroll and Tax FAQ",
+  "version": "2026",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "faq",
+  "access": [
+   "all"
+  ],
+  "department": null,
+  "location": null,
+  "language": "en"
+ },
+ "salary_bands_2026.md": {
+  "title": "Salary Bands and Increments",
+  "version": "2026",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "policy",
+  "access": [
+   "manager",
+   "hr"
+  ],
+  "department": null,
+  "location": null,
+  "language": "en"
+ },
+ "performance_review_guide.md": {
+  "title": "Performance Review Guide for Managers",
+  "version": "2026",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "manager",
+   "hr"
+  ],
+  "department": null,
+  "location": null,
+  "language": "en"
+ },
+ "disciplinary_investigations.md": {
+  "title": "Disciplinary and Investigation Procedure",
+  "version": "2026",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "procedure",
+  "access": [
+   "hr"
+  ],
+  "department": null,
+  "location": null,
+  "language": "en"
+ },
+ "engineering_oncall_allowance.md": {
+  "title": "Engineering On-call Allowance",
+  "version": "2026",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "policy",
+  "access": [
+   "dept:Engineering",
+   "hr"
+  ],
+  "department": "Engineering",
+  "location": null,
+  "language": "en"
+ },
+ "sales_incentive_plan.md": {
+  "title": "Sales Incentive Plan",
+  "version": "2026",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "policy",
+  "access": [
+   "dept:Sales",
+   "hr"
+  ],
+  "department": "Sales",
+  "location": null,
+  "language": "en"
+ },
+ "kochi_office_guide.md": {
+  "title": "Kochi Office Guide",
+  "version": "2026",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "department": null,
+  "location": "Kochi",
+  "language": "en"
+ },
+ "tvm_office_guide.md": {
+  "title": "Thiruvananthapuram Office Guide",
+  "version": "2026",
+  "effective": "2026-04-01",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "department": null,
+  "location": "Thiruvananthapuram",
+  "language": "en"
+ }
+}

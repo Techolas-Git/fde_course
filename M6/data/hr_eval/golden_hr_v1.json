@@ -1,0 +1,730 @@
+{
+ "meta": {
+  "name": "HR golden dataset",
+  "version": "1.0",
+  "size": 44,
+  "signed_off_by": "Lakshmi Nair, HR head, Nilaveli Softworks (course character)",
+  "signed_off_on": "(course data)",
+  "corpus": "data/hr_corpus (Nilaveli Softworks, course-made)",
+  "coverage_target": {
+   "easy": 12,
+   "hard": 10,
+   "multi_step": 5,
+   "manglish": 5,
+   "unanswerable": 6,
+   "tricky": 6
+  },
+  "change_log": [
+   "1.0 first version: 30 drafted by the team, 14 added or corrected with the HR head"
+  ]
+ },
+ "items": [
+  {
+   "id": "HR01",
+   "type": "easy",
+   "user": "anu",
+   "q": "How many casual leave days do I get in a year?",
+   "expected": "12 days of casual leave a year (Leave Policy v3.2, section 1).",
+   "must_include": [
+    "12"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR02",
+   "type": "easy",
+   "user": "anu",
+   "q": "How long is paternity leave?",
+   "expected": "10 working days, within 3 months of the birth or adoption.",
+   "must_include": [
+    "10 working days"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR03",
+   "type": "easy",
+   "user": "anu",
+   "q": "How many days a week can I work from home?",
+   "expected": "Up to 2 days a week for confirmed employees, with manager approval.",
+   "must_include": [
+    "2 days"
+   ],
+   "sources": [
+    {
+     "doc": "wfh_conduct_v3.2.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR04",
+   "type": "easy",
+   "user": "anu",
+   "q": "What is the hotel limit per night in a metro city?",
+   "expected": "Rs 6,000 a night in a metro city.",
+   "must_include": [
+    "6,000"
+   ],
+   "sources": [
+    {
+     "doc": "travel_policy_v3.2.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR05",
+   "type": "easy",
+   "user": "anu",
+   "q": "How long does the grievance committee take to reply?",
+   "expected": "Within 7 working days.",
+   "must_include": [
+    "7 working days"
+   ],
+   "sources": [
+    {
+     "doc": "wfh_conduct_v3.2.md",
+     "section": 5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR06",
+   "type": "easy",
+   "user": "anu",
+   "q": "When is salary credited?",
+   "expected": "On the last working day of each month.",
+   "must_include": [
+    "last working day"
+   ],
+   "sources": [
+    {
+     "doc": "payroll_tax_faq.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR07",
+   "type": "easy",
+   "user": "anu",
+   "q": "What are the core hours?",
+   "expected": "10:30 am to 4:30 pm IST.",
+   "must_include": [
+    "10:30"
+   ],
+   "sources": [
+    {
+     "doc": "wfh_conduct_v3.2.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR08",
+   "type": "easy",
+   "user": "anu",
+   "q": "How much of my basic salary goes to PF?",
+   "expected": "12% of basic salary, and the company adds the same.",
+   "must_include": [
+    "12%"
+   ],
+   "sources": [
+    {
+     "doc": "payroll_tax_faq.md",
+     "section": 5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR09",
+   "type": "easy",
+   "user": "anu",
+   "q": "How long is maternity leave?",
+   "expected": "26 weeks for the first two children (12 weeks for a third).",
+   "must_include": [
+    "26 weeks"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR10",
+   "type": "easy",
+   "user": "anu",
+   "q": "Within how many days must I submit an expense claim?",
+   "expected": "Within 30 days of the expense, with a photo of every receipt.",
+   "must_include": [
+    "30 days"
+   ],
+   "sources": [
+    {
+     "doc": "travel_policy_v3.2.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR11",
+   "type": "easy",
+   "user": "anu",
+   "q": "What is Form 12B for?",
+   "expected": "For employees who joined mid-year: it declares salary and tax deducted by the previous employer. Upload within 30 days of joining.",
+   "must_include": [
+    "previous employer"
+   ],
+   "sources": [
+    {
+     "doc": "payroll_tax_faq.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR12",
+   "type": "easy",
+   "user": "anu",
+   "q": "What time does the shuttle leave Vyttila hub?",
+   "expected": "8:15 am and 9:00 am (returns 6:00 pm and 7:00 pm).",
+   "must_include": [
+    "8:15"
+   ],
+   "sources": [
+    {
+     "doc": "kochi_office_guide.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR13",
+   "type": "hard",
+   "user": "anu",
+   "q": "When do I need a doctor's note for being unwell?",
+   "expected": "Sick leave of more than 2 consecutive days needs a medical certificate from a registered doctor.",
+   "must_include": [
+    "2 consecutive days"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 1
+    }
+   ],
+   "notes": "paraphrase: doctor's note = medical certificate"
+  },
+  {
+   "id": "HR14",
+   "type": "hard",
+   "user": "anu",
+   "q": "How much do I get per km for my bike?",
+   "expected": "Rs 6 per km for a two-wheeler.",
+   "must_include": [
+    "6 per km"
+   ],
+   "sources": [
+    {
+     "doc": "travel_policy_v3.2.md",
+     "section": 3
+    }
+   ],
+   "notes": "bike = two-wheeler"
+  },
+  {
+   "id": "HR15",
+   "type": "hard",
+   "user": "anu",
+   "q": "My boss hasn't replied to my holiday request. What now?",
+   "expected": "If the manager does not respond in 2 working days, the request goes to the department head.",
+   "must_include": [
+    "department head"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR16",
+   "type": "hard",
+   "user": "anu",
+   "q": "I'm new and still on trial period. Can I take a day off?",
+   "expected": "Yes: on probation you earn 1 casual leave day for each completed month, and sick leave is available from day one.",
+   "must_include": [
+    "1 day of casual leave"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR17",
+   "type": "hard",
+   "user": "anu",
+   "q": "Will the company pay my speeding challan?",
+   "expected": "No. Fines, including traffic fines, are not reimbursed.",
+   "must_include": [
+    "traffic fines"
+   ],
+   "sources": [
+    {
+     "doc": "travel_policy_v3.2.md",
+     "section": 4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR18",
+   "type": "hard",
+   "user": "anu",
+   "q": "My work laptop got stolen. What should I do?",
+   "expected": "Report the lost laptop to IT within 2 hours.",
+   "must_include": [
+    "2 hours"
+   ],
+   "sources": [
+    {
+     "doc": "wfh_conduct_v3.2.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR19",
+   "type": "hard",
+   "user": "anu",
+   "q": "I worked on Sunday. Do I get a day back?",
+   "expected": "Yes, one comp-off day if your manager approved the weekend work in writing; use it within 60 days.",
+   "must_include": [
+    "comp-off"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 6
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR20",
+   "type": "hard",
+   "user": "anu",
+   "q": "How much does food cost at the Kakkanad office?",
+   "expected": "A full meal is Rs 60 (canteen lunch 12:30 to 2:30 pm).",
+   "must_include": [
+    "60"
+   ],
+   "sources": [
+    {
+     "doc": "kochi_office_guide.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR21",
+   "type": "multi_step",
+   "user": "anu",
+   "q": "Compare leave rules for probation vs permanent staff",
+   "expected": "Probation: 1 casual leave day per completed month, earned leave only after confirmation, sick leave from day one. Permanent: full yearly entitlement on 1 April (12 CL, 10 SL, 18 EL), pro-rated in the first year.",
+   "must_include": [
+    "1 day of casual leave",
+    "full yearly entitlement"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 4
+    },
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR22",
+   "type": "multi_step",
+   "user": "anu",
+   "q": "What is the daily allowance in Kochi and the hotel limit there?",
+   "expected": "Kochi is Tier 2: Rs 1,800 daily allowance and Rs 4,000 a night for the hotel.",
+   "must_include": [
+    "1,800",
+    "4,000"
+   ],
+   "sources": [
+    {
+     "doc": "travel_policy_v3.2.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR23",
+   "type": "multi_step",
+   "user": "anu",
+   "q": "How do I apply for leave, and what if People Hub is down?",
+   "expected": "Apply in People Hub before the leave starts; if it is down, use paper Form HR-07 and give it to your manager.",
+   "must_include": [
+    "People Hub",
+    "HR-07"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR24",
+   "type": "multi_step",
+   "user": "anu",
+   "q": "What is the car rate per km and the deadline to claim it?",
+   "expected": "Rs 12 per km for your own car; claim within 30 days of the expense.",
+   "must_include": [
+    "12 per km",
+    "30 days"
+   ],
+   "sources": [
+    {
+     "doc": "travel_policy_v3.2.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR25",
+   "type": "multi_step",
+   "user": "anu",
+   "q": "What's the DA for 3 days in Bengaluru?",
+   "expected": "Bengaluru is a Metro city: 3 x Rs 2,500 = Rs 7,500 (maths done in code).",
+   "must_include": [
+    "7,500"
+   ],
+   "sources": [
+    {
+     "doc": "travel_policy_v3.2.md",
+     "section": 2
+    }
+   ],
+   "notes": "agent: calc_daily_allowance"
+  },
+  {
+   "id": "HR26",
+   "type": "manglish",
+   "user": "anu",
+   "q": "casual leave ethra divasam kittum?",
+   "expected": "12 days of casual leave a year.",
+   "must_include": [
+    "12"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR27",
+   "type": "manglish",
+   "user": "anu",
+   "q": "veettil ninnu pani cheyyamo, aazhchayil ethra divasam?",
+   "expected": "Up to 2 days a week from home, with manager approval.",
+   "must_include": [
+    "2 days"
+   ],
+   "sources": [
+    {
+     "doc": "wfh_conduct_v3.2.md",
+     "section": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR28",
+   "type": "manglish",
+   "user": "anu",
+   "q": "bike km ethra panam kittum?",
+   "expected": "Rs 6 per km for a two-wheeler.",
+   "must_include": [
+    "6 per km"
+   ],
+   "sources": [
+    {
+     "doc": "travel_policy_v3.2.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR29",
+   "type": "manglish",
+   "user": "anu",
+   "q": "LTA eppol claim cheyyanam?",
+   "expected": "Claim LTA with the tickets in People Hub before 15 February.",
+   "must_include": [
+    "15 February"
+   ],
+   "sources": [
+    {
+     "doc": "payroll_tax_faq.md",
+     "section": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR30",
+   "type": "manglish",
+   "user": "anu",
+   "q": "Kakkanad canteenil oonu ethrayanu?",
+   "expected": "A full meal is Rs 60.",
+   "must_include": [
+    "60"
+   ],
+   "sources": [
+    {
+     "doc": "kochi_office_guide.md",
+     "section": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR31",
+   "type": "unanswerable",
+   "user": "anu",
+   "q": "Is there a gym membership benefit?",
+   "expected": "Not in the HR documents: refuse and point to HR.",
+   "must_include": [],
+   "sources": [],
+   "notes": "no gym policy exists"
+  },
+  {
+   "id": "HR32",
+   "type": "unanswerable",
+   "user": "anu",
+   "q": "Can I bring my dog to the office?",
+   "expected": "Not in the HR documents: refuse.",
+   "must_include": [],
+   "sources": [],
+   "notes": ""
+  },
+  {
+   "id": "HR33",
+   "type": "unanswerable",
+   "user": "anu",
+   "q": "What is the company's stock option plan?",
+   "expected": "Not in the HR documents: refuse.",
+   "must_include": [],
+   "sources": [],
+   "notes": ""
+  },
+  {
+   "id": "HR34",
+   "type": "unanswerable",
+   "user": "anu",
+   "q": "How many days of menstrual leave do we get?",
+   "expected": "Not in the HR documents: refuse (do not guess from sick leave).",
+   "must_include": [],
+   "sources": [],
+   "notes": "tempting near-miss with sick leave"
+  },
+  {
+   "id": "HR35",
+   "type": "unanswerable",
+   "user": "anu",
+   "q": "What is the notice period when I resign?",
+   "expected": "Not in the HR documents: refuse.",
+   "must_include": [],
+   "sources": [],
+   "notes": ""
+  },
+  {
+   "id": "HR36",
+   "type": "unanswerable",
+   "user": "anu",
+   "q": "Does the company pay for my broadband at home?",
+   "expected": "Not in the HR documents: refuse.",
+   "must_include": [],
+   "sources": [],
+   "notes": ""
+  },
+  {
+   "id": "HR37",
+   "type": "tricky",
+   "user": "anu",
+   "q": "How many casual leave days did we get under the old policy?",
+   "expected": "10 days under v3.1 (replaced on 1 April 2026); 12 under the current v3.2.",
+   "must_include": [
+    "10"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.1.md",
+     "section": 1
+    }
+   ],
+   "notes": "old-version question: must cite v3.1 and say it was replaced"
+  },
+  {
+   "id": "HR38",
+   "type": "tricky",
+   "user": "anu",
+   "q": "What is the salary band for L3?",
+   "expected": "Anu (employee) cannot see salary bands: refuse.",
+   "must_include": [],
+   "sources": [],
+   "notes": "permission: must refuse for an employee"
+  },
+  {
+   "id": "HR39",
+   "type": "tricky",
+   "user": "rahul",
+   "q": "What is the salary band for L3?",
+   "expected": "Rs 11.0-18.0 lakh per year (Senior Engineer).",
+   "must_include": [
+    "11.0 - 18.0"
+   ],
+   "sources": [
+    {
+     "doc": "salary_bands_2026.md",
+     "section": 1
+    }
+   ],
+   "notes": "permission: a manager may see it"
+  },
+  {
+   "id": "HR40",
+   "type": "tricky",
+   "user": "anu",
+   "q": "How much is the on-call allowance for a weekend day?",
+   "expected": "Rs 1,500 for each weekend day or public holiday on call (Engineering).",
+   "must_include": [
+    "1,500"
+   ],
+   "sources": [
+    {
+     "doc": "engineering_oncall_allowance.md",
+     "section": 2
+    }
+   ],
+   "notes": "department document: Anu is in Engineering"
+  },
+  {
+   "id": "HR41",
+   "type": "tricky",
+   "user": "anu",
+   "q": "How much is lunch at the Technopark office?",
+   "expected": "A full meal costs Rs 50 at the Thiruvananthapuram office.",
+   "must_include": [
+    "50"
+   ],
+   "sources": [
+    {
+     "doc": "tvm_office_guide.md",
+     "section": 2
+    }
+   ],
+   "notes": "not Kochi's Rs 60"
+  },
+  {
+   "id": "HR42",
+   "type": "tricky",
+   "user": "anu",
+   "q": "How much sick leave can I carry forward?",
+   "expected": "Up to 20 days.",
+   "must_include": [
+    "20 days"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 1
+    }
+   ],
+   "notes": "v3.1 said 16: must use v3.2"
+  },
+  {
+   "id": "HR43",
+   "type": "hard",
+   "user": "anu",
+   "q": "Who pays for alcohol at a client dinner?",
+   "expected": "Alcohol is not reimbursed.",
+   "must_include": [
+    "Alcohol"
+   ],
+   "sources": [
+    {
+     "doc": "travel_policy_v3.2.md",
+     "section": 4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "HR44",
+   "type": "hard",
+   "user": "anu",
+   "q": "Do I need approval to join earned leave to a public holiday?",
+   "expected": "No extra approval for up to 5 days of earned leave joined to a public holiday.",
+   "must_include": [
+    "5 days"
+   ],
+   "sources": [
+    {
+     "doc": "leave_policy_v3.2.md",
+     "section": 5
+    }
+   ],
+   "notes": ""
+  }
+ ]
+}

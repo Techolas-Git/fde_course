@@ -1,0 +1,6 @@
+Unit F1.07 is about storing data.
+Lists keep things in order and dictionaries look things up by key.
+
+Files let your program remember things after it stops.
+JSON is the format most web APIs use to send data.
+Next we learn classes, errors and some testing.

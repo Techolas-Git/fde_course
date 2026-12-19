@@ -1,0 +1,200 @@
+cl_days	How many casual leave days do I get in a year?
+cl_days	What is my yearly casual leave entitlement?
+cl_days	Number of casual leaves allowed per year?
+cl_days	How much CL can I take annually?
+cl_days	Tell me the casual leave quota.
+sl_certificate	Do I need a medical certificate for sick leave?
+sl_certificate	When is a doctor's note required for sick leave?
+sl_certificate	Is a medical certificate needed if I am sick for three days?
+sl_certificate	Sick leave proof: what documents are needed?
+sl_certificate	Must I submit a doctor certificate for sick days?
+el_carry	Can I carry forward unused earned leave?
+el_carry	What happens to earned leave I don't use?
+el_carry	Is there a limit on carrying over EL to next year?
+el_carry	How many earned leave days roll over?
+el_carry	Do unused earned leaves lapse at year end?
+maternity	How long is maternity leave?
+maternity	How many weeks of paid maternity leave do women get?
+maternity	What is the maternity leave duration?
+maternity	Maternity benefit: number of weeks off?
+maternity	How much time off after giving birth?
+paternity	How many days of paternity leave are there?
+paternity	Do fathers get leave when a baby is born?
+paternity	What is the paternity leave policy?
+paternity	Leave for new dads: how long?
+paternity	Paternity leave duration please.
+probation_leave	Can I take leave during probation?
+probation_leave	What leave do new joiners on probation get?
+probation_leave	Is earned leave available in the probation period?
+probation_leave	Leave rules for probationers?
+probation_leave	How does leave work before confirmation?
+apply_leave	How do I apply for leave?
+apply_leave	Where do I submit a leave request?
+apply_leave	What is the process to request time off?
+apply_leave	Steps to apply for a day off?
+apply_leave	Which portal is used for leave applications?
+manager_no_reply	What if my manager doesn't approve my leave in time?
+manager_no_reply	My leave request is pending for days, what now?
+manager_no_reply	Who approves leave if the manager is unavailable?
+manager_no_reply	Leave not approved within two days: next step?
+manager_no_reply	Escalation when the manager ignores a leave request?
+comp_off	Do I get a day off for working on a weekend?
+comp_off	How does compensatory off work?
+comp_off	Comp-off rules for working on a holiday?
+comp_off	When does a comp-off expire?
+comp_off	Can I encash my comp-off?
+public_holidays	How many public holidays does the company follow?
+public_holidays	Where can I find the holiday list?
+public_holidays	Is a holiday during my leave counted as leave?
+public_holidays	Number of paid holidays per year?
+public_holidays	When is the yearly holiday calendar published?
+wfh_days	How many days a week can I work from home?
+wfh_days	Is work from home allowed?
+wfh_days	What is the WFH limit per week?
+wfh_days	Can I work remotely two days a week?
+wfh_days	Rules for working from home?
+core_hours	What are the core working hours?
+core_hours	When must I be online during the day?
+core_hours	Core hours for remote staff?
+core_hours	Between what times should I be reachable?
+core_hours	What time window is mandatory for availability?
+internet_allowance	Is there an internet allowance for WFH?
+internet_allowance	Does the company pay for my home broadband?
+internet_allowance	How much is the monthly internet reimbursement?
+internet_allowance	Can I claim my WiFi bill?
+internet_allowance	Internet allowance amount for remote work?
+claim_deadline	How soon must I submit an expense claim?
+claim_deadline	What is the deadline for reimbursement claims?
+claim_deadline	Can I submit a bill after 30 days?
+claim_deadline	Time limit to claim travel expenses?
+claim_deadline	Late expense claim: is it allowed?
+daily_allowance	What is the daily allowance for a metro city?
+daily_allowance	How much DA do I get when travelling to Bengaluru?
+daily_allowance	Daily allowance rates by city?
+daily_allowance	Per day allowance for business travel?
+daily_allowance	What DA applies for a trip to Kochi?
+hotel_limit	What is the hotel limit per night?
+hotel_limit	How much can I spend on a hotel in Mumbai?
+hotel_limit	Maximum hotel room rate allowed on travel?
+hotel_limit	Hotel cap for tier 2 cities?
+hotel_limit	Accommodation limit during business trips?
+km_rate	What is the per km rate for using my own car?
+km_rate	How much is paid per kilometre for a two-wheeler?
+km_rate	Mileage reimbursement rate?
+km_rate	Rate for local travel in my own vehicle?
+km_rate	Fuel claim per km for bike trips?
+client_meal	Can I claim a lunch with a client?
+client_meal	What is the limit for business meals?
+client_meal	Client dinner reimbursement policy?
+client_meal	How much can I spend per person on a client meal?
+client_meal	Are team meals with customers covered?
+lost_receipt	What if I lost my receipt?
+lost_receipt	Can I claim without a bill?
+lost_receipt	Self-declaration for missing receipts?
+lost_receipt	No receipt for a taxi ride, can I still claim?
+lost_receipt	Limit for expenses without a receipt?
+travel_advance	Can I get a travel advance?
+travel_advance	How much advance can I take for a long trip?
+travel_advance	Advance payment before business travel?
+travel_advance	When should I settle a travel advance?
+travel_advance	Is a cash advance available for travel?
+grievance	How do I raise a grievance?
+grievance	Whom do I complain to about unfair treatment?
+grievance	What is the grievance process?
+grievance	How long does the grievance committee take to reply?
+grievance	Where can I report a workplace problem?
+posh	Where do I report sexual harassment?
+posh	Who handles POSH complaints?
+posh	What is the Internal Committee for?
+posh	How to file a harassment complaint at work?
+posh	Is there a committee for sexual harassment cases?
+gifts	Can I accept a gift from a client?
+gifts	What is the gift policy?
+gifts	Is there a limit on client gifts?
+gifts	Must I declare gifts from vendors?
+gifts	Gift worth 3000 rupees from a client: allowed?
+laptop_lost	What should I do if I lose my laptop?
+laptop_lost	Lost company laptop: whom to inform?
+laptop_lost	How quickly must I report a stolen laptop?
+laptop_lost	My work laptop was stolen, what now?
+laptop_lost	Reporting a missing office laptop?
+sabbatical	Can I take a sabbatical?
+sabbatical	Is long unpaid leave possible?
+sabbatical	Sabbatical rules after five years?
+sabbatical	Can I take six months off for study?
+sabbatical	Who approves a sabbatical?
+airport_city	How far is Kochi airport from the city?
+airport_city	Distance from Cochin airport to Ernakulam?
+airport_city	How long does it take to reach the city from the airport?
+airport_city	Airport to MG Road: how far?
+airport_city	Is the airport close to Fort Kochi?
+metro_hours	What time does the Kochi Metro start?
+metro_hours	Metro timings in Kochi?
+metro_hours	When does the last metro leave?
+metro_hours	Is the metro running on Sundays?
+metro_hours	First and last train of Kochi Metro?
+water_metro	How do I take the water metro?
+water_metro	Where are the water metro terminals?
+water_metro	Water metro ticket price?
+water_metro	Can I use the water metro to reach the islands?
+water_metro	Is the water metro good for tourists?
+ferry_monsoon	Do ferries run during the monsoon?
+ferry_monsoon	Are boats cancelled in heavy rain?
+ferry_monsoon	Ferry services in June: reliable?
+ferry_monsoon	What happens to ferries when it rains a lot?
+ferry_monsoon	Monsoon effect on boat travel in Kochi?
+fort_kochi	What is there to see in Fort Kochi?
+fort_kochi	Is Fort Kochi worth visiting?
+fort_kochi	Top sights in Fort Kochi?
+fort_kochi	How much time do I need for Fort Kochi?
+fort_kochi	Best things to do in Fort Kochi?
+fishing_nets	Where can I see the Chinese fishing nets?
+fishing_nets	Best time to watch the Chinese nets?
+fishing_nets	Are the Chinese fishing nets still used?
+fishing_nets	Can tourists try the Chinese fishing nets?
+fishing_nets	Chinese nets location in Kochi?
+auto_fare	How much does an autorickshaw cost?
+auto_fare	Should I ask for the meter in an auto?
+auto_fare	Auto fare from the station to the hotel?
+auto_fare	Are autos metered in Kochi?
+auto_fare	How to avoid being overcharged by autos?
+veg_food	Where can I find vegetarian food?
+veg_food	Is Kerala food good for vegetarians?
+veg_food	Pure veg restaurants near Ernakulam?
+veg_food	What veg dishes should I try in Kochi?
+veg_food	Do restaurants serve sadya every day?
+seafood	Where can I eat fresh seafood?
+seafood	Best fish curry in Kochi?
+seafood	Can I pick my own fish and have it cooked?
+seafood	Seafood restaurants in Fort Kochi?
+seafood	Is Kerala fish curry very spicy?
+houseboat	How do I book a houseboat?
+houseboat	Houseboat prices in Alappuzha?
+houseboat	Is an overnight houseboat worth it?
+houseboat	Day cruise or overnight houseboat?
+houseboat	How far is Alappuzha from Kochi for a houseboat trip?
+kathakali	Where can I watch Kathakali?
+kathakali	Kathakali show timings in Kochi?
+kathakali	Is there a Kathakali performance every evening?
+kathakali	How long is a Kathakali show?
+kathakali	Can I watch the Kathakali make-up being done?
+safety_night	Is Kochi safe at night?
+safety_night	Can I walk around Fort Kochi after dark?
+safety_night	Safety tips for women travellers in Kochi?
+safety_night	Are the streets safe late in the evening?
+safety_night	Is it okay to take an auto at night?
+best_season	What is the best time to visit Kochi?
+best_season	Which months are good for a Kerala trip?
+best_season	Is December a good time to visit Kochi?
+best_season	When is the weather nicest in Kochi?
+best_season	Should I avoid the monsoon season?
+shopping_spices	Where can I buy spices in Kochi?
+shopping_spices	Best place to shop for spices?
+shopping_spices	Is Mattancherry good for spice shopping?
+shopping_spices	Can I buy cardamom and pepper as gifts?
+shopping_spices	Spice market location?
+sim_card	How do I get a local SIM card?
+sim_card	Can foreigners buy a SIM in Kochi?
+sim_card	Which documents are needed for a SIM?
+sim_card	Where to buy a prepaid SIM at the airport?
+sim_card	Is mobile data cheap in India?

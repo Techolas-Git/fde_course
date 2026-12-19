@@ -1,0 +1,27 @@
+[
+ {
+  "doctor_id": "DR1",
+  "name": "Dr Meera Panicker",
+  "department": "general_medicine"
+ },
+ {
+  "doctor_id": "DR2",
+  "name": "Dr Sajan Mathew",
+  "department": "paediatrics"
+ },
+ {
+  "doctor_id": "DR3",
+  "name": "Dr Fathima Rahman",
+  "department": "gynaecology"
+ },
+ {
+  "doctor_id": "DR4",
+  "name": "Dr Vinod Menon",
+  "department": "dermatology"
+ },
+ {
+  "doctor_id": "DR5",
+  "name": "Dr Annie George",
+  "department": "ent"
+ }
+]

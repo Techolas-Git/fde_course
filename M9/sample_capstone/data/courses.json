@@ -1,0 +1,69 @@
+[
+ {
+  "course": "PY",
+  "name": "Python for beginners",
+  "fee_rs": 14000,
+  "months": 3,
+  "level": "plus two",
+  "timings": [
+   "7-9 am",
+   "6-8 pm"
+  ]
+ },
+ {
+  "course": "DA",
+  "name": "Data analytics with Excel and Power BI",
+  "fee_rs": 18000,
+  "months": 3,
+  "level": "any degree",
+  "timings": [
+   "10 am-12",
+   "6-8 pm"
+  ]
+ },
+ {
+  "course": "TALLY",
+  "name": "Tally Prime with GST",
+  "fee_rs": 9000,
+  "months": 2,
+  "level": "plus two with commerce",
+  "timings": [
+   "7-9 am",
+   "2-4 pm"
+  ]
+ },
+ {
+  "course": "SE",
+  "name": "Spoken English",
+  "fee_rs": 5000,
+  "months": 2,
+  "level": "none",
+  "timings": [
+   "7-9 am",
+   "10 am-12",
+   "6-8 pm"
+  ]
+ },
+ {
+  "course": "DM",
+  "name": "Digital marketing",
+  "fee_rs": 16000,
+  "months": 3,
+  "level": "plus two",
+  "timings": [
+   "2-4 pm",
+   "6-8 pm"
+  ]
+ },
+ {
+  "course": "AIO",
+  "name": "AI tools for office work",
+  "fee_rs": 7000,
+  "months": 1,
+  "level": "none",
+  "timings": [
+   "10 am-12",
+   "6-8 pm"
+  ]
+ }
+]

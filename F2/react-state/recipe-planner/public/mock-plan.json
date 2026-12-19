@@ -1,0 +1,131 @@
+{
+  "days": [
+    {
+      "day": "Mon",
+      "recipe": {
+        "id": 7,
+        "name": "Paneer butter masala",
+        "diet": "veg",
+        "minutes": 35,
+        "ingredients": [
+          "paneer",
+          "tomato",
+          "butter",
+          "onion"
+        ]
+      },
+      "uses": [
+        "tomato",
+        "onion"
+      ]
+    },
+    {
+      "day": "Tue",
+      "recipe": {
+        "id": 4,
+        "name": "Sambar",
+        "diet": "vegan",
+        "minutes": 40,
+        "ingredients": [
+          "toor dal",
+          "drumstick",
+          "tomato",
+          "onion"
+        ]
+      },
+      "uses": [
+        "tomato",
+        "onion"
+      ]
+    },
+    {
+      "day": "Wed",
+      "recipe": {
+        "id": 2,
+        "name": "Kadala curry",
+        "diet": "vegan",
+        "minutes": 45,
+        "ingredients": [
+          "black chickpeas",
+          "coconut",
+          "onion"
+        ]
+      },
+      "uses": [
+        "coconut",
+        "onion"
+      ]
+    },
+    {
+      "day": "Thu",
+      "recipe": {
+        "id": 5,
+        "name": "Cabbage thoran",
+        "diet": "vegan",
+        "minutes": 20,
+        "ingredients": [
+          "cabbage",
+          "coconut",
+          "mustard seeds"
+        ]
+      },
+      "uses": [
+        "coconut"
+      ]
+    },
+    {
+      "day": "Fri",
+      "recipe": {
+        "id": 12,
+        "name": "Tomato rasam",
+        "diet": "vegan",
+        "minutes": 25,
+        "ingredients": [
+          "tomato",
+          "tamarind",
+          "pepper"
+        ]
+      },
+      "uses": [
+        "tomato"
+      ]
+    },
+    {
+      "day": "Sat",
+      "recipe": {
+        "id": 1,
+        "name": "Vegetable stew",
+        "diet": "vegan",
+        "minutes": 30,
+        "ingredients": [
+          "potato",
+          "carrot",
+          "coconut milk",
+          "onion"
+        ]
+      },
+      "uses": [
+        "onion"
+      ]
+    },
+    {
+      "day": "Sun",
+      "recipe": {
+        "id": 3,
+        "name": "Avial",
+        "diet": "veg",
+        "minutes": 40,
+        "ingredients": [
+          "drumstick",
+          "carrot",
+          "coconut",
+          "curd"
+        ]
+      },
+      "uses": [
+        "coconut"
+      ]
+    }
+  ],
+  "note": "Mock plan from a fixed recipe list. F2.09 replaces this with an LLM."
+}

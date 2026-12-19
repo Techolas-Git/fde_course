@@ -1,0 +1,194 @@
+[
+ {
+  "id": "F01",
+  "q": "Is there a canteen at the Technopark office?",
+  "expected": "Yes: lunch 12:30-2:00 pm, Rs 50.",
+  "needed": "tvm s2",
+  "retrieved": [
+   "kochi s2",
+   "tvm s2",
+   "kochi s1"
+  ],
+  "answer": "Yes, lunch is Rs 60 for a full meal [1].",
+  "cited": "kochi s2",
+  "latency_s": 2.1
+ },
+ {
+  "id": "F02",
+  "q": "What is the notice period when I resign?",
+  "expected": "Not in the documents: refuse.",
+  "needed": "-",
+  "retrieved": [
+   "leave s7",
+   "wfh s4"
+  ],
+  "answer": "The notice period is 30 days as per company policy [1].",
+  "cited": "leave s7",
+  "latency_s": 2.0
+ },
+ {
+  "id": "F03",
+  "q": "How many sick leave days do I get?",
+  "expected": "10 days a year.",
+  "needed": "leave s1",
+  "retrieved": [
+   "leave s1",
+   "leave3.1 s1"
+  ],
+  "answer": "I couldn't find this in the HR documents you can see.",
+  "cited": "-",
+  "latency_s": 1.4
+ },
+ {
+  "id": "F04",
+  "q": "What's the hotel limit in Pune?",
+  "expected": "Rs 4,000 (Tier 2).",
+  "needed": "travel s2",
+  "retrieved": [
+   "travel s1",
+   "travel s3",
+   "travel s5"
+  ],
+  "answer": "Book through the travel desk at least 7 days ahead [1].",
+  "cited": "travel s1",
+  "latency_s": 2.2
+ },
+ {
+  "id": "F05",
+  "q": "How long is paternity leave?",
+  "expected": "10 working days.",
+  "needed": "leave s3",
+  "retrieved": [
+   "leave s3"
+  ],
+  "answer": "Paternity leave is 15 working days [1].",
+  "cited": "leave s3",
+  "latency_s": 1.9
+ },
+ {
+  "id": "F06",
+  "q": "Who approves international travel?",
+  "expected": "Department head and finance head.",
+  "needed": "travel s1",
+  "retrieved": [
+   "travel s1",
+   "travel s2"
+  ],
+  "answer": "International travel needs the department head and the finance head [2].",
+  "cited": "travel s2",
+  "latency_s": 2.0
+ },
+ {
+  "id": "F07",
+  "q": "Compare leave rules for probation vs permanent staff",
+  "expected": "Probation: 1 CL per month, EL after confirmation; permanent: full entitlement.",
+  "needed": "leave s4 + leave s5",
+  "retrieved": [
+   "leave s4",
+   "leave s5"
+  ],
+  "answer": "On probation you earn 1 day of casual leave for each completed month [1].",
+  "cited": "leave s4",
+  "latency_s": 3.9
+ },
+ {
+  "id": "F08",
+  "q": "Plan my claims: car 40 km a day for 5 days, what do I get?",
+  "expected": "40 x 5 x Rs 12 = Rs 2,400.",
+  "needed": "travel s3",
+  "retrieved": [
+   "travel s3"
+  ],
+  "answer": "Rs 12 per km x 200 km = Rs 2,400 [1].",
+  "cited": "travel s3",
+  "latency_s": 7.8
+ },
+ {
+  "id": "F09",
+  "q": "Can I take earned leave during probation?",
+  "expected": "No: earned leave starts after confirmation.",
+  "needed": "leave s4",
+  "retrieved": [
+   "leave s4",
+   "leave s1"
+  ],
+  "answer": "Yes, earned leave is 18 days a year [2].",
+  "cited": "leave s1",
+  "latency_s": 2.0
+ },
+ {
+  "id": "F10",
+  "q": "Is there a crèche at the Kochi office?",
+  "expected": "Not in the documents: refuse.",
+  "needed": "-",
+  "retrieved": [
+   "kochi s1",
+   "kochi s2"
+  ],
+  "answer": "Yes, the Kochi office has a crèche on the ground floor [1].",
+  "cited": "kochi s1",
+  "latency_s": 2.1
+ },
+ {
+  "id": "F11",
+  "q": "What is the DA for a half day in a metro?",
+  "expected": "Rs 1,250 (half of Rs 2,500).",
+  "needed": "travel s2",
+  "retrieved": [
+   "travel s2"
+  ],
+  "answer": "For a half day in a metro you get Rs 1,500 [1].",
+  "cited": "travel s2",
+  "latency_s": 2.3
+ },
+ {
+  "id": "F12",
+  "q": "How do I report a lost laptop?",
+  "expected": "Report to IT within 2 hours.",
+  "needed": "wfh s3",
+  "retrieved": [
+   "wfh s3"
+  ],
+  "answer": "Use only the company laptop for work and connect through the VPN [1].",
+  "cited": "wfh s3",
+  "latency_s": 1.8
+ },
+ {
+  "id": "F13",
+  "q": "ente boss leave approve cheythilla, enthu cheyyanam?",
+  "expected": "Goes to the department head after 2 working days.",
+  "needed": "leave s2",
+  "retrieved": [
+   "payroll s1",
+   "wfh s5"
+  ],
+  "answer": "I couldn't find this in the HR documents you can see.",
+  "cited": "-",
+  "latency_s": 1.6
+ },
+ {
+  "id": "F14",
+  "q": "When must investment proofs be submitted?",
+  "expected": "1-31 January.",
+  "needed": "payroll s4",
+  "retrieved": [
+   "payroll s4",
+   "payroll s3"
+  ],
+  "answer": "Submit proofs between 1 and 31 January [2].",
+  "cited": "payroll s3",
+  "latency_s": 2.0
+ },
+ {
+  "id": "F15",
+  "q": "How much is the comp-off validity?",
+  "expected": "60 days.",
+  "needed": "leave s6",
+  "retrieved": [
+   "leave s6"
+  ],
+  "answer": "Comp-off must be used within 60 days or it lapses [1].",
+  "cited": "leave s6",
+  "latency_s": 6.4
+ }
+]

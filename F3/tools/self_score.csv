@@ -1,0 +1,11 @@
+criterion,score,evidence
+Working functionality,18,API works locally; live link not deployed yet; dashboard has no brand filter
+Evaluation and results,10,CV MAE for XGBoost only; no baseline row; no error analysis
+Code quality and tests,11,6 tests pass; AI use log has 2 entries with no review notes
+Deployment and documentation,8,README has no live link and no Evals section
+Demo and explanation,10,not rehearsed yet
+Customer outcome and writing,6,memo draft lists charts but recommends nothing
+Findings clear and true,2,3 findings; one says 'diesel cars are cheaper' with no number
+Actionable recommendations,1,
+Limits stated honestly,1,mentions small dataset only
+"1 page, plain, in rupees",2,

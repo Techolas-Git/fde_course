@@ -1,0 +1,72 @@
+[
+ {
+  "batch_id": "TALLY-B1",
+  "course": "TALLY",
+  "time": "2-4 pm",
+  "start": "2027-01-04",
+  "months": 3
+ },
+ {
+  "batch_id": "TALLY-B2",
+  "course": "TALLY",
+  "time": "6-8 pm",
+  "start": "2026-12-18",
+  "months": 3
+ },
+ {
+  "batch_id": "DM-B1",
+  "course": "DM",
+  "time": "7-9 am",
+  "start": "2027-01-18",
+  "months": 4
+ },
+ {
+  "batch_id": "DM-B2",
+  "course": "DM",
+  "time": "6-8 pm",
+  "start": "2027-01-18",
+  "months": 4
+ },
+ {
+  "batch_id": "SPOKEN-B1",
+  "course": "SPOKEN",
+  "time": "7-9 am",
+  "start": "2026-12-24",
+  "months": 2
+ },
+ {
+  "batch_id": "SPOKEN-B2",
+  "course": "SPOKEN",
+  "time": "6-8 pm",
+  "start": "2027-01-04",
+  "months": 2
+ },
+ {
+  "batch_id": "DATA-B1",
+  "course": "DATA",
+  "time": "6-8 pm",
+  "start": "2027-01-20",
+  "months": 2
+ },
+ {
+  "batch_id": "DATA-B2",
+  "course": "DATA",
+  "time": "7-9 am",
+  "start": "2026-12-16",
+  "months": 2
+ },
+ {
+  "batch_id": "GD-B1",
+  "course": "GD",
+  "time": "6-8 pm",
+  "start": "2026-12-08",
+  "months": 4
+ },
+ {
+  "batch_id": "GD-B2",
+  "course": "GD",
+  "time": "7-9 am",
+  "start": "2027-01-24",
+  "months": 4
+ }
+]

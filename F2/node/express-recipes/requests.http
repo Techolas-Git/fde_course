@@ -1,0 +1,20 @@
+### Try these with the VS Code "REST Client" extension, or copy the curl lines below.
+GET http://localhost:3000/health
+
+### List recipes
+GET http://localhost:3000/recipes
+
+### Add a recipe
+POST http://localhost:3000/recipes
+Content-Type: application/json
+
+{ "title": "Kerala fish curry", "ingredients": ["fish", "kudampuli", "coconut milk"], "minutes": 45 }
+
+### A bad recipe (expect 400)
+POST http://localhost:3000/recipes
+Content-Type: application/json
+
+{ "title": "Te", "ingredients": [], "minutes": -5 }
+
+### Delete recipe 1
+DELETE http://localhost:3000/recipes/1

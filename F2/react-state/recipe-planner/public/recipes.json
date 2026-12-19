@@ -1,0 +1,139 @@
+[
+  {
+    "id": 1,
+    "name": "Vegetable stew",
+    "diet": "vegan",
+    "minutes": 30,
+    "ingredients": [
+      "potato",
+      "carrot",
+      "coconut milk",
+      "onion"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Kadala curry",
+    "diet": "vegan",
+    "minutes": 45,
+    "ingredients": [
+      "black chickpeas",
+      "coconut",
+      "onion"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Avial",
+    "diet": "veg",
+    "minutes": 40,
+    "ingredients": [
+      "drumstick",
+      "carrot",
+      "coconut",
+      "curd"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Sambar",
+    "diet": "vegan",
+    "minutes": 40,
+    "ingredients": [
+      "toor dal",
+      "drumstick",
+      "tomato",
+      "onion"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Cabbage thoran",
+    "diet": "vegan",
+    "minutes": 20,
+    "ingredients": [
+      "cabbage",
+      "coconut",
+      "mustard seeds"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Moru curry",
+    "diet": "veg",
+    "minutes": 15,
+    "ingredients": [
+      "curd",
+      "turmeric",
+      "green chilli"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Paneer butter masala",
+    "diet": "veg",
+    "minutes": 35,
+    "ingredients": [
+      "paneer",
+      "tomato",
+      "butter",
+      "onion"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Egg roast",
+    "diet": "non-veg",
+    "minutes": 35,
+    "ingredients": [
+      "egg",
+      "onion",
+      "tomato"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Fish moilee",
+    "diet": "non-veg",
+    "minutes": 30,
+    "ingredients": [
+      "fish",
+      "coconut milk",
+      "onion"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Chicken curry",
+    "diet": "non-veg",
+    "minutes": 50,
+    "ingredients": [
+      "chicken",
+      "onion",
+      "tomato",
+      "coconut"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Lemon rice",
+    "diet": "vegan",
+    "minutes": 20,
+    "ingredients": [
+      "rice",
+      "lemon",
+      "peanuts"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Tomato rasam",
+    "diet": "vegan",
+    "minutes": 25,
+    "ingredients": [
+      "tomato",
+      "tamarind",
+      "pepper"
+    ]
+  }
+]

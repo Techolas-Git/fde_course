@@ -1,0 +1,5 @@
+[
+ {"q": "[a real question]", "doc": "[file.md]", "section": 1},
+ {"q": "[a real question with a code or name]", "doc": "[file.md]", "section": 2},
+ {"q": "[a paraphrase: other words than the source uses]", "doc": "[file.md]", "section": 3}
+]

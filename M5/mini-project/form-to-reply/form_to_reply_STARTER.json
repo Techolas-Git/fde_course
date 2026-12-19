@@ -1,0 +1,105 @@
+{
+  "name": "M5 Mini-project · Form to reply (starter)",
+  "nodes": [
+    {
+      "id": "00000030-0005-4000-8000-000000000000",
+      "position": [
+        0,
+        0
+      ],
+      "name": "Enquiry form",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "enquiry",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "0000002e-0005-4000-8000-000000000000"
+    },
+    {
+      "id": "00000031-0005-4000-8000-000000000000",
+      "position": [
+        220,
+        0
+      ],
+      "name": "Check enquiry",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "// n8n Code node · \"Check enquiry\" · Mode: Run Once for All Items\n// Cleans and checks each form submission BEFORE any LLM call or email.\nconst COURSES = [\"Data Analytics\", \"Full Stack\", \"AI Engineer\"];\nconst EMAIL = /^[^\\s@]+@[^\\s@]+\\.[a-z]{2,}$/i;\n\nfunction indianMobile(raw) {\n  let d = String(raw || \"\").replace(/\\D/g, \"\");          // keep digits only\n  if (d.length === 12 && d.startsWith(\"91\")) d = d.slice(2);\n  if (d.length === 11 && d.startsWith(\"0\")) d = d.slice(1);\n  return /^[6-9]\\d{9}$/.test(d) ? \"+91\" + d : null;      // 10 digits, starts 6-9\n}\n\nreturn $input.all().map(({ json: r }) => {\n  const problems = [];\n  const name = String(r.name || \"\").trim();\n  const email = String(r.email || \"\").trim().toLowerCase();\n  const message = String(r.message || \"\").trim();\n  const phone = indianMobile(r.phone);\n  if (!EMAIL.test(email)) problems.push(\"bad_email\");\n  if (!phone) problems.push(\"bad_phone\");\n  if (!name) problems.push(\"no_name\");\n  if (!message) problems.push(\"empty_message\");\n  if (!COURSES.includes(r.course)) problems.push(\"unknown_course\");\n  const hasMalayalam = /[ഀ-ൿ]/.test(message);  // Malayalam script block\n  const language = r.language === \"ml\" || hasMalayalam ? \"ml\" : \"en\";\n  return { json: {\n    id: r.id, name: name || \"there\", email, phone, course: r.course, message, language,\n    problems, can_email: !problems.includes(\"bad_email\"),\n  } };\n});\n"
+      }
+    },
+    {
+      "id": "00000032-0005-4000-8000-000000000000",
+      "position": [
+        440,
+        0
+      ],
+      "name": "Can we email?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "0000002f-0005-4000-8000-000000000000",
+              "leftValue": "={{ $json.can_email }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ]
+        },
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Enquiry form": {
+      "main": [
+        [
+          {
+            "node": "Check enquiry",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check enquiry": {
+      "main": [
+        [
+          {
+            "node": "Can we email?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata",
+    "saveManualExecutions": true
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": [
+    {
+      "name": "M5"
+    }
+  ]
+}

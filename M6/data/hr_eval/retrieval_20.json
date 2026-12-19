@@ -1,0 +1,122 @@
+[
+ {
+  "q": "How many casual leave days do I get in a year?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 1,
+  "kind": "plain"
+ },
+ {
+  "q": "How long is paternity leave?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 3,
+  "kind": "plain"
+ },
+ {
+  "q": "How many days a week can I work from home?",
+  "doc": "wfh_conduct_v3.2.md",
+  "section": 1,
+  "kind": "plain"
+ },
+ {
+  "q": "What is the hotel limit per night in a metro city?",
+  "doc": "travel_policy_v3.2.md",
+  "section": 2,
+  "kind": "plain"
+ },
+ {
+  "q": "How long does the grievance committee take to reply?",
+  "doc": "wfh_conduct_v3.2.md",
+  "section": 5,
+  "kind": "plain"
+ },
+ {
+  "q": "When is salary credited?",
+  "doc": "payroll_tax_faq.md",
+  "section": 1,
+  "kind": "plain"
+ },
+ {
+  "q": "Where do I get Form HR-07?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 2,
+  "kind": "code"
+ },
+ {
+  "q": "What is FN-03?",
+  "doc": "travel_policy_v3.2.md",
+  "section": 3,
+  "kind": "code"
+ },
+ {
+  "q": "What is Form 12B for?",
+  "doc": "payroll_tax_faq.md",
+  "section": 2,
+  "kind": "code"
+ },
+ {
+  "q": "LTA rules?",
+  "doc": "payroll_tax_faq.md",
+  "section": 3,
+  "kind": "code"
+ },
+ {
+  "q": "Last date for 80C proofs?",
+  "doc": "payroll_tax_faq.md",
+  "section": 4,
+  "kind": "code"
+ },
+ {
+  "q": "What time is the shuttle from Vyttila?",
+  "doc": "kochi_office_guide.md",
+  "section": 1,
+  "kind": "code"
+ },
+ {
+  "q": "When do I need a doctor's note for being unwell?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 1,
+  "kind": "paraphrase"
+ },
+ {
+  "q": "How much do I get per km for my bike?",
+  "doc": "travel_policy_v3.2.md",
+  "section": 3,
+  "kind": "paraphrase"
+ },
+ {
+  "q": "My boss hasn't replied to my holiday request. What now?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 2,
+  "kind": "paraphrase"
+ },
+ {
+  "q": "I'm new and still on trial period. Can I take a day off?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 4,
+  "kind": "paraphrase"
+ },
+ {
+  "q": "Will the company pay my speeding challan?",
+  "doc": "travel_policy_v3.2.md",
+  "section": 4,
+  "kind": "paraphrase"
+ },
+ {
+  "q": "My work laptop got stolen. What should I do?",
+  "doc": "wfh_conduct_v3.2.md",
+  "section": 3,
+  "kind": "paraphrase"
+ },
+ {
+  "q": "I worked on Sunday. Do I get a day back?",
+  "doc": "leave_policy_v3.2.md",
+  "section": 6,
+  "kind": "paraphrase"
+ },
+ {
+  "q": "How much does food cost at the Kakkanad office?",
+  "doc": "kochi_office_guide.md",
+  "section": 2,
+  "kind": "paraphrase"
+ }
+]

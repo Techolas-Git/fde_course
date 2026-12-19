@@ -1,0 +1,9 @@
+{"ts": 1797525198.659, "key": "hr-assistant", "requested": "hr-fast", "served_by": "hr-fast", "fallback": false, "tokens": 367, "in": 346, "out": 21, "rupees": 0.004194, "ms": 2.5, "tried": []}
+{"ts": 1797525198.659, "key": "hr-assistant", "requested": "hr-fast", "served_by": "cache", "fallback": false, "tokens": 367, "in": 346, "out": 21, "rupees": 0.0, "ms": 0.1, "tried": []}
+{"ts": 1797525198.66, "key": "hr-assistant", "requested": "hr-smart", "served_by": "hr-smart", "fallback": false, "tokens": 393, "in": 346, "out": 47, "rupees": 0.108066, "ms": 1.2, "tried": []}
+{"ts": 1797525198.662, "key": "hr-assistant", "requested": "hr-fast", "served_by": "hr-fast", "fallback": false, "tokens": 368, "in": 343, "out": 25, "rupees": 0.004352, "ms": 1.1, "tried": []}
+{"ts": 1797525198.663, "key": "hr-assistant", "requested": "hr-fast", "served_by": "hr-fast", "fallback": false, "tokens": 368, "in": 343, "out": 25, "rupees": 0.004352, "ms": 1.7, "tried": []}
+{"ts": 1797525198.784, "key": "hr-assistant", "requested": "hr-fast", "served_by": "hr-fast-backup", "fallback": true, "tokens": 416, "in": 395, "out": 21, "rupees": 0.00465, "ms": 3.4, "tried": ["hr-fast try 1: ConnectError", "hr-fast try 2: ConnectError"]}
+{"ts": 1797525198.786, "key": "hr-assistant", "requested": "hr-fast", "served_by": "hr-fast-backup", "fallback": true, "tokens": 416, "in": 395, "out": 21, "rupees": 0.00465, "ms": 1.3, "tried": ["hr-fast: cooling down"]}
+{"ts": 1797525198.788, "key": "hr-assistant", "requested": "hr-smart", "served_by": "hr-fast-backup", "fallback": true, "tokens": 416, "in": 395, "out": 21, "rupees": 0.00465, "ms": 2.6, "tried": ["hr-smart try 1: ConnectError", "hr-smart try 2: ConnectError"]}
+{"ts": 1797525198.79, "key": "intern-test", "requested": "hr-fast", "served_by": "hr-fast-backup", "fallback": true, "tokens": 416, "in": 395, "out": 21, "rupees": 0.00465, "ms": 1.3, "tried": ["hr-fast: cooling down"]}

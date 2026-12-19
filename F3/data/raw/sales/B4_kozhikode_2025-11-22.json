@@ -1,0 +1,472 @@
+{
+ "branch": "KZD",
+ "business_date": "22-11-2025",
+ "bills": [
+  {
+   "bill": "KZD-1122-001",
+   "items": [
+    {
+     "sku": "P02",
+     "name": "Coconut oil 1 L",
+     "qty": 1,
+     "unit_price": 260
+    },
+    {
+     "sku": "P06",
+     "name": "Murukku 250 g",
+     "qty": 4,
+     "unit_price": 80
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-002",
+   "items": [
+    {
+     "sku": "P02",
+     "name": "Coconut oil 1 L",
+     "qty": 2,
+     "unit_price": 260
+    },
+    {
+     "sku": "P08",
+     "name": "Black pepper 100 g",
+     "qty": 4,
+     "unit_price": 120
+    },
+    {
+     "sku": "P04",
+     "name": "Filter coffee 250 g",
+     "qty": 3,
+     "unit_price": 190
+    },
+    {
+     "sku": "P07",
+     "name": "Sambar powder 200 g",
+     "qty": 3,
+     "unit_price": 70
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-003",
+   "items": [
+    {
+     "sku": "P08",
+     "name": "Black pepper 100 g",
+     "qty": 2,
+     "unit_price": 120
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-004",
+   "items": [
+    {
+     "sku": "P01",
+     "name": "Matta rice 5 kg",
+     "qty": 4,
+     "unit_price": 340
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-005",
+   "items": [
+    {
+     "sku": "P05",
+     "name": "Banana chips 200 g",
+     "qty": 1,
+     "unit_price": 95
+    },
+    {
+     "sku": "P01",
+     "name": "Matta rice 5 kg",
+     "qty": 1,
+     "unit_price": 340
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-006",
+   "items": [
+    {
+     "sku": "P05",
+     "name": "Banana chips 200 g",
+     "qty": 2,
+     "unit_price": 95
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-007",
+   "items": [
+    {
+     "sku": "P10",
+     "name": "Jaggery 1 kg",
+     "qty": 2,
+     "unit_price": 110
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-008",
+   "items": [
+    {
+     "sku": "P02",
+     "name": "Coconut oil 1 L",
+     "qty": 4,
+     "unit_price": 260
+    },
+    {
+     "sku": "P06",
+     "name": "Murukku 250 g",
+     "qty": 4,
+     "unit_price": 80
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-009",
+   "items": [
+    {
+     "sku": "P06",
+     "name": "Murukku 250 g",
+     "qty": 1,
+     "unit_price": 80
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-010",
+   "items": [
+    {
+     "sku": "P09",
+     "name": "Toor dal 1 kg",
+     "qty": 1,
+     "unit_price": 165
+    },
+    {
+     "sku": "P06",
+     "name": "Murukku 250 g",
+     "qty": 1,
+     "unit_price": 80
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-011",
+   "items": [
+    {
+     "sku": "P10",
+     "name": "Jaggery 1 kg",
+     "qty": 4,
+     "unit_price": 110
+    },
+    {
+     "sku": "P05",
+     "name": "Banana chips 200 g",
+     "qty": 4,
+     "unit_price": 95
+    },
+    {
+     "sku": "P02",
+     "name": "Coconut oil 1 L",
+     "qty": 4,
+     "unit_price": 260
+    },
+    {
+     "sku": "P01",
+     "name": "Matta rice 5 kg",
+     "qty": 3,
+     "unit_price": 340
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-012",
+   "items": [
+    {
+     "sku": "P09",
+     "name": "Toor dal 1 kg",
+     "qty": 4,
+     "unit_price": 165
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-013",
+   "items": [
+    {
+     "sku": "P02",
+     "name": "Coconut oil 1 L",
+     "qty": 2,
+     "unit_price": 260
+    },
+    {
+     "sku": "P01",
+     "name": "Matta rice 5 kg",
+     "qty": 3,
+     "unit_price": 340
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-014",
+   "items": [
+    {
+     "sku": "P06",
+     "name": "Murukku 250 g",
+     "qty": 2,
+     "unit_price": 80
+    },
+    {
+     "sku": "P01",
+     "name": "Matta rice 5 kg",
+     "qty": 4,
+     "unit_price": 340
+    },
+    {
+     "sku": "P04",
+     "name": "Filter coffee 250 g",
+     "qty": 3,
+     "unit_price": 190
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-015",
+   "items": [
+    {
+     "sku": "P07",
+     "name": "Sambar powder 200 g",
+     "qty": 3,
+     "unit_price": 70
+    },
+    {
+     "sku": "P02",
+     "name": "Coconut oil 1 L",
+     "qty": 2,
+     "unit_price": 260
+    },
+    {
+     "sku": "P06",
+     "name": "Murukku 250 g",
+     "qty": 4,
+     "unit_price": 80
+    },
+    {
+     "sku": "P05",
+     "name": "Banana chips 200 g",
+     "qty": 1,
+     "unit_price": 95
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-016",
+   "items": [
+    {
+     "sku": "P10",
+     "name": "Jaggery 1 kg",
+     "qty": 2,
+     "unit_price": 110
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-017",
+   "items": [
+    {
+     "sku": "P03",
+     "name": "Tea powder 500 g",
+     "qty": 4,
+     "unit_price": 245
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-018",
+   "items": [
+    {
+     "sku": "P09",
+     "name": "Toor dal 1 kg",
+     "qty": 1,
+     "unit_price": 165
+    },
+    {
+     "sku": "P08",
+     "name": "Black pepper 100 g",
+     "qty": 2,
+     "unit_price": 120
+    },
+    {
+     "sku": "P10",
+     "name": "Jaggery 1 kg",
+     "qty": 3,
+     "unit_price": 110
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-019",
+   "items": [
+    {
+     "sku": "P08",
+     "name": "Black pepper 100 g",
+     "qty": 1,
+     "unit_price": 120
+    },
+    {
+     "sku": "P05",
+     "name": "Banana chips 200 g",
+     "qty": 1,
+     "unit_price": 95
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-020",
+   "items": [
+    {
+     "sku": "P10",
+     "name": "Jaggery 1 kg",
+     "qty": 1,
+     "unit_price": 110
+    },
+    {
+     "sku": "P07",
+     "name": "Sambar powder 200 g",
+     "qty": 1,
+     "unit_price": 70
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-021",
+   "items": [
+    {
+     "sku": "P02",
+     "name": "Coconut oil 1 L",
+     "qty": 3,
+     "unit_price": 260
+    },
+    {
+     "sku": "P01",
+     "name": "Matta rice 5 kg",
+     "qty": 1,
+     "unit_price": 340
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-022",
+   "items": [
+    {
+     "sku": "P07",
+     "name": "Sambar powder 200 g",
+     "qty": 4,
+     "unit_price": 70
+    },
+    {
+     "sku": "P09",
+     "name": "Toor dal 1 kg",
+     "qty": 3,
+     "unit_price": 165
+    },
+    {
+     "sku": "P08",
+     "name": "Black pepper 100 g",
+     "qty": 4,
+     "unit_price": 120
+    },
+    {
+     "sku": "P10",
+     "name": "Jaggery 1 kg",
+     "qty": 4,
+     "unit_price": 110
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-023",
+   "items": [
+    {
+     "sku": "P02",
+     "name": "Coconut oil 1 L",
+     "qty": 1,
+     "unit_price": 260
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-024",
+   "items": [
+    {
+     "sku": "P04",
+     "name": "Filter coffee 250 g",
+     "qty": 1,
+     "unit_price": 190
+    },
+    {
+     "sku": "P07",
+     "name": "Sambar powder 200 g",
+     "qty": 3,
+     "unit_price": 70
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-025",
+   "items": [
+    {
+     "sku": "P04",
+     "name": "Filter coffee 250 g",
+     "qty": 4,
+     "unit_price": 190
+    },
+    {
+     "sku": "P08",
+     "name": "Black pepper 100 g",
+     "qty": 1,
+     "unit_price": 120
+    },
+    {
+     "sku": "P10",
+     "name": "Jaggery 1 kg",
+     "qty": 4,
+     "unit_price": 110
+    }
+   ]
+  },
+  {
+   "bill": "KZD-1122-026",
+   "items": [
+    {
+     "sku": "P08",
+     "name": "Black pepper 100 g",
+     "qty": 3,
+     "unit_price": 120
+    },
+    {
+     "sku": "P06",
+     "name": "Murukku 250 g",
+     "qty": 3,
+     "unit_price": 80
+    },
+    {
+     "sku": "P01",
+     "name": "Matta rice 5 kg",
+     "qty": 2,
+     "unit_price": 340
+    },
+    {
+     "sku": "P10",
+     "name": "Jaggery 1 kg",
+     "qty": 2,
+     "unit_price": 110
+    }
+   ]
+  }
+ ]
+}

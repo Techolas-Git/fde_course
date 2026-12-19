@@ -1,0 +1,14 @@
+TAX INVOICE
+Supplier: Puthenpura Paints
+Invoice No: PP-0457
+Invoice Date: 2027-01-28
+Due Date: 2027-02-27
+Bill to: Pachakili Supplies, Kochi
+
+Description | Qty | Rate | Amount
+Exterior emulsion 20 L | 6 | 6850 | 41100
+Primer 20 L | 2 | 3200 | 6400
+
+Subtotal: 47500
+GST 18%: 8550
+Total: 56050

@@ -1,0 +1,69 @@
+# docker compose up --build   →  the HR assistant at http://localhost:8000 + the course model server + Redis
+# Settings come from .env (copy .env.example). No secret is written in this file.
+services:
+  app:
+    build: .
+    ports: ["8000:8000"]
+    env_file: .env
+    environment:
+      MODEL_BASE_URL: http://model:8100/v1      # services find each other by name on compose's network
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      model:
+        condition: service_healthy
+    restart: unless-stopped
+
+  model:
+    build: .
+    command: ["python", "-m", "uvicorn", "gateway.course_model_server:app", "--host", "0.0.0.0", "--port", "8100"]
+    environment:
+      COURSE_MODEL_KEY: ${MODEL_API_KEY:-course-key}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8100/health', timeout=2)"]
+      interval: 10s
+      retries: 3
+    # no "ports": the model server is reachable only inside compose's network, not from your laptop's LAN
+
+  worker:                                       # M8.04: docker compose --profile queue up
+    build: .
+    profiles: ["queue"]
+    command: ["python", "-m", "jobs.worker"]
+    environment:
+      REDIS_URL: redis://redis:6379/0
+    depends_on: [redis]
+    healthcheck: {disable: true}                # no web server: the image's /health check would always fail
+
+  model-b:                                      # M8.08: a second "provider" for fallbacks
+    build: .
+    profiles: ["gateway"]
+    command: ["python", "-m", "uvicorn", "gateway.course_model_server:app", "--host", "0.0.0.0", "--port", "8100"]
+    environment:
+      COURSE_MODEL_KEY: ${MODEL_API_KEY:-course-key}
+    healthcheck:                                # the image checks port 8000; this server listens on 8100
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8100/health', timeout=2)"]
+      interval: 10s
+      retries: 3
+
+  gateway:                                      # M8.08: docker compose --profile gateway up
+    build: .                                    # then set the app's MODEL_BASE_URL=http://gateway:4000/v1
+    profiles: ["gateway"]
+    command: ["python", "-m", "uvicorn", "gateway.gateway_server:app", "--host", "0.0.0.0", "--port", "4000"]
+    environment:
+      PROVIDER_A_URL: http://model:8100/v1
+      PROVIDER_A_KEY: ${MODEL_API_KEY:-course-key}
+      PROVIDER_B_URL: http://model-b:8100/v1
+      PROVIDER_B_KEY: ${MODEL_API_KEY:-course-key}
+      LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY:?set LITELLM_MASTER_KEY in .env}
+      SPEND_LOG: /tmp/spend.jsonl
+    depends_on: [model, model-b]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:4000/health', timeout=2)"]
+      interval: 10s
+      retries: 3
+
+  redis:
+    image: redis:7-alpine
+    volumes: ["redis-data:/data"]               # a named volume: data survives 'docker compose down'
+
+volumes:
+  redis-data:

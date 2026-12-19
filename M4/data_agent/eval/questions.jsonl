@@ -1,0 +1,10 @@
+{"id": 1, "q": "Which branch sold the most in December 2025?", "type": "text", "answer": "MG Road", "note": "Kochi – MG Road, ₹1,53,845"}
+{"id": 2, "q": "What was the total revenue of the whole chain in 2025?", "type": "number", "answer": 6686555, "note": "₹66,86,555"}
+{"id": 3, "q": "How many products are in the Spices category?", "type": "number", "answer": 3}
+{"id": 4, "q": "Which product sold the most units in 2025?", "type": "text", "answer": "Dishwash bar", "note": "4,441 units; Tea powder is close behind with 4,424"}
+{"id": 5, "q": "What was the Thrissur branch's revenue in March 2025?", "type": "number", "answer": 82280, "note": "₹82,280 (all 31 days)"}
+{"id": 6, "q": "Which month of 2025 had the highest revenue for the chain?", "type": "text", "answer": "August", "note": "August 2025, ₹7,50,830"}
+{"id": 7, "q": "How many sales did the Kottayam branch record in 2025?", "type": "number", "answer": 1641}
+{"id": 8, "q": "What percentage of 2025 revenue came from Groceries?", "type": "number", "answer": 26.2, "tolerance": 0.2}
+{"id": 9, "q": "Which category earned the least in 2025?", "type": "text", "answer": "Snacks", "note": "₹4,95,450"}
+{"id": 10, "q": "Kakkanad branch-il November-il ethra sale aayi?", "type": "number", "answer": 107080, "note": "Manglish: how much did Kakkanad sell in November? ₹1,07,080"}

@@ -1,0 +1,13 @@
+{"_note": "Course-made snapshot of the same learner's GitHub after cleanup.",
+ "profile_readme": "# Arjun Nair\nJunior AI engineer: LLM apps with evals, tracing and cost limits. Portfolio: https://arjun-example.github.io",
+ "pinned": [
+  {"name": "admissions-assistant", "description": "Capstone: 3 agents with counsellor approval (course-made partner case)",
+   "files": ["README.md", "LICENSE", "app/main.py", ".env.example", "evals/golden.jsonl"],
+   "readme": "# Admissions assistant\nCapstone for a course-made partner case (an education centre).\nLive: https://admissions-demo.example.com\n2-minute video: https://example.com/video1\n\n## Evals\nFacts right on 40 of 40 golden cases; 0 promises; 37 of 37 follow-ups approved first.\n"},
+  {"name": "hr-assistant", "description": "Production launch to 12 real users",
+   "files": ["README.md", "LICENSE", "Dockerfile", "app.py"],
+   "readme": "# HR policy assistant\nLive: https://hr-demo.example.com\nVideo: https://example.com/video3\n\n## Evals\n50-question golden set: 46 correct; p95 2.3 s.\n"},
+  {"name": "city-guide", "description": "RAG travel guide with citations",
+   "files": ["README.md", "LICENSE", "app.py"],
+   "readme": "# City travel guide\nLive: https://guide-demo.example.com\nVideo: https://example.com/video4\n\n## Evals\nAccuracy 62% -> 88% on 50 questions after fixing chunking.\n"}
+ ]}

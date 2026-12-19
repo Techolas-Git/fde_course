@@ -1,0 +1,7 @@
+{"agreed_with": "Lakshmi Nair, HR head (course character), from the success metric agreed at kick-off",
+ "success_metric": "9 in 10 staff questions answered correctly with a correct citation; nothing shown that the asker may not see; answers in under 5 seconds",
+ "correct_with_citation": 0.90,
+ "refused_when_should": 1.0,
+ "faithfulness": 0.95,
+ "p90_latency_s": 5.0,
+ "rs_per_question": 0.05}

@@ -1,0 +1,839 @@
+{"text": "Ordered banana chips last week. stale.", "label": "negative", "lang": "en"}
+{"text": "Fish pickle chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered mango pickle last week. okay.", "label": "neutral", "lang": "en"}
+{"text": "The halwa was alright.", "label": "neutral", "lang": "en"}
+{"text": "Cardamom mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered set mundu last week. the worst.", "label": "negative", "lang": "en"}
+{"text": "Far too salty! The fish pickle reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kasavu saree valare mosham, Kozhikode il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The honey was broken and old.", "label": "negative", "lang": "en"}
+{"text": "Coconut oil chalippu manam, Alappuzha il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Halwa kollilla, Alappuzha il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The kasavu saree was stale.", "label": "negative", "lang": "en"}
+{"text": "Ordered cardamom last week. stale.", "label": "negative", "lang": "en"}
+{"text": "The best I have bought! The kasavu saree reached Palakkad in 2 days.", "label": "positive", "lang": "en"}
+{"text": "The best I have bought! The coconut oil reached Alappuzha in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Mango pickle average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Halwa theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered filter coffee last week. stale.", "label": "negative", "lang": "en"}
+{"text": "The Munnar tea was nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Coconut oil special onnum illa, Palakkad il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Fish pickle nalla fresh, Kottayam il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The pepper was decent.", "label": "neutral", "lang": "en"}
+{"text": "Fish pickle photo pole thanne, Kottayam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Mango pickle theekkedilla, Kozhikode il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "The Munnar tea was decent.", "label": "neutral", "lang": "en"}
+{"text": "Jackfruit chips mosham, Kozhikode il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Decent! The fish pickle reached Kottayam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered jackfruit chips last week. fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "Coconut oil ok aanu, Kannur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha cardamom vaangi, adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Munnar tea chalippu manam, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Not as shown in the photo! The matta rice reached Kollam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Set mundu mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Cardamom kidilan, Kannur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered Munnar tea last week. loved it.", "label": "positive", "lang": "en"}
+{"text": "Masala chai mosham, Kollam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The coconut oil was decent.", "label": "neutral", "lang": "en"}
+{"text": "The fish pickle was worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Ordered coconut oil last week. nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Coconut oil kollilla, Kollam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered matta rice last week. as described.", "label": "neutral", "lang": "en"}
+{"text": "Kasavu saree sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "The mango pickle was the same as the local shop.", "label": "neutral", "lang": "en"}
+{"text": "Decent! The filter coffee reached Thrissur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha Munnar tea vaangi, theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "The coconut oil was very disappointing.", "label": "negative", "lang": "en"}
+{"text": "Coconut oil pottiyirunnu, Kochi il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Set mundu mosham, Alappuzha il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Halwa super aanu.", "label": "positive", "lang": "manglish"}
+{"text": "Loved it! The Munnar tea reached Kottayam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Filter coffee photo pole thanne.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha banana chips vaangi, waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "The mango pickle was far too salty.", "label": "negative", "lang": "en"}
+{"text": "The mango pickle was the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "Honey kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "Far too salty! The honey reached Kochi in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Honey kollilla, Kollam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Filter coffee kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Banana chips adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha halwa vaangi, valare mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Honey super aanu, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Set mundu pottiyirunnu, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha coconut oil vaangi, pora.", "label": "negative", "lang": "manglish"}
+{"text": "As described! The cardamom reached Palakkad in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered mango pickle last week. nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha coconut oil vaangi, ok aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "The cardamom was the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "Honey average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "The worst! The jackfruit chips reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Nothing special! The masala chai reached Kottayam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered pepper last week. the worst.", "label": "negative", "lang": "en"}
+{"text": "Not as shown in the photo! The masala chai reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Jackfruit chips photo pole thanne, Thrissur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered pepper last week. as described.", "label": "neutral", "lang": "en"}
+{"text": "Ordered filter coffee last week. excellent.", "label": "positive", "lang": "en"}
+{"text": "Ordered masala chai last week. worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Set mundu ok aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha mango pickle vaangi, kollam.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha fish pickle vaangi, average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered honey last week. alright.", "label": "neutral", "lang": "en"}
+{"text": "Filter coffee pottiyirunnu.", "label": "negative", "lang": "manglish"}
+{"text": "Jackfruit chips paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered jackfruit chips last week. alright.", "label": "neutral", "lang": "en"}
+{"text": "Loved it! The banana chips reached Kottayam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Fish pickle waste aayi, Palakkad il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Nothing special! The honey reached Kozhikode in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered pepper last week. bad quality.", "label": "negative", "lang": "en"}
+{"text": "Pepper kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Coconut oil nalla fresh, Kannur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Fish pickle kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Coconut oil pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Kasavu saree average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "The masala chai was okay.", "label": "neutral", "lang": "en"}
+{"text": "Ordered set mundu last week. loved it.", "label": "positive", "lang": "en"}
+{"text": "The jackfruit chips was okay.", "label": "neutral", "lang": "en"}
+{"text": "Decent! The jackfruit chips reached Kochi in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Worth every rupee! The halwa reached Kozhikode in 2 days.", "label": "positive", "lang": "en"}
+{"text": "The matta rice was bad quality.", "label": "negative", "lang": "en"}
+{"text": "Mango pickle kollam, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered filter coffee last week. far too salty.", "label": "negative", "lang": "en"}
+{"text": "The fish pickle was okay.", "label": "neutral", "lang": "en"}
+{"text": "Set mundu average aanu, Palakkad il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kasavu saree chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "Banana chips ok aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Masala chai pottiyirunnu.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha fish pickle vaangi, pora.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha masala chai vaangi, price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered Munnar tea last week. okay.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha cardamom vaangi, nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "Halwa nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "The worst! The jackfruit chips reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "As described! The honey reached Kollam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The halwa was the same as the local shop.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha halwa vaangi, nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "The pepper was bad quality.", "label": "negative", "lang": "en"}
+{"text": "Not as shown in the photo! The coconut oil reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Cardamom chalippu manam, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Coconut oil adipoli, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The coconut oil was nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Fish pickle kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "The jackfruit chips was average.", "label": "neutral", "lang": "en"}
+{"text": "Filter coffee waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered masala chai last week. nothing special.", "label": "neutral", "lang": "en"}
+{"text": "The matta rice was a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Decent! The matta rice reached Palakkad in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The fish pickle was very disappointing.", "label": "negative", "lang": "en"}
+{"text": "Munnar tea nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "Filter coffee adipoli, Kottayam il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The same as the local shop! The banana chips reached Palakkad in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered fish pickle last week. great quality.", "label": "positive", "lang": "en"}
+{"text": "Set mundu chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "Set mundu kuzhappamilla, Palakkad il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Fine for the price! The filter coffee reached Alappuzha in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The matta rice was fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "Ordered jackfruit chips last week. the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "Not as shown in the photo! The halwa reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "As described! The matta rice reached Kollam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The filter coffee was fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "Fish pickle nalla fresh, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha coconut oil vaangi, nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "Coconut oil average aanu, Kottayam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "The cardamom was as described.", "label": "neutral", "lang": "en"}
+{"text": "Banana chips poli saanam, Alappuzha il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The matta rice was far too salty.", "label": "negative", "lang": "en"}
+{"text": "Halwa special onnum illa.", "label": "neutral", "lang": "manglish"}
+{"text": "Matta rice sadharana, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Halwa waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Munnar tea theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "The Munnar tea was excellent.", "label": "positive", "lang": "en"}
+{"text": "The banana chips was the same as the local shop.", "label": "neutral", "lang": "en"}
+{"text": "Far too salty! The halwa reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Filter coffee waste aayi, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Set mundu valare mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Banana chips mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Matta rice average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered set mundu last week. superb.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha mango pickle vaangi, nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Worth every rupee! The halwa reached Kollam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Fish pickle super aanu, Alappuzha il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Alright! The banana chips reached Kochi in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The banana chips was worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha matta rice vaangi, paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "Fish pickle mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha pepper vaangi, kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Banana chips nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered masala chai last week. not as shown in the photo.", "label": "negative", "lang": "en"}
+{"text": "Ordered halwa last week. the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "The Munnar tea was the same as the local shop.", "label": "neutral", "lang": "en"}
+{"text": "Excellent! The Munnar tea reached Thrissur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Ordered honey last week. very tasty.", "label": "positive", "lang": "en"}
+{"text": "The jackfruit chips was nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Ordered halwa last week. very disappointing.", "label": "negative", "lang": "en"}
+{"text": "Great quality! The jackfruit chips reached Kottayam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Munnar tea kidilan, Kollam il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "As described! The Munnar tea reached Kollam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered cardamom last week. the worst.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha kasavu saree vaangi, kollam.", "label": "positive", "lang": "manglish"}
+{"text": "The banana chips was stale.", "label": "negative", "lang": "en"}
+{"text": "The cardamom was loved it.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha kasavu saree vaangi, poli saanam.", "label": "positive", "lang": "manglish"}
+{"text": "Honey waste aayi, Thrissur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Fish pickle pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Kasavu saree kuzhappamilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Set mundu average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered mango pickle last week. very tasty.", "label": "positive", "lang": "en"}
+{"text": "Filter coffee average aanu, Thrissur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha mango pickle vaangi, chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "The jackfruit chips was far too salty.", "label": "negative", "lang": "en"}
+{"text": "The same as the local shop! The Munnar tea reached Thrissur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Worth every rupee! The halwa reached Palakkad in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha matta rice vaangi, kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha banana chips vaangi, paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha honey vaangi, chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "Matta rice mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Banana chips pottiyirunnu.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha set mundu vaangi, pora.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered jackfruit chips last week. a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha halwa vaangi, pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Fish pickle special onnum illa, Thrissur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Decent! The fish pickle reached Kannur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Great quality! The mango pickle reached Kannur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Not as shown in the photo! The coconut oil reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha halwa vaangi, photo pole thanne.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha matta rice vaangi, nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Okay! The honey reached Kannur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered pepper last week. broken and old.", "label": "negative", "lang": "en"}
+{"text": "The Munnar tea was very tasty.", "label": "positive", "lang": "en"}
+{"text": "The filter coffee was very tasty.", "label": "positive", "lang": "en"}
+{"text": "Jackfruit chips mosham.", "label": "negative", "lang": "manglish"}
+{"text": "The coconut oil was the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "Filter coffee chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "The pepper was fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "The fish pickle was the worst.", "label": "negative", "lang": "en"}
+{"text": "Ordered set mundu last week. very tasty.", "label": "positive", "lang": "en"}
+{"text": "Coconut oil pazhaya saadhanam, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha halwa vaangi, chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered matta rice last week. broken and old.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha coconut oil vaangi, kollam.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered fish pickle last week. nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Ordered banana chips last week. very disappointing.", "label": "negative", "lang": "en"}
+{"text": "Fish pickle photo pole thanne, Palakkad il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha pepper vaangi, pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Okay! The jackfruit chips reached Kochi in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Cardamom paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered jackfruit chips last week. very disappointing.", "label": "negative", "lang": "en"}
+{"text": "Really fresh! The filter coffee reached Kannur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "The same as the local shop! The kasavu saree reached Kottayam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Jackfruit chips theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered set mundu last week. okay.", "label": "neutral", "lang": "en"}
+{"text": "Ordered banana chips last week. alright.", "label": "neutral", "lang": "en"}
+{"text": "Mango pickle pora.", "label": "negative", "lang": "manglish"}
+{"text": "Munnar tea kollam, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The set mundu was worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Ordered banana chips last week. superb.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha mango pickle vaangi, adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Mango pickle kollam.", "label": "positive", "lang": "manglish"}
+{"text": "Cardamom pottiyirunnu, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, special onnum illa.", "label": "neutral", "lang": "manglish"}
+{"text": "The coconut oil was a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Honey kollam, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Honey pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Okay! The masala chai reached Kannur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The matta rice was as described.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha banana chips vaangi, price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "Munnar tea adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered banana chips last week. great quality.", "label": "positive", "lang": "en"}
+{"text": "Matta rice valare mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Set mundu adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha Munnar tea vaangi, sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "Banana chips sadharana, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered honey last week. far too salty.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha filter coffee vaangi, paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "The worst! The mango pickle reached Kochi in 2 days.", "label": "negative", "lang": "en"}
+{"text": "The cardamom was really fresh.", "label": "positive", "lang": "en"}
+{"text": "Really fresh! The kasavu saree reached Alappuzha in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Banana chips average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Filter coffee kidilan, Kannur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Banana chips kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered coconut oil last week. okay.", "label": "neutral", "lang": "en"}
+{"text": "Masala chai nalla taste, Palakkad il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The jackfruit chips was the worst.", "label": "negative", "lang": "en"}
+{"text": "The best I have bought! The coconut oil reached Kochi in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Cardamom special onnum illa.", "label": "neutral", "lang": "manglish"}
+{"text": "Set mundu nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Mango pickle adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered fish pickle last week. superb.", "label": "positive", "lang": "en"}
+{"text": "Average! The jackfruit chips reached Kannur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Jackfruit chips valare mosham, Kozhikode il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha halwa vaangi, super aanu.", "label": "positive", "lang": "manglish"}
+{"text": "Decent! The banana chips reached Kollam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "A waste of money! The banana chips reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Ordered set mundu last week. average.", "label": "neutral", "lang": "en"}
+{"text": "Jackfruit chips adipoli, Alappuzha il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Munnar tea chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "Munnar tea mosham, Palakkad il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The halwa was fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "The best I have bought! The kasavu saree reached Kottayam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Halwa average aanu, Kottayam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Fish pickle nalla taste, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Fish pickle photo pole thanne, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Cardamom nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha set mundu vaangi, kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha matta rice vaangi, photo pole thanne.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered kasavu saree last week. great quality.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha honey vaangi, pora.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered honey last week. nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Ordered cardamom last week. excellent.", "label": "positive", "lang": "en"}
+{"text": "Honey special onnum illa, Alappuzha il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Jackfruit chips valare mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha coconut oil vaangi, kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha mango pickle vaangi, special onnum illa.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, kollam.", "label": "positive", "lang": "manglish"}
+{"text": "The halwa was nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Masala chai waste aayi, Kozhikode il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The same as the local shop! The matta rice reached Kottayam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered mango pickle last week. alright.", "label": "neutral", "lang": "en"}
+{"text": "Masala chai adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Kasavu saree pora, Palakkad il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Decent! The honey reached Kochi in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha set mundu vaangi, special onnum illa.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered matta rice last week. nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Halwa kollilla, Palakkad il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Great quality! The cardamom reached Alappuzha in 2 days.", "label": "positive", "lang": "en"}
+{"text": "The worst! The jackfruit chips reached Kochi in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Halwa average aanu, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "The banana chips was okay.", "label": "neutral", "lang": "en"}
+{"text": "Mango pickle kollilla, Thrissur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Worth every rupee! The fish pickle reached Palakkad in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Jackfruit chips theekkedilla, Kollam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha fish pickle vaangi, nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered halwa last week. worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Not as shown in the photo! The matta rice reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Nothing special! The pepper reached Kochi in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The worst! The banana chips reached Kochi in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Pepper photo pole thanne, Kollam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "The coconut oil was really fresh.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha masala chai vaangi, sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered halwa last week. broken and old.", "label": "negative", "lang": "en"}
+{"text": "Ordered cardamom last week. bad quality.", "label": "negative", "lang": "en"}
+{"text": "Great quality! The masala chai reached Kollam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Fish pickle average aanu, Alappuzha il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Filter coffee valare mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Average! The coconut oil reached Kollam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Jackfruit chips pora.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "The jackfruit chips was a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Broken and old! The matta rice reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Very disappointing! The kasavu saree reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kasavu saree adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Jackfruit chips kuzhappamilla, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha matta rice vaangi, valare mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Nothing special! The mango pickle reached Kozhikode in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered Munnar tea last week. excellent.", "label": "positive", "lang": "en"}
+{"text": "The jackfruit chips was not as shown in the photo.", "label": "negative", "lang": "en"}
+{"text": "Ordered pepper last week. the same as the local shop.", "label": "neutral", "lang": "en"}
+{"text": "The coconut oil was very tasty.", "label": "positive", "lang": "en"}
+{"text": "The coconut oil was as described.", "label": "neutral", "lang": "en"}
+{"text": "Munnar tea nalla taste, Palakkad il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Loved it! The jackfruit chips reached Kozhikode in 2 days.", "label": "positive", "lang": "en"}
+{"text": "The cardamom was not as shown in the photo.", "label": "negative", "lang": "en"}
+{"text": "Ordered mango pickle last week. a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Ordered kasavu saree last week. very tasty.", "label": "positive", "lang": "en"}
+{"text": "Fish pickle super aanu, Kannur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered fish pickle last week. decent.", "label": "neutral", "lang": "en"}
+{"text": "The fish pickle was average.", "label": "neutral", "lang": "en"}
+{"text": "Average! The Munnar tea reached Kozhikode in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Cardamom pora, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered Munnar tea last week. alright.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha filter coffee vaangi, waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "The honey was nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Ordered masala chai last week. the worst.", "label": "negative", "lang": "en"}
+{"text": "Ordered masala chai last week. okay.", "label": "neutral", "lang": "en"}
+{"text": "Honey sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered set mundu last week. a waste of money.", "label": "negative", "lang": "en"}
+{"text": "The filter coffee was bad quality.", "label": "negative", "lang": "en"}
+{"text": "Masala chai average aanu, Thrissur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered masala chai last week. superb.", "label": "positive", "lang": "en"}
+{"text": "The masala chai was loved it.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha coconut oil vaangi, theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Matta rice mosham, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Matta rice waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "As described! The kasavu saree reached Kollam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha cardamom vaangi, price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "Average! The fish pickle reached Palakkad in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Worth every rupee! The halwa reached Kannur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Pepper kuzhappamilla, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Cardamom paisa muthal, Palakkad il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Banana chips super aanu.", "label": "positive", "lang": "manglish"}
+{"text": "Munnar tea pora, Kochi il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Fine for the price! The coconut oil reached Kannur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Superb! The filter coffee reached Kottayam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Ordered banana chips last week. decent.", "label": "neutral", "lang": "en"}
+{"text": "Bad quality! The masala chai reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha fish pickle vaangi, sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "A waste of money! The Munnar tea reached Kollam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Filter coffee nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "Very disappointing! The matta rice reached Kochi in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Bad quality! The pepper reached Kannur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Very disappointing! The masala chai reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha Munnar tea vaangi, waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered fish pickle last week. the worst.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha pepper vaangi, photo pole thanne.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered masala chai last week. very disappointing.", "label": "negative", "lang": "en"}
+{"text": "The filter coffee was a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha kasavu saree vaangi, mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Excellent! The kasavu saree reached Alappuzha in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha matta rice vaangi, sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "Kasavu saree photo pole thanne.", "label": "neutral", "lang": "manglish"}
+{"text": "Fish pickle paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha filter coffee vaangi, kollam.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha set mundu vaangi, kuzhappamilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Masala chai kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "Masala chai theekkedilla, Kottayam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha Munnar tea vaangi, kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Very tasty! The kasavu saree reached Kannur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Ordered cardamom last week. as described.", "label": "neutral", "lang": "en"}
+{"text": "Loved it! The jackfruit chips reached Thrissur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Ordered banana chips last week. the worst.", "label": "negative", "lang": "en"}
+{"text": "The coconut oil was average.", "label": "neutral", "lang": "en"}
+{"text": "Worth every rupee! The filter coffee reached Palakkad in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Cardamom ok aanu, Alappuzha il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered filter coffee last week. superb.", "label": "positive", "lang": "en"}
+{"text": "Ordered mango pickle last week. worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Fine for the price! The masala chai reached Kannur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The same as the local shop! The set mundu reached Kochi in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered cardamom last week. far too salty.", "label": "negative", "lang": "en"}
+{"text": "Munnar tea price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "Filter coffee paisa muthal, Kannur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Jackfruit chips sadharana, Kottayam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kasavu saree pora.", "label": "negative", "lang": "manglish"}
+{"text": "Very disappointing! The matta rice reached Palakkad in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Ordered cardamom last week. superb.", "label": "positive", "lang": "en"}
+{"text": "The halwa was a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha Munnar tea vaangi, nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "Jackfruit chips waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Stale! The fish pickle reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Mango pickle ok aanu, Alappuzha il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Coconut oil nalla taste, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha Munnar tea vaangi, super aanu.", "label": "positive", "lang": "manglish"}
+{"text": "The best I have bought! The matta rice reached Kottayam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Broken and old! The masala chai reached Alappuzha in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Ordered honey last week. loved it.", "label": "positive", "lang": "en"}
+{"text": "The Munnar tea was superb.", "label": "positive", "lang": "en"}
+{"text": "Superb! The jackfruit chips reached Kannur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Ordered masala chai last week. bad quality.", "label": "negative", "lang": "en"}
+{"text": "As described! The fish pickle reached Thrissur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Munnar tea photo pole thanne, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha banana chips vaangi, mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha set mundu vaangi, theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "The best I have bought! The fish pickle reached Palakkad in 2 days.", "label": "positive", "lang": "en"}
+{"text": "The kasavu saree was as described.", "label": "neutral", "lang": "en"}
+{"text": "Fish pickle poli saanam, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The jackfruit chips was worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Fish pickle kollam.", "label": "positive", "lang": "manglish"}
+{"text": "Jackfruit chips pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Excellent! The set mundu reached Kottayam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Ordered honey last week. as described.", "label": "neutral", "lang": "en"}
+{"text": "The mango pickle was alright.", "label": "neutral", "lang": "en"}
+{"text": "Set mundu super aanu, Palakkad il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Stale! The masala chai reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Bad quality! The banana chips reached Palakkad in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Filter coffee ok aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered banana chips last week. nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Ordered banana chips last week. the same as the local shop.", "label": "neutral", "lang": "en"}
+{"text": "Masala chai kidilan, Kottayam il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha banana chips vaangi, nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered honey last week. not as shown in the photo.", "label": "negative", "lang": "en"}
+{"text": "Set mundu pottiyirunnu, Kochi il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered halwa last week. the worst.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha filter coffee vaangi, mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha honey vaangi, kuzhappamilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Banana chips special onnum illa, Kollam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Matta rice price nu ok, Kannur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered set mundu last week. not as shown in the photo.", "label": "negative", "lang": "en"}
+{"text": "Broken and old! The jackfruit chips reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Ordered fish pickle last week. the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "Kasavu saree price nu ok, Kottayam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Jackfruit chips nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered mango pickle last week. broken and old.", "label": "negative", "lang": "en"}
+{"text": "Great quality! The banana chips reached Kochi in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Pepper theekkedilla, Kannur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha cardamom vaangi, pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "The Munnar tea was okay.", "label": "neutral", "lang": "en"}
+{"text": "Coconut oil kollam, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Kasavu saree kuzhappamilla, Palakkad il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "The filter coffee was very disappointing.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "Bad quality! The mango pickle reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kasavu saree nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "As described! The pepper reached Kannur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Honey pazhaya saadhanam, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Matta rice kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "The fish pickle was great quality.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha honey vaangi, nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "The set mundu was great quality.", "label": "positive", "lang": "en"}
+{"text": "Ordered pepper last week. not as shown in the photo.", "label": "negative", "lang": "en"}
+{"text": "Kasavu saree price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "Pepper pottiyirunnu, Thrissur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The honey was fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "Fish pickle chalippu manam, Kochi il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha masala chai vaangi, poli saanam.", "label": "positive", "lang": "manglish"}
+{"text": "Coconut oil chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "The mango pickle was okay.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha filter coffee vaangi, kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered fish pickle last week. average.", "label": "neutral", "lang": "en"}
+{"text": "Excellent! The halwa reached Thrissur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Bad quality! The honey reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "The halwa was bad quality.", "label": "negative", "lang": "en"}
+{"text": "Pepper pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Great quality! The coconut oil reached Kannur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "The cardamom was excellent.", "label": "positive", "lang": "en"}
+{"text": "Ordered masala chai last week. alright.", "label": "neutral", "lang": "en"}
+{"text": "Masala chai special onnum illa, Kozhikode il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "A waste of money! The honey reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "A waste of money! The kasavu saree reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "The banana chips was really fresh.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha masala chai vaangi, ok aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "The Munnar tea was not as shown in the photo.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha pepper vaangi, special onnum illa.", "label": "neutral", "lang": "manglish"}
+{"text": "Munnar tea poli saanam.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered masala chai last week. stale.", "label": "negative", "lang": "en"}
+{"text": "Kasavu saree waste aayi, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The set mundu was alright.", "label": "neutral", "lang": "en"}
+{"text": "As described! The mango pickle reached Alappuzha in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered jackfruit chips last week. very tasty.", "label": "positive", "lang": "en"}
+{"text": "Ordered mango pickle last week. superb.", "label": "positive", "lang": "en"}
+{"text": "Average! The cardamom reached Kochi in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Alright! The masala chai reached Thrissur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Jackfruit chips kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "The pepper was average.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha masala chai vaangi, average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Mango pickle pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha filter coffee vaangi, pora.", "label": "negative", "lang": "manglish"}
+{"text": "Mango pickle price nu ok, Alappuzha il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Jackfruit chips kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Great quality! The banana chips reached Kozhikode in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Fish pickle chalippu manam, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered cardamom last week. decent.", "label": "neutral", "lang": "en"}
+{"text": "Masala chai valare mosham, Palakkad il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered jackfruit chips last week. the same as the local shop.", "label": "neutral", "lang": "en"}
+{"text": "Cardamom kuzhappamilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Alright! The banana chips reached Kozhikode in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Bad quality! The halwa reached Palakkad in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Honey super aanu, Palakkad il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Jackfruit chips poli saanam.", "label": "positive", "lang": "manglish"}
+{"text": "Kasavu saree kollam, Kollam il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Honey kidilan, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha filter coffee vaangi, kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered set mundu last week. worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Munnar tea paisa muthal, Kozhikode il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Pepper valare mosham, Palakkad il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Great quality! The banana chips reached Palakkad in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Halwa waste aayi, Thrissur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The kasavu saree was the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "The filter coffee was the same as the local shop.", "label": "neutral", "lang": "en"}
+{"text": "The banana chips was as described.", "label": "neutral", "lang": "en"}
+{"text": "Ordered matta rice last week. decent.", "label": "neutral", "lang": "en"}
+{"text": "Superb! The Munnar tea reached Thrissur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Okay! The kasavu saree reached Thrissur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Set mundu paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "The Munnar tea was the worst.", "label": "negative", "lang": "en"}
+{"text": "Mango pickle kollilla, Kozhikode il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Honey price nu ok, Palakkad il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Cardamom nalla taste, Kannur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The filter coffee was broken and old.", "label": "negative", "lang": "en"}
+{"text": "Far too salty! The Munnar tea reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Set mundu theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "The best I have bought! The honey reached Kochi in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Alright! The matta rice reached Kozhikode in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Honey chalippu manam, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Bad quality! The mango pickle reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Stale! The fish pickle reached Palakkad in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha coconut oil vaangi, price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "The cardamom was worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "As described! The mango pickle reached Kollam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha mango pickle vaangi, poli saanam.", "label": "positive", "lang": "manglish"}
+{"text": "The masala chai was bad quality.", "label": "negative", "lang": "en"}
+{"text": "Jackfruit chips nalla fresh, Kozhikode il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Mango pickle pazhaya saadhanam, Palakkad il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Matta rice nalla taste, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Munnar tea poli saanam, Kozhikode il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The fish pickle was as described.", "label": "neutral", "lang": "en"}
+{"text": "Fish pickle valare mosham, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Halwa chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "The same as the local shop! The matta rice reached Kochi in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Halwa average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Coconut oil sadharana, Thrissur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered set mundu last week. really fresh.", "label": "positive", "lang": "en"}
+{"text": "Filter coffee adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Cardamom price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered honey last week. the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "Ordered halwa last week. loved it.", "label": "positive", "lang": "en"}
+{"text": "Banana chips price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "The fish pickle was alright.", "label": "neutral", "lang": "en"}
+{"text": "Jackfruit chips average aanu, Thrissur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Far too salty! The honey reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Coconut oil nalla taste, Kannur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Pepper kidilan, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Cardamom waste aayi, Alappuzha il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Banana chips kuzhappamilla, Kozhikode il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Masala chai pora, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Filter coffee nalla taste, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The honey was superb.", "label": "positive", "lang": "en"}
+{"text": "Cardamom super aanu, Alappuzha il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Kasavu saree nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "As described! The coconut oil reached Alappuzha in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Honey theekkedilla, Kannur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "The kasavu saree was broken and old.", "label": "negative", "lang": "en"}
+{"text": "The matta rice was superb.", "label": "positive", "lang": "en"}
+{"text": "Stale! The jackfruit chips reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Jackfruit chips poli saanam, Alappuzha il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha cardamom vaangi, mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered cardamom last week. loved it.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha coconut oil vaangi, nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Banana chips waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Far too salty! The mango pickle reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Ordered mango pickle last week. the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "Decent! The set mundu reached Kozhikode in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The filter coffee was really fresh.", "label": "positive", "lang": "en"}
+{"text": "Munnar tea kuzhappamilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Mango pickle valare mosham, Kannur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The matta rice was worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Masala chai kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Coconut oil photo pole thanne.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha halwa vaangi, sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered coconut oil last week. a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Banana chips poli saanam, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered pepper last week. a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha honey vaangi, paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "Kasavu saree paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "Fish pickle poli saanam.", "label": "positive", "lang": "manglish"}
+{"text": "Fine for the price! The honey reached Kollam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The pepper was very tasty.", "label": "positive", "lang": "en"}
+{"text": "The same as the local shop! The mango pickle reached Kottayam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha filter coffee vaangi, adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Banana chips chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "Jackfruit chips nalla taste, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The Munnar tea was bad quality.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha masala chai vaangi, nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "The mango pickle was nothing special.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha honey vaangi, ok aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Average! The honey reached Kottayam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Masala chai price nu ok, Alappuzha il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Matta rice kollilla, Palakkad il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Cardamom kidilan, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The honey was okay.", "label": "neutral", "lang": "en"}
+{"text": "Stale! The kasavu saree reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Not as shown in the photo! The masala chai reached Kannur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha masala chai vaangi, pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "The filter coffee was decent.", "label": "neutral", "lang": "en"}
+{"text": "The same as the local shop! The cardamom reached Thrissur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Worth every rupee! The kasavu saree reached Thrissur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Halwa poli saanam.", "label": "positive", "lang": "manglish"}
+{"text": "Mango pickle kollilla, Alappuzha il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The masala chai was worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "Decent! The jackfruit chips reached Kozhikode in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Set mundu waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Matta rice pora, Thrissur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered kasavu saree last week. the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha set mundu vaangi, super aanu.", "label": "positive", "lang": "manglish"}
+{"text": "Banana chips average aanu, Kozhikode il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Mango pickle valare mosham, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The worst! The matta rice reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha pepper vaangi, theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Really fresh! The honey reached Kannur in 2 days.", "label": "positive", "lang": "en"}
+{"text": "The set mundu was okay.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "Jackfruit chips pazhaya saadhanam, Kollam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Jackfruit chips average aanu, Kottayam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha fish pickle vaangi, price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "As described! The mango pickle reached Palakkad in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The worst! The fish pickle reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Decent! The cardamom reached Palakkad in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Mango pickle kuzhappamilla, Kollam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Matta rice nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha fish pickle vaangi, pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Alright! The halwa reached Kollam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The set mundu was really fresh.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha mango pickle vaangi, pora.", "label": "negative", "lang": "manglish"}
+{"text": "Banana chips sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "Matta rice valare mosham, Kozhikode il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The jackfruit chips was alright.", "label": "neutral", "lang": "en"}
+{"text": "Fish pickle kollam, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered kasavu saree last week. excellent.", "label": "positive", "lang": "en"}
+{"text": "Ordered pepper last week. very tasty.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha honey vaangi, adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha pepper vaangi, kuzhappamilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Coconut oil paisa muthal, Palakkad il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Loved it! The kasavu saree reached Palakkad in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Ordered cardamom last week. great quality.", "label": "positive", "lang": "en"}
+{"text": "Mango pickle photo pole thanne, Kozhikode il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered halwa last week. far too salty.", "label": "negative", "lang": "en"}
+{"text": "Coconut oil waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Kasavu saree pottiyirunnu, Thrissur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Average! The masala chai reached Kannur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The kasavu saree was very tasty.", "label": "positive", "lang": "en"}
+{"text": "The pepper was excellent.", "label": "positive", "lang": "en"}
+{"text": "Honey kollam.", "label": "positive", "lang": "manglish"}
+{"text": "The masala chai was decent.", "label": "neutral", "lang": "en"}
+{"text": "Honey kollam, Kottayam il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Set mundu sadharana, Kollam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered coconut oil last week. as described.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha set mundu vaangi, average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Loved it! The coconut oil reached Palakkad in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha halwa vaangi, kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha masala chai vaangi, adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha Munnar tea vaangi, nalla taste.", "label": "positive", "lang": "manglish"}
+{"text": "Very disappointing! The pepper reached Kollam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Coconut oil price nu ok, Alappuzha il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Jackfruit chips mosham, Thrissur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered filter coffee last week. fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "The filter coffee was superb.", "label": "positive", "lang": "en"}
+{"text": "The fish pickle was broken and old.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha cardamom vaangi, paisa muthal.", "label": "positive", "lang": "manglish"}
+{"text": "Loved it! The banana chips reached Kollam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Ordered kasavu saree last week. a waste of money.", "label": "negative", "lang": "en"}
+{"text": "Fish pickle mosham, Kollam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha banana chips vaangi, adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Set mundu nalla fresh, Palakkad il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered fish pickle last week. okay.", "label": "neutral", "lang": "en"}
+{"text": "Ordered pepper last week. okay.", "label": "neutral", "lang": "en"}
+{"text": "Ordered banana chips last week. okay.", "label": "neutral", "lang": "en"}
+{"text": "Banana chips nalla fresh.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered matta rice last week. loved it.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha coconut oil vaangi, sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered honey last week. fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "The same as the local shop! The Munnar tea reached Palakkad in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered halwa last week. average.", "label": "neutral", "lang": "en"}
+{"text": "Ordered pepper last week. nothing special.", "label": "neutral", "lang": "en"}
+{"text": "The filter coffee was worth every rupee.", "label": "positive", "lang": "en"}
+{"text": "The halwa was as described.", "label": "neutral", "lang": "en"}
+{"text": "The halwa was very disappointing.", "label": "negative", "lang": "en"}
+{"text": "Pepper theekkedilla, Palakkad il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha mango pickle vaangi, pottiyirunnu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered matta rice last week. not as shown in the photo.", "label": "negative", "lang": "en"}
+{"text": "Filter coffee chalippu manam, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered fish pickle last week. very disappointing.", "label": "negative", "lang": "en"}
+{"text": "A waste of money! The matta rice reached Kochi in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Ordered honey last week. the worst.", "label": "negative", "lang": "en"}
+{"text": "Ordered masala chai last week. excellent.", "label": "positive", "lang": "en"}
+{"text": "Average! The matta rice reached Kottayam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Excellent! The cardamom reached Kochi in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Okay! The honey reached Kochi in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Munnar tea special onnum illa, Palakkad il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Alright! The jackfruit chips reached Thrissur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Ordered coconut oil last week. the worst.", "label": "negative", "lang": "en"}
+{"text": "A waste of money! The pepper reached Kozhikode in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, pottiyirunnu.", "label": "negative", "lang": "manglish"}
+{"text": "Fine for the price! The fish pickle reached Alappuzha in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Set mundu nalla taste, Alappuzha il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Honey photo pole thanne, Thrissur il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Fish pickle ok aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered halwa last week. very tasty.", "label": "positive", "lang": "en"}
+{"text": "The fish pickle was bad quality.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha kasavu saree vaangi, photo pole thanne.", "label": "neutral", "lang": "manglish"}
+{"text": "Bad quality! The jackfruit chips reached Kottayam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Ordered kasavu saree last week. alright.", "label": "neutral", "lang": "en"}
+{"text": "Set mundu ok aanu, Kozhikode il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "The jackfruit chips was really fresh.", "label": "positive", "lang": "en"}
+{"text": "Ordered kasavu saree last week. decent.", "label": "neutral", "lang": "en"}
+{"text": "Cardamom sadharana.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha pepper vaangi, adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "Coconut oil kuzhappamilla, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "The same as the local shop! The Munnar tea reached Kozhikode in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "The cardamom was great quality.", "label": "positive", "lang": "en"}
+{"text": "Loved it! The kasavu saree reached Kochi in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Mango pickle chalippu manam, Kollam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Set mundu nalla fresh, Kozhikode il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Bad quality! The fish pickle reached Alappuzha in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Banana chips pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "The mango pickle was great quality.", "label": "positive", "lang": "en"}
+{"text": "Ordered Munnar tea last week. nothing special.", "label": "neutral", "lang": "en"}
+{"text": "A waste of money! The fish pickle reached Kannur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha fish pickle vaangi, pottiyirunnu.", "label": "negative", "lang": "manglish"}
+{"text": "Banana chips special onnum illa, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha matta rice vaangi, waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Okay! The set mundu reached Kozhikode in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Matta rice pazhaya saadhanam.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered banana chips last week. very tasty.", "label": "positive", "lang": "en"}
+{"text": "Okay! The set mundu reached Kannur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Not as shown in the photo! The filter coffee reached Thrissur in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kasavu saree kollam.", "label": "positive", "lang": "manglish"}
+{"text": "Ordered masala chai last week. as described.", "label": "neutral", "lang": "en"}
+{"text": "Pepper chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "Mango pickle ok aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "The matta rice was not as shown in the photo.", "label": "negative", "lang": "en"}
+{"text": "The cardamom was broken and old.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha masala chai vaangi, kidilan.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha halwa vaangi, pottiyirunnu.", "label": "negative", "lang": "manglish"}
+{"text": "Masala chai pora.", "label": "negative", "lang": "manglish"}
+{"text": "Masala chai pazhaya saadhanam, Kollam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Kasavu saree poli saanam, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The filter coffee was far too salty.", "label": "negative", "lang": "en"}
+{"text": "Kasavu saree kuzhappamilla, Alappuzha il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered masala chai last week. the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "Cardamom nalla taste, Kozhikode il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Kazhinja aazhcha pepper vaangi, chalippu manam.", "label": "negative", "lang": "manglish"}
+{"text": "Masala chai valare mosham.", "label": "negative", "lang": "manglish"}
+{"text": "The jackfruit chips was fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "The coconut oil was bad quality.", "label": "negative", "lang": "en"}
+{"text": "Ordered pepper last week. fine for the price.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, adipoli.", "label": "positive", "lang": "manglish"}
+{"text": "The pepper was the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "The mango pickle was loved it.", "label": "positive", "lang": "en"}
+{"text": "A waste of money! The cardamom reached Palakkad in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Kazhinja aazhcha masala chai vaangi, waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Kazhinja aazhcha matta rice vaangi, ok aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "The Munnar tea was average.", "label": "neutral", "lang": "en"}
+{"text": "Excellent! The masala chai reached Alappuzha in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Halwa super aanu, Thrissur il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Banana chips theekkedilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered banana chips last week. far too salty.", "label": "negative", "lang": "en"}
+{"text": "Kasavu saree pazhaya saadhanam, Kochi il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Pepper sadharana, Kollam il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered jackfruit chips last week. excellent.", "label": "positive", "lang": "en"}
+{"text": "The matta rice was stale.", "label": "negative", "lang": "en"}
+{"text": "Ordered jackfruit chips last week. great quality.", "label": "positive", "lang": "en"}
+{"text": "Stale! The Munnar tea reached Alappuzha in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Mango pickle kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "Superb! The honey reached Kollam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "The same as the local shop! The set mundu reached Alappuzha in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha filter coffee vaangi, price nu ok.", "label": "neutral", "lang": "manglish"}
+{"text": "The coconut oil was stale.", "label": "negative", "lang": "en"}
+{"text": "Honey special onnum illa.", "label": "neutral", "lang": "manglish"}
+{"text": "Ordered filter coffee last week. really fresh.", "label": "positive", "lang": "en"}
+{"text": "Masala chai super aanu, Kochi il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "The banana chips was superb.", "label": "positive", "lang": "en"}
+{"text": "The worst! The set mundu reached Palakkad in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Ordered halwa last week. alright.", "label": "neutral", "lang": "en"}
+{"text": "Masala chai kuzhappamilla, Kochi il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Very tasty! The cardamom reached Kozhikode in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Ordered coconut oil last week. the best I have bought.", "label": "positive", "lang": "en"}
+{"text": "The honey was loved it.", "label": "positive", "lang": "en"}
+{"text": "Pepper kollilla, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "The matta rice was loved it.", "label": "positive", "lang": "en"}
+{"text": "Pepper mosham, Thrissur il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Ordered Munnar tea last week. as described.", "label": "neutral", "lang": "en"}
+{"text": "Honey pora, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Decent! The fish pickle reached Thrissur in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha halwa vaangi, special onnum illa.", "label": "neutral", "lang": "manglish"}
+{"text": "Kazhinja aazhcha jackfruit chips vaangi, average aanu.", "label": "neutral", "lang": "manglish"}
+{"text": "The fish pickle was very tasty.", "label": "positive", "lang": "en"}
+{"text": "The filter coffee was okay.", "label": "neutral", "lang": "en"}
+{"text": "The banana chips was decent.", "label": "neutral", "lang": "en"}
+{"text": "Set mundu chalippu manam, Kollam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Far too salty! The kasavu saree reached Kollam in 2 days.", "label": "negative", "lang": "en"}
+{"text": "Masala chai waste aayi.", "label": "negative", "lang": "manglish"}
+{"text": "Cardamom special onnum illa, Palakkad il 2 divasam kondu vannu.", "label": "neutral", "lang": "manglish"}
+{"text": "Fine for the price! The fish pickle reached Kottayam in 2 days.", "label": "neutral", "lang": "en"}
+{"text": "Kazhinja aazhcha honey vaangi, mosham.", "label": "negative", "lang": "manglish"}
+{"text": "Kasavu saree kollilla.", "label": "negative", "lang": "manglish"}
+{"text": "Set mundu pora, Kottayam il 2 divasam kondu vannu.", "label": "negative", "lang": "manglish"}
+{"text": "Honey kuzhappamilla.", "label": "neutral", "lang": "manglish"}
+{"text": "Munnar tea poli saanam, Palakkad il 2 divasam kondu vannu.", "label": "positive", "lang": "manglish"}
+{"text": "Superb! The set mundu reached Kottayam in 2 days.", "label": "positive", "lang": "en"}
+{"text": "Kazhinja aazhcha fish pickle vaangi, super aanu.", "label": "positive", "lang": "manglish"}

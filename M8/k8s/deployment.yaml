@@ -1,0 +1,32 @@
+# The HR assistant on Kubernetes (M8.07, awareness). Run it only on a local cluster (kind or minikube: ★, VERIFY).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hr-assistant
+  labels: {app: hr-assistant}
+spec:
+  replicas: 2                                  # Kubernetes keeps 2 copies running and replaces any that die
+  selector:
+    matchLabels: {app: hr-assistant}
+  template:
+    metadata:
+      labels: {app: hr-assistant}
+    spec:
+      securityContext: {runAsNonRoot: true}
+      containers:
+        - name: app
+          image: hrassistantdevacr.azurecr.io/hr-assistant:v3     # a version tag, never latest
+          ports: [{containerPort: 8000}]
+          env:
+            - {name: APP_ENV, value: prod}
+            - name: MODEL_API_KEY
+              valueFrom:
+                secretKeyRef: {name: hr-secrets, key: model-api-key}   # the value lives in a Secret, not here
+          resources:
+            requests: {cpu: 250m, memory: 512Mi}
+            limits: {cpu: 500m, memory: 1Gi}
+          readinessProbe:                      # no traffic until /ready says yes
+            httpGet: {path: /ready, port: 8000}
+          livenessProbe:                       # restart the container if /health stops answering
+            httpGet: {path: /health, port: 8000}
+            periodSeconds: 30

@@ -1,0 +1,13 @@
+{
+ "_about": "Course-made labels: for each course resume, which openings a career coach at the (fictional) Thozhil Careers would call relevant. Used for the success metric 'at least 8 of 10 matches are what the client asked for'. Labels were written by the course team, independently of the finder.",
+ "relevant": {
+  "R01": ["J001", "J002", "J013"],
+  "R02": ["J002", "J009"],
+  "R03": ["J004"],
+  "R04": ["J005", "J017", "J003"],
+  "R05": ["J009"],
+  "R06": ["J013"],
+  "R07": ["J015", "J008"],
+  "R08": ["J011"]
+ }
+}

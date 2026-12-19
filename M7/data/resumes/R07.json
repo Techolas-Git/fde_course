@@ -1,0 +1,21 @@
+{
+ "_about": "COURSE-MADE resume: an invented person.",
+ "id": "R07",
+ "name": "Sneha George",
+ "city": "Remote",
+ "phone": "+91 90000 00007 (fake)",
+ "email": "r07@example.com",
+ "years_experience": 1,
+ "skills": [
+  "python",
+  "n8n",
+  "apis",
+  "crm"
+ ],
+ "education": "B.Tech (CS), 2024",
+ "experience": [
+  "Built a lead-to-enrolment automation with n8n, a CRM sandbox and Slack"
+ ],
+ "looking_for": "Automation or AI roles; remote",
+ "current_employer": null
+}

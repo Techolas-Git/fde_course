@@ -1,0 +1,194 @@
+{
+ "sights_fort_kochi.md": {
+  "title": "Fort Kochi sights",
+  "category": "sights",
+  "area": "Fort Kochi",
+  "season": "all",
+  "source": "City notes (course-written, Wikivoyage-style)",
+  "source_url": "https://example.in/kochi/sights-fort-kochi",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "sights_mattancherry.md": {
+  "title": "Mattancherry sights",
+  "category": "sights",
+  "area": "Mattancherry",
+  "season": "all",
+  "source": "City notes (course-written, Wikivoyage-style)",
+  "source_url": "https://example.in/kochi/sights-mattancherry",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "sights_ernakulam.md": {
+  "title": "Ernakulam and Tripunithura sights",
+  "category": "sights",
+  "area": "Ernakulam",
+  "season": "all",
+  "source": "City notes (course-written, Wikivoyage-style)",
+  "source_url": "https://example.in/kochi/sights-ernakulam",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "day_trips.md": {
+  "title": "Beaches and day trips",
+  "category": "sights",
+  "area": "Day trips",
+  "season": "all",
+  "source": "City notes (course-written, Wikivoyage-style)",
+  "source_url": "https://example.in/kochi/day-trips",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "transport_water.md": {
+  "title": "Ferries and Water Metro",
+  "category": "transport",
+  "area": "All Kochi",
+  "season": "all",
+  "source": "Ferry and Water Metro timetable (course-made sample)",
+  "source_url": "https://example.in/kochi/transport-water",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "transport_road.md": {
+  "title": "Getting around by road and metro",
+  "category": "transport",
+  "area": "All Kochi",
+  "season": "all",
+  "source": "City notes (course-written, Wikivoyage-style)",
+  "source_url": "https://example.in/kochi/transport-road",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "food.md": {
+  "title": "Where and what to eat",
+  "category": "food",
+  "area": "Fort Kochi",
+  "season": "all",
+  "source": "City notes (course-written, Wikivoyage-style)",
+  "source_url": "https://example.in/kochi/food",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "stay.md": {
+  "title": "Where to stay",
+  "category": "stay",
+  "area": "All Kochi",
+  "season": "all",
+  "source": "City notes (course-written, Wikivoyage-style)",
+  "source_url": "https://example.in/kochi/stay",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "practical.md": {
+  "title": "Practical information",
+  "category": "practical",
+  "area": "All Kochi",
+  "season": "all",
+  "source": "City notes (course-written, Wikivoyage-style)",
+  "source_url": "https://example.in/kochi/practical",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "monsoon.md": {
+  "title": "Monsoon and seasons",
+  "category": "practical",
+  "area": "All Kochi",
+  "season": "monsoon",
+  "source": "Monsoon advisory (course-made sample)",
+  "source_url": "https://example.in/kochi/monsoon",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "culture.md": {
+  "title": "Shows and culture",
+  "category": "culture",
+  "area": "Fort Kochi",
+  "season": "all",
+  "source": "City notes (course-written, Wikivoyage-style)",
+  "source_url": "https://example.in/kochi/culture",
+  "licence": "course-made practice data",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ },
+ "kaayal_team_notes.md": {
+  "title": "Kaayal Trails team notes",
+  "category": "tips",
+  "area": "All Kochi",
+  "season": "all",
+  "source": "Kaayal Trails team notes (the founder's shared doc)",
+  "source_url": "https://example.in/kochi/kaayal-team-notes",
+  "licence": "owned by Kaayal Trails, used with permission",
+  "last_updated": "2026-11-15",
+  "status": "current",
+  "type": "guide",
+  "access": [
+   "all"
+  ],
+  "language": "en"
+ }
+}

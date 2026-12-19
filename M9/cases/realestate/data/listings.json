@@ -1,0 +1,902 @@
+[
+ {
+  "listing_id": "KN-401",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 3,
+  "price_lakh": 90,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/139/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-402",
+  "kind": "villa",
+  "area": "Kalamassery",
+  "bhk": 3,
+  "price_lakh": 184,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/127/2026",
+  "title": "3 BHK villa"
+ },
+ {
+  "listing_id": "KN-403",
+  "kind": "flat",
+  "area": "Kakkanad",
+  "bhk": 4,
+  "price_lakh": 101,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/860/2026",
+  "title": "4 BHK flat"
+ },
+ {
+  "listing_id": "KN-404",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 2,
+  "price_lakh": 39,
+  "status": "available",
+  "rera": null,
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-405",
+  "kind": "plot",
+  "area": "Kakkanad",
+  "bhk": 0,
+  "price_lakh": 96,
+  "status": "booked",
+  "rera": null,
+  "title": "6 cent plot"
+ },
+ {
+  "listing_id": "KN-406",
+  "kind": "flat",
+  "area": "Thrippunithura",
+  "bhk": 1,
+  "price_lakh": 87,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/499/2026",
+  "title": "1 BHK flat"
+ },
+ {
+  "listing_id": "KN-407",
+  "kind": "plot",
+  "area": "Kalamassery",
+  "bhk": 0,
+  "price_lakh": 97,
+  "status": "booked",
+  "rera": null,
+  "title": "8 cent plot"
+ },
+ {
+  "listing_id": "KN-408",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 3,
+  "price_lakh": 38,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/613/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-409",
+  "kind": "plot",
+  "area": "Kalamassery",
+  "bhk": 0,
+  "price_lakh": 32,
+  "status": "available",
+  "rera": null,
+  "title": "10 cent plot"
+ },
+ {
+  "listing_id": "KN-410",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 4,
+  "price_lakh": 75,
+  "status": "booked",
+  "rera": null,
+  "title": "4 BHK flat"
+ },
+ {
+  "listing_id": "KN-411",
+  "kind": "plot",
+  "area": "Kalamassery",
+  "bhk": 0,
+  "price_lakh": 102,
+  "status": "available",
+  "rera": null,
+  "title": "10 cent plot"
+ },
+ {
+  "listing_id": "KN-412",
+  "kind": "plot",
+  "area": "Thrippunithura",
+  "bhk": 0,
+  "price_lakh": 36,
+  "status": "available",
+  "rera": null,
+  "title": "5 cent plot"
+ },
+ {
+  "listing_id": "KN-413",
+  "kind": "villa",
+  "area": "Kalamassery",
+  "bhk": 3,
+  "price_lakh": 202,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/199/2026",
+  "title": "3 BHK villa"
+ },
+ {
+  "listing_id": "KN-414",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 4,
+  "price_lakh": 69,
+  "status": "booked",
+  "rera": null,
+  "title": "4 BHK flat"
+ },
+ {
+  "listing_id": "KN-415",
+  "kind": "plot",
+  "area": "Kalamassery",
+  "bhk": 0,
+  "price_lakh": 48,
+  "status": "available",
+  "rera": null,
+  "title": "10 cent plot"
+ },
+ {
+  "listing_id": "KN-416",
+  "kind": "villa",
+  "area": "Kalamassery",
+  "bhk": 3,
+  "price_lakh": 188,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/663/2026",
+  "title": "3 BHK villa"
+ },
+ {
+  "listing_id": "KN-417",
+  "kind": "flat",
+  "area": "Kakkanad",
+  "bhk": 3,
+  "price_lakh": 117,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/601/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-418",
+  "kind": "villa",
+  "area": "Vyttila",
+  "bhk": 4,
+  "price_lakh": 257,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/256/2026",
+  "title": "4 BHK villa"
+ },
+ {
+  "listing_id": "KN-419",
+  "kind": "villa",
+  "area": "Edappally",
+  "bhk": 3,
+  "price_lakh": 135,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/341/2026",
+  "title": "3 BHK villa"
+ },
+ {
+  "listing_id": "KN-420",
+  "kind": "flat",
+  "area": "Kalamassery",
+  "bhk": 4,
+  "price_lakh": 102,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/400/2026",
+  "title": "4 BHK flat"
+ },
+ {
+  "listing_id": "KN-421",
+  "kind": "villa",
+  "area": "Thrippunithura",
+  "bhk": 3,
+  "price_lakh": 178,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/507/2026",
+  "title": "3 BHK villa"
+ },
+ {
+  "listing_id": "KN-422",
+  "kind": "plot",
+  "area": "Thrippunithura",
+  "bhk": 0,
+  "price_lakh": 46,
+  "status": "available",
+  "rera": null,
+  "title": "8 cent plot"
+ },
+ {
+  "listing_id": "KN-423",
+  "kind": "villa",
+  "area": "Kalamassery",
+  "bhk": 4,
+  "price_lakh": 240,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/122/2026",
+  "title": "4 BHK villa"
+ },
+ {
+  "listing_id": "KN-424",
+  "kind": "flat",
+  "area": "Kalamassery",
+  "bhk": 4,
+  "price_lakh": 86,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/436/2026",
+  "title": "4 BHK flat"
+ },
+ {
+  "listing_id": "KN-425",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 3,
+  "price_lakh": 72,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/937/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-426",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 2,
+  "price_lakh": 92,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/165/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-427",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 2,
+  "price_lakh": 112,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/240/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-428",
+  "kind": "villa",
+  "area": "Kakkanad",
+  "bhk": 3,
+  "price_lakh": 155,
+  "status": "available",
+  "rera": null,
+  "title": "3 BHK villa"
+ },
+ {
+  "listing_id": "KN-429",
+  "kind": "villa",
+  "area": "Vyttila",
+  "bhk": 3,
+  "price_lakh": 116,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/763/2026",
+  "title": "3 BHK villa"
+ },
+ {
+  "listing_id": "KN-430",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 3,
+  "price_lakh": 83,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/441/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-431",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 3,
+  "price_lakh": 127,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/833/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-432",
+  "kind": "plot",
+  "area": "Kalamassery",
+  "bhk": 0,
+  "price_lakh": 76,
+  "status": "booked",
+  "rera": null,
+  "title": "5 cent plot"
+ },
+ {
+  "listing_id": "KN-433",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 3,
+  "price_lakh": 115,
+  "status": "available",
+  "rera": null,
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-434",
+  "kind": "villa",
+  "area": "Kakkanad",
+  "bhk": 2,
+  "price_lakh": 259,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/581/2026",
+  "title": "2 BHK villa"
+ },
+ {
+  "listing_id": "KN-435",
+  "kind": "flat",
+  "area": "Kalamassery",
+  "bhk": 3,
+  "price_lakh": 89,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/375/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-436",
+  "kind": "flat",
+  "area": "Kakkanad",
+  "bhk": 1,
+  "price_lakh": 84,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/485/2026",
+  "title": "1 BHK flat"
+ },
+ {
+  "listing_id": "KN-437",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 1,
+  "price_lakh": 54,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/263/2026",
+  "title": "1 BHK flat"
+ },
+ {
+  "listing_id": "KN-438",
+  "kind": "plot",
+  "area": "Edappally",
+  "bhk": 0,
+  "price_lakh": 91,
+  "status": "available",
+  "rera": null,
+  "title": "6 cent plot"
+ },
+ {
+  "listing_id": "KN-439",
+  "kind": "villa",
+  "area": "Aluva",
+  "bhk": 4,
+  "price_lakh": 242,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/671/2026",
+  "title": "4 BHK villa"
+ },
+ {
+  "listing_id": "KN-440",
+  "kind": "flat",
+  "area": "Kakkanad",
+  "bhk": 1,
+  "price_lakh": 105,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/511/2026",
+  "title": "1 BHK flat"
+ },
+ {
+  "listing_id": "KN-441",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 3,
+  "price_lakh": 129,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/666/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-442",
+  "kind": "flat",
+  "area": "Kakkanad",
+  "bhk": 3,
+  "price_lakh": 137,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/622/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-443",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 3,
+  "price_lakh": 44,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/856/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-444",
+  "kind": "plot",
+  "area": "Kakkanad",
+  "bhk": 0,
+  "price_lakh": 82,
+  "status": "booked",
+  "rera": null,
+  "title": "6 cent plot"
+ },
+ {
+  "listing_id": "KN-445",
+  "kind": "flat",
+  "area": "Kakkanad",
+  "bhk": 1,
+  "price_lakh": 38,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/388/2026",
+  "title": "1 BHK flat"
+ },
+ {
+  "listing_id": "KN-446",
+  "kind": "villa",
+  "area": "Kalamassery",
+  "bhk": 1,
+  "price_lakh": 245,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/871/2026",
+  "title": "1 BHK villa"
+ },
+ {
+  "listing_id": "KN-447",
+  "kind": "plot",
+  "area": "Vyttila",
+  "bhk": 0,
+  "price_lakh": 87,
+  "status": "available",
+  "rera": null,
+  "title": "6 cent plot"
+ },
+ {
+  "listing_id": "KN-448",
+  "kind": "flat",
+  "area": "Thrippunithura",
+  "bhk": 2,
+  "price_lakh": 94,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/412/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-449",
+  "kind": "plot",
+  "area": "Kakkanad",
+  "bhk": 0,
+  "price_lakh": 119,
+  "status": "available",
+  "rera": null,
+  "title": "6 cent plot"
+ },
+ {
+  "listing_id": "KN-450",
+  "kind": "flat",
+  "area": "Kalamassery",
+  "bhk": 3,
+  "price_lakh": 112,
+  "status": "booked",
+  "rera": null,
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-451",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 2,
+  "price_lakh": 89,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/417/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-452",
+  "kind": "plot",
+  "area": "Aluva",
+  "bhk": 0,
+  "price_lakh": 98,
+  "status": "booked",
+  "rera": null,
+  "title": "10 cent plot"
+ },
+ {
+  "listing_id": "KN-453",
+  "kind": "flat",
+  "area": "Thrippunithura",
+  "bhk": 2,
+  "price_lakh": 67,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/892/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-454",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 3,
+  "price_lakh": 67,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/781/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-455",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 4,
+  "price_lakh": 132,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/500/2026",
+  "title": "4 BHK flat"
+ },
+ {
+  "listing_id": "KN-456",
+  "kind": "flat",
+  "area": "Thrippunithura",
+  "bhk": 3,
+  "price_lakh": 78,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/187/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-457",
+  "kind": "plot",
+  "area": "Kakkanad",
+  "bhk": 0,
+  "price_lakh": 64,
+  "status": "available",
+  "rera": null,
+  "title": "10 cent plot"
+ },
+ {
+  "listing_id": "KN-458",
+  "kind": "villa",
+  "area": "Thrippunithura",
+  "bhk": 2,
+  "price_lakh": 194,
+  "status": "available",
+  "rera": null,
+  "title": "2 BHK villa"
+ },
+ {
+  "listing_id": "KN-459",
+  "kind": "flat",
+  "area": "Thrippunithura",
+  "bhk": 3,
+  "price_lakh": 89,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/621/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-460",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 2,
+  "price_lakh": 91,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/463/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-461",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 3,
+  "price_lakh": 136,
+  "status": "available",
+  "rera": null,
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-462",
+  "kind": "flat",
+  "area": "Kakkanad",
+  "bhk": 2,
+  "price_lakh": 134,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/271/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-463",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 3,
+  "price_lakh": 59,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/970/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-464",
+  "kind": "villa",
+  "area": "Edappally",
+  "bhk": 2,
+  "price_lakh": 85,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/484/2026",
+  "title": "2 BHK villa"
+ },
+ {
+  "listing_id": "KN-465",
+  "kind": "villa",
+  "area": "Edappally",
+  "bhk": 1,
+  "price_lakh": 93,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/687/2026",
+  "title": "1 BHK villa"
+ },
+ {
+  "listing_id": "KN-466",
+  "kind": "plot",
+  "area": "Aluva",
+  "bhk": 0,
+  "price_lakh": 82,
+  "status": "available",
+  "rera": null,
+  "title": "10 cent plot"
+ },
+ {
+  "listing_id": "KN-467",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 3,
+  "price_lakh": 50,
+  "status": "available",
+  "rera": null,
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-468",
+  "kind": "villa",
+  "area": "Kakkanad",
+  "bhk": 2,
+  "price_lakh": 256,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/468/2026",
+  "title": "2 BHK villa"
+ },
+ {
+  "listing_id": "KN-469",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 2,
+  "price_lakh": 104,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/229/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-470",
+  "kind": "flat",
+  "area": "Kakkanad",
+  "bhk": 3,
+  "price_lakh": 84,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/600/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-471",
+  "kind": "plot",
+  "area": "Kakkanad",
+  "bhk": 0,
+  "price_lakh": 49,
+  "status": "available",
+  "rera": null,
+  "title": "8 cent plot"
+ },
+ {
+  "listing_id": "KN-472",
+  "kind": "villa",
+  "area": "Kalamassery",
+  "bhk": 2,
+  "price_lakh": 218,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/845/2026",
+  "title": "2 BHK villa"
+ },
+ {
+  "listing_id": "KN-473",
+  "kind": "flat",
+  "area": "Thrippunithura",
+  "bhk": 2,
+  "price_lakh": 57,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/605/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-474",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 4,
+  "price_lakh": 43,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/683/2026",
+  "title": "4 BHK flat"
+ },
+ {
+  "listing_id": "KN-475",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 2,
+  "price_lakh": 71,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/368/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-476",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 2,
+  "price_lakh": 110,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/513/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-477",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 3,
+  "price_lakh": 98,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/562/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-478",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 3,
+  "price_lakh": 79,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/617/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-479",
+  "kind": "villa",
+  "area": "Thrippunithura",
+  "bhk": 2,
+  "price_lakh": 240,
+  "status": "available",
+  "rera": null,
+  "title": "2 BHK villa"
+ },
+ {
+  "listing_id": "KN-480",
+  "kind": "flat",
+  "area": "Kakkanad",
+  "bhk": 3,
+  "price_lakh": 109,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/972/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-481",
+  "kind": "flat",
+  "area": "Kalamassery",
+  "bhk": 2,
+  "price_lakh": 108,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/607/2026",
+  "title": "2 BHK flat"
+ },
+ {
+  "listing_id": "KN-482",
+  "kind": "flat",
+  "area": "Kalamassery",
+  "bhk": 1,
+  "price_lakh": 124,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/134/2026",
+  "title": "1 BHK flat"
+ },
+ {
+  "listing_id": "KN-483",
+  "kind": "villa",
+  "area": "Vyttila",
+  "bhk": 1,
+  "price_lakh": 151,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/854/2026",
+  "title": "1 BHK villa"
+ },
+ {
+  "listing_id": "KN-484",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 4,
+  "price_lakh": 46,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/483/2026",
+  "title": "4 BHK flat"
+ },
+ {
+  "listing_id": "KN-485",
+  "kind": "flat",
+  "area": "Edappally",
+  "bhk": 3,
+  "price_lakh": 55,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/271/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-486",
+  "kind": "plot",
+  "area": "Edappally",
+  "bhk": 0,
+  "price_lakh": 91,
+  "status": "available",
+  "rera": null,
+  "title": "5 cent plot"
+ },
+ {
+  "listing_id": "KN-487",
+  "kind": "flat",
+  "area": "Aluva",
+  "bhk": 3,
+  "price_lakh": 57,
+  "status": "available",
+  "rera": "K-RERA/PRJ/ERN/427/2026",
+  "title": "3 BHK flat"
+ },
+ {
+  "listing_id": "KN-488",
+  "kind": "plot",
+  "area": "Kakkanad",
+  "bhk": 0,
+  "price_lakh": 63,
+  "status": "booked",
+  "rera": null,
+  "title": "6 cent plot"
+ },
+ {
+  "listing_id": "KN-489",
+  "kind": "flat",
+  "area": "Vyttila",
+  "bhk": 4,
+  "price_lakh": 111,
+  "status": "booked",
+  "rera": "K-RERA/PRJ/ERN/859/2026",
+  "title": "4 BHK flat"
+ },
+ {
+  "listing_id": "KN-490",
+  "kind": "plot",
+  "area": "Kakkanad",
+  "bhk": 0,
+  "price_lakh": 73,
+  "status": "available",
+  "rera": null,
+  "title": "6 cent plot"
+ }
+]

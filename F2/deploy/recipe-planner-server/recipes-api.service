@@ -1,0 +1,15 @@
+# /etc/systemd/system/recipes-api.service
+# systemd keeps the backend running, and restarts it if it crashes or the server reboots.
+[Unit]
+Description=AI recipe planner API (FastAPI)
+After=network.target
+
+[Service]
+User=deploy
+WorkingDirectory=/home/deploy/recipe-planner/backend
+EnvironmentFile=/home/deploy/recipe-planner/backend/.env
+ExecStart=/home/deploy/recipe-planner/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

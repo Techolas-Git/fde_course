@@ -1,0 +1,13 @@
+# pip install pre-commit && pre-commit install   → runs before every commit; a found secret blocks the commit.
+repos:
+  - repo: local
+    hooks:
+      - id: course-secret-scan
+        name: course secret scan
+        entry: python3 security/secret_scan.py
+        language: system
+        pass_filenames: false
+  # In real projects add gitleaks too (VERIFY the current rev before using):
+  # - repo: https://github.com/gitleaks/gitleaks
+  #   rev: vX.Y.Z
+  #   hooks: [{id: gitleaks}]

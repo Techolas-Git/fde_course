@@ -1,0 +1,12 @@
+# M8.13: latency and cost budgets for the HR assistant, agreed with the client.
+# From the success metric (M6.05): answers in under 5 s, Rs 0.05 a question at most.
+# A budget is tighter than the promise, so we hear about trouble before the client does.
+/ask:
+  p50_ms: 1500             # half of all answers within 1.5 s
+  p95_ms: 3000             # 95 in 100 within 3 s (the slow ones are remembered)
+  rs_per_request: 0.015    # average model cost per question, Rs
+  error_rate: 0.01         # at most 1 in 100 requests fails
+stages:                    # p95 of each step inside /ask
+  search: 80
+  model: 2700
+  check citations: 5

@@ -1,0 +1,6 @@
+.env
+*.key
+.git
+__pycache__
+traces/
+**/tests/

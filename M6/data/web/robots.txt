@@ -1,0 +1,9 @@
+# robots.txt for travel.example.org (course copy)
+User-agent: *
+Disallow: /login
+Disallow: /search
+Disallow: /api/
+Crawl-delay: 5
+
+User-agent: BadBot
+Disallow: /
