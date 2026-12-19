@@ -1,6 +1,6 @@
 # F1 · Programming Foundations: course files
 
-Put this folder at `~/ai-engineer/F1` (Ubuntu/WSL2, Mac or the lab server). F1.01–F1.10 use Python's built-in libraries only. From F1.12 you install packages inside a virtual environment (below).
+Put this folder at `~/ai-engineer/F1` (Ubuntu/WSL2 or Mac). F1.01–F1.10 use Python's built-in libraries only. From F1.12 you install packages inside a virtual environment (below).
 
 | Folder | What's inside | Units |
 |---|---|---|

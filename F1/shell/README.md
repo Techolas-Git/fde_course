@@ -7,4 +7,4 @@
 | `rate_check.py` | Exercise 6: make it executable with `chmod +x` and run it as `./rate_check.py` |
 | `setup_permissions_practice.sh` | Exercise 7: creates three files with different permissions |
 
-All commands work in Ubuntu (WSL2 on Windows), on Mac Terminal and on the lab server.
+All commands work in Ubuntu (WSL2 on Windows), on Mac Terminal and on any Linux server.

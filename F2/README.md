@@ -31,7 +31,7 @@ Unzip into `~/ai-engineer/` so this folder is `~/ai-engineer/F2`. Set-up steps a
 | `node/compare` | The same route in FastAPI and Express, side by side | F2.11 |
 | `networking/tls-lab` | Make a practice CA and certificate, watch a real TLS handshake | F2.12 |
 | `networking/exercises` | Starters for K1–K5 | F2.12 |
-| `deploy/recipe-planner-server` | nginx config and steps for the live deploy demo (needs a lab server) | F2.12 |
+| `deploy/recipe-planner-server` | nginx config and steps for the live deploy demo (needs a server; optional, not in batch 1) | F2.12 |
 | `deploy/todo-backend` | The to-do backend ready for production: settings from env, real `/health`, rate limiter | F2.13 |
 | `deploy/todo-frontend-config` | `api.ts` reading `VITE_API_URL` | F2.13 |
 | `deploy/scripts` | `check_secrets.sh` (run inside your git repo) | F2.13 |

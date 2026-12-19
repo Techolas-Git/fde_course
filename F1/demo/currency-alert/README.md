@@ -10,8 +10,8 @@ Telegram alert when the rate crosses your limit. Built step by step from F1.01 t
 4. `python3 alert.py`
 5. Tests: `pytest -q`
 
-## Schedule it (lab server)
-`crontab -e`, then add one line (full paths everywhere, and the venv's own Python):
+## Schedule it (cron on your laptop)
+Start cron once (WSL: `sudo service cron start`), then `crontab -e` and add one line. It runs whenever the laptop and Ubuntu are on at 07:00; on a real server it runs every day (full paths everywhere, and the venv's own Python):
 ```
 0 7 * * * cd /home/trainer/currency-alert && /home/trainer/currency-alert/.venv/bin/python alert.py >> /home/trainer/currency-alert/alert.log 2>&1
 ```
