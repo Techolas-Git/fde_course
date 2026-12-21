@@ -97,7 +97,25 @@ Schedule the ETL with cron (`crontab -e`; check whether the server clock is IST 
 - The digits in F3.22 are scikit-learn's built-in copy of the UCI handwritten digits (1,797 images, CC BY 4.0): no download
 - Optional: the public UCI SMS Spam Collection (Almeida & Hidalgo, 2011, CC BY 4.0): download `sms+spam+collection.zip` from https://archive.ics.uci.edu/dataset/228/sms+spam+collection and put `SMSSpamCollection` in `data/`; the spam loader adds it automatically
 
-If you use a public dataset for your project instead, write its source link and licence in your own README.
+### Kochi house data: which file when
+All four are course-made. They tell one story, but each unit gets the version it needs:
+
+| File | Rows | Used in | What it is |
+|---|---|---|---|
+| `kochi_houses.csv` | 43 | F3.01–F3.04 | A small hand-sized sample for the maths and statistics units (columns `distance_km`, `age_years`) |
+| `kochi_housing.csv` | 480 | F3.06–F3.09 | The listings with gaps left in on purpose (14 missing bathrooms, 19 missing furnishing) for pandas, SQL and Power BI |
+| `data/raw/kochi_housing_raw.xlsx` | 500 → 480 | F3.11–F3.15 | A separate client file: the Kochi Homes Realty export, in the agency's own columns (`Listing ID`, `BHK`, `Agent Phone` …). Cleaning it gives 480 listings in that layout, not the same table as below |
+| `house_clean.csv` | 480 | F3.16–F3.24 | `kochi_housing.csv` with missing furnishing set to `Unknown`; bathrooms stay missing and the model pipeline fills them. Everyone starts the ML units from this same table so results can be compared |
+
+`dashboard/house_predictions.csv` holds the model's test-set predictions for houses from `house_clean.csv`.
+
+### Using an open dataset in your own project
+Class demos and graded starters use course-made data, so everyone's outputs match. For extensions, your own projects and your portfolio you may bring an open dataset (Kaggle, data.gov.in, UCI, Hugging Face, Wikivoyage, OpenStreetMap):
+- **Allowed licences:** CC0 / public domain, CC BY, CC BY-SA, ODC-BY, ODbL, Government Open Data Licence – India, and CC BY-NC for your own learning work.
+- **Not allowed:** "unknown" or no licence, "other (specified in description)" with no clear terms, data scraped from a website against its terms, and any data about real, identifiable people.
+- **Non-commercial (NC) data never goes into work for a real business** (a client, the capstone partner, anything that is sold): there, use CC0, CC BY, CC BY-SA, ODC-BY, ODbL or government open data only.
+- Fill in `templates/DATA_SOURCES.md` (source link, licence, date downloaded, what you changed) and credit the source in your README and demo.
+
 
 Libraries: `numpy`, `scipy`, `pandas`, `matplotlib`, `openpyxl`, `scikit-learn`, `joblib`, `xgboost` (all preinstalled in Colab). Without XGBoost, `common/boost.py` falls back to scikit-learn's GradientBoosting and says so; the boosting numbers in the F3.18–F3.24 materials came from that fallback. F3.21–F3.23 use `torch` (in Colab already; on a laptop the CPU build is fine) and, in the tokens notebook only, `tiktoken`, `transformers` and `sentence-transformers` (Colab, internet). F3.24 uses `fastapi`, `uvicorn` and `httpx` (for the test client); checked with FastAPI 0.168. PostgreSQL 16 for `sql/` and the pipelines; `psycopg` 3 and `python-dotenv` for F3.13. PySpark (optional, F3.31) is not in requirements.txt. Checked with NumPy 2.5, SciPy 1.18, pandas 3.0, scikit-learn 1.9. On pandas 2.x (common in Colab), text columns show `object` instead of `str`; everything else is the same.
 

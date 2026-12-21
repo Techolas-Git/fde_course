@@ -67,4 +67,7 @@ python3 rates_week.py
 
 Some scripts read or write files next to them (`expenses.csv`, `notes.txt`). Run them from inside their own folder, or Python will not find those files. F1.07 explains why.
 
+## Data and credits
+The weather labs, the weather lookup tool and the alert bot use the free [Open-Meteo](https://open-meteo.com) API: no key, free for non-commercial and learning use (up to 10,000 calls a day). Its data is CC BY 4.0, so every README and demo that shows the weather keeps this line: *Weather data by Open-Meteo.com (CC BY 4.0).* `tools/mock_api.py` gives the same answers offline. All other F1 data is course-made.
+
 Solutions live with the trainers.
