@@ -1,6 +1,6 @@
 # M5 integration · CRM, Slack, OAuth, webhooks, idempotency (M5.06–M5.10)
 
-M5 · FDE Program (Techolas AI Wing × Ztwin). Everything here runs against **your own free HubSpot
+M5 · FDE Program (Techolas AI Wing). Everything here runs against **your own free HubSpot
 account and Slack workspace**, or fully offline against the **practice server** in `mock/`.
 
 ## Set up (10 minutes)

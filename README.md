@@ -1,6 +1,6 @@
 # FDE Program · course files
 
-Techolas AI Wing × Ztwin · Forward Deployed Engineer (AI Engineering) Program
+Techolas AI Wing · Forward Deployed Engineer (AI Engineering) Program
 
 This repository holds the code, data and starter files for every module. Each module has its own folder, and each folder has a README that says which files go with which unit.
 

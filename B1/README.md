@@ -1,6 +1,6 @@
 # B1: Bridge · ML essentials and problem decomposition
 
-FDE Program, Techolas AI Wing × Ztwin. B1 is mostly talking and whiteboards; the code is small demos that make the numbers on the slides real. Unzip into `~/ai-engineer/B1`.
+FDE Program, Techolas AI Wing. B1 is mostly talking and whiteboards; the code is small demos that make the numbers on the slides real. Unzip into `~/ai-engineer/B1`.
 
 ## What's here
 | Folder | What it is | Units |

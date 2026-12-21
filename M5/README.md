@@ -1,6 +1,6 @@
 # M5 · Workflow automation and enterprise integration
 
-FDE Program · Techolas AI Wing × Ztwin. Course files for M5. Unzip into `~/ai-engineer/M5`. This README covers M5.01–M5.05 (n8n, LLM steps, messaging, discovery); later units add their own folders.
+FDE Program · Techolas AI Wing. Course files for M5. Unzip into `~/ai-engineer/M5`. This README covers M5.01–M5.05 (n8n, LLM steps, messaging, discovery); later units add their own folders.
 
 ## What's here
 | Folder | What it is |

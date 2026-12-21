@@ -1,7 +1,7 @@
 # Arjun Nair
 Kochi · arjun@example.com · github.com/arjun-example · portfolio: arjun-example.github.io
 
-Junior AI engineer: I build and ship LLM applications with evals, tracing and cost limits. 10-month FDE program (Techolas AI Wing × Ztwin), 2027.
+Junior AI engineer: I build and ship LLM applications with evals, tracing and cost limits. 6-month FDE program (Techolas AI Wing), 2027.
 
 ## Projects
 ### Admissions assistant: capstone (course-made partner case: an education centre)
