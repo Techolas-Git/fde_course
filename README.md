@@ -49,3 +49,7 @@ Your program may not use every module or unit. Your trainer tells you which ones
 - **AI coding tools:** not in F1. From F2.04 you may use them, with review, and you record what they did in `AI_USE_LOG.md`.
 
 Questions about the files: ask your trainer.
+
+## Laptop too slow? Use a codespace
+
+The `.devcontainer/` folder sets up a GitHub codespace with the same tools as the laptop setup (Python, Node.js, Docker, PostgreSQL with pgvector). See `.devcontainer/README.md`. Free accounts get about 60 hours a month on the 2-core machine, so use it for the heavy units (M5.12, M6, M8).
